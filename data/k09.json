@@ -1,0 +1,91 @@
+{
+ "nr": 9,
+ "t": "Begyndelsen afgør alt: medstiftere, ejerskab og bestyrelse skal stå stærkt fra start",
+ "orig": "Foundations",
+ "essence": "En virksomhed kan ikke rettes op, hvis stiftelsen er forkert, så medstiftere, ejerskab, bestyrelse, løn og medarbejdere skal indrettes fra første dag, så alle arbejder mod værdi i fremtiden.",
+ "forklaring": [
+  "Hver stor virksomhed er unik, men der er nogle ting, som enhver virksomhed skal have rigtige fra begyndelsen. Thiel kalder det »Thiel’s law«, altså Thiels lov: en startup, der er forkert grundlagt, kan ikke repareres bagefter. Begyndelser er kvalitativt anderledes end alt, der kommer senere, og det viser han med universets første øjeblikke, hvor udvidelsen var en faktor på 10^30, og med USA’s forfatning, der kun er ændret 17 gange siden ratificeringen af Bill of Rights i 1791. Virksomheder er som lande: dårlige valg af partnere eller medarbejdere er meget svære at rette, og der skal ofte en krise som konkurs til, før nogen forsøger.",
+  "Det første og vigtigste valg er medstifteren. Thiel sammenligner det med ægteskab, og han mener, at et stiftersamarbejde kan ende lige så grimt som en skilsmisse, fordi optimismen ved starten gør det svært at tænke nøgternt om, hvad der kan gå galt. Thiels egen erfaring med Luke Nosek viser, at to stiftere, der ikke passer sammen, dømmer virksomheden til at fejle, uanset hvor gode de enkeltvis er. Derfor vurderer han i dag nye startups ud fra grundlæggerholdene, og teknisk dygtighed er vigtig, men også, hvor godt stifterne kender hinanden og arbejder sammen. Grundlæggerne bør have en fælles forhistorie, før de starter sammen.",
+  "Ejerskab, besiddelse og kontrol er tre forskellige ting, og de kan komme i konflikt. <b>Ownership</b> (ejerskab) er, hvem der juridisk ejer virksomhedens aktier. <b>Possession</b> (besiddelse) er, hvem der leder den i det daglige. <b>Control</b> (kontrol) er, hvem der formelt styrer virksomheden, typisk bestyrelsen. I en stor virksomhed som General Motors kan topchefen have lidt aktier og stor magt, og så kan han være tilbøjelig til at belønne sig selv med kortsigtede resultater. I en startup falder ejerskab og besiddelse oftest sammen, og konflikterne opstår typisk mellem stifterne og bestyrelsen, fordi deres interesser glider fra hinanden over tid.",
+  "Bestyrelsen bør være lille. Med tre medlemmer kan den kommunikere og nå til enighed, og den udøver effektiv kontrol, men den kan også modarbejde ledelsen kraftigt, hvis et enkelt medlem er et problem. Thiel anbefaler en bestyrelse på tre, og den bør aldrig overstige fem, medmindre virksomheden er børsnoteret. En stor bestyrelse giver ingen reel kontrol, og den dækker over den mikrodiktator, der faktisk styrer. Alle, der er involveret i virksomheden, bør arbejde fuldtid, og konsulenter, deltidsfolk og fjernarbejde skaber en misalignment, som kan vokse frem, når folk ikke er samlet hver dag.",
+  "Løn og aktier skal motivere til fremtidig værdi, ikke til at tage værdi nu. Thiel mener, at en CEO i en tidlig venture-støttet startup højst bør tjene 150.000 dollar om året, fordi højere løn gør ham mere til en forsvarer af status quo end til en, der arbejder med alle om at løse problemerne. Kontanter handler om nutiden, og selv bonusser opfordrer til kortsigtet værdiudtagning. <b>Equity</b> (aktier) er derimod det bedste redskab til at orientere folk mod fremtiden, men fordelingen er svær, fordi lige fordeling ofte virker urimelig. Derfor bør detaljerne holdes hemmelige.",
+  "Stiftelsen varer så længe, virksomheden skaber nye ting. Bob Dylans linje om, at den, der ikke er optaget af at blive født, er optaget af at dø, bruges som billede på, at en virksomheds stiftelse kun sker én gang. Det er i begyndelsen, at man kan sætte de regler, der holder folk på linje med værdi i fremtiden. Hvis reglerne er de rigtige, kan man forlænge stiftelsen ubegrænset og styre virksomheden mod nye ting i stedet for at forvalte en arv."
+ ],
+ "items": [
+  {
+   "k": "Historie",
+   "t": "Universets første øjeblikke",
+   "text": "For 13,8 milliarder år siden udvidede universet sig i sine allerførste mikrosekunder med en faktor på 10^30, altså en million trillion trillion. I de epoker, der kom og gik i de første øjeblikke, var fysikkens love anderledes end dem, vi kender i dag. Thiel bruger det til at vise, at begyndelser er kvalitativt anderledes end alt, der kommer efter. Det, der sker i begyndelsen, lægger rammerne for alt senere. »Beginnings are special.«"
+  },
+  {
+   "k": "Historie",
+   "t": "Forfatningskonventet i Philadelphia",
+   "text": "Thiel fortæller, at det var 227 år siden, at grundlæggerne samledes i Philadelphia, og at de i få måneder drøftede grundlæggende spørgsmål som, hvor meget magt den centrale regering skulle have, og hvordan repræsentationen i Kongressen skulle fordeles. Efter ratificeringen af Bill of Rights i 1791 er forfatningen kun ændret 17 gange. Thiel påpeger, at det er svært at ændre noget, der er bestemt tidligt, og at det sjældent sker, at man får en ny forfatningskonvention. Derfor har USA sine regler, selv hvor de er svære at forsvare."
+  },
+  {
+   "k": "Historie",
+   "t": "Luke Nosek og den forkerte match",
+   "text": "Luke Nosek var en af Thiels medstiftere i PayPal i 1999, og Thiel arbejder stadig sammen med ham i Founders Fund. Et år før PayPal investerede Thiel i en virksomhed, som Luke havde startet sammen med en anden. Det var Lukes første startup og et af Thiels første investeringer. Luke er en genial og excentrisk tænker, mens hans medstifter var en MBA-type, der ikke ville gå glip af guldfeberen i 90’erne. De mødtes til et netværksarrangement, talte lidt og besluttede at starte en virksomhed sammen. Virksomheden gik ned, og Thiel mistede sine penge."
+  },
+  {
+   "k": "Historie",
+   "t": "Box og CEO’ens lave løn",
+   "text": "Aaron Levie, CEO for Box, passede altid på med at betale sig selv mindre end alle andre i virksomheden. Fire år efter han havde startet Box, boede han stadig to blokke fra hovedkvarteret i en etværelses lejlighed, og den eneste møbel var en madras. Alle medarbejdere lagde mærke til hans åbenlyse engagement, og de efterlignede det. Thiel beskriver det som et loft over kontantløn: hvis CEO’en ikke tager den laveste løn i virksomheden, kan han tage den højeste, så længe den er beskeden."
+  },
+  {
+   "k": "Historie",
+   "t": "PayPals konsulent med kontant løn",
+   "text": "Ved PayPal hyrede man en konsulent, der skulle hjælpe med at forhandle lukrative forretningsudviklingsaftaler. Det eneste, han fik forhandlet igennem, var en daglig kontantløn på 5.000 dollar, og han nægtede at tage aktieoptioner som betaling. Thiel bruger historien til at vise, at de fleste faktisk ikke vil have aktier. Aktier er hverken likvide som kontanter, og de er bundet til ét bestemt selskab, så de er værdiløse, hvis selskabet ikke lykkes."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Motorkøretøjskontoret (DMV)",
+   "text": "Thiel bruger et eksempel fra det amerikanske motorkøretøjskontor, DMV, til at vise misalignment i det yderste. Som borgere er vi formelt medejere, og vores repræsentanter kontrollerer det, men ifølge Thiel er ejerskabet kun fiktivt. Ekspedienterne og de små tyranner, der driver kontoret, har den reelle besiddelse af deres små magtbeføjelser, og selv guvernøren og lovgivningen kan ikke ændre noget. Bureaukratiet bevæger sig sidelæns af inerti, og da ingen står til ansvar, er det misaligned med alle. Man kan ikke få bedre service ved at henvise til politisk teori."
+  },
+  {
+   "k": "Eksempel",
+   "t": "General Motors og topchefens aktier",
+   "text": "Topchefen i en stor virksomhed som General Motors ejer kun en lille, ubetydelig del af aktierne i forhold til hele selskabet. Han er derfor tilskyndet til at belønne sig selv gennem magten over driften frem for gennem ejerskabets værdi. Gode kvartalsresultater er nok til at holde hans høje løn og firmajet. Selv aktielønnen kan skabe forvrængning, hvis den belønner kortsigtede resultater, fordi det er mere lukrativt at skære omkostninger end at investere i planer, der først skaber værdi på længere sigt."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Tidlige ansatte og de store forskelle i aktier",
+   "text": "Tidlige ansatte får normalt mest aktier, fordi de tager mest risiko, men senere ansatte kan være lige så afgørende. En sekretær, der kom til eBay i 1996, kan have tjent 200 gange mere end sin erfarne chef, der kom i 1999. Graffitikunstneren, der malede Facebooks kontorvægge i 2005, fik aktier, der senere var værd 200 millioner dollar, mens en dygtig ingeniør, der kom i 2010, muligvis kun tjente 2 millioner. Thiel mener, at grundlæggerne bør holde detaljerne hemmelige, for en mail til hele virksomheden med alles andel ville være som en atombombe på kontoret."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Store bestyrelser og nonprofit-organisationer",
+   "text": "Når udefrakommende ser en nonprofitorganisation med dusinvis af mennesker i bestyrelsen, tænker de: »Look how many great people are committed to this organization!« Thiel mener, at en stor bestyrelse ikke udøver nogen effektiv tilsyn, og at den bare dækker over den mikrodiktator, der faktisk styrer. Et offentligt selskab har i gennemsnit ni bestyrelsesmedlemmer, fordi regler kræver større bestyrelser i børsnoterede selskaber. For en startup er det derfor en fejl at gøre bestyrelsen ekstra stor."
+  },
+  {
+   "k": "Taktik",
+   "t": "Hold bestyrelsen på tre",
+   "text": "Start med en bestyrelse på tre personer, og lad den aldrig overstige fem, medmindre virksomheden er børsnoteret. Vælg hvert medlem omhyggeligt, fordi ét problematisk medlem kan skade virksomheden og endda true dens fremtid. Undgå at gøre bestyrelsen ekstra stor, for så dækker den kun over ledelsen. »A board of three is ideal.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Ansæt kun fuldtidsfolk på holdet",
+   "text": "Alle, der arbejder for virksomheden, bør arbejde fuldtid og have enten aktieoptioner eller en fast løn. Konsulenter, deltidsfolk og fjernarbejde skaber en afstand, hvor interesserne kan glide fra hinanden. Undtagelser findes, fx at hyre eksterne advokater og revisorer, men de er ikke en del af holdet. Thiel bruger Ken Kesey til at sige det kort. »you’re either on the bus or off the bus.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Sæt et loft over CEO-lønnen",
+   "text": "Thiel spørger altid en stifter, der søger investering, hvad han vil betale sig selv i løn. Hans erfaring er, at en administrerende direktør i en tidlig, venturefinansieret startup aldrig bør få mere end 150.000 dollar om året. En høj løn giver direktøren grund til at forsvare status quo, mens en lav løn får ham til at arbejde for værdien af hele virksomheden. Lønnen sætter også standarden for alle andre. Aaron Levie fra Box tog altid mindre end alle andre i virksomheden, og en direktør kan også tage den højeste løn, så længe den er beskeden, fordi den så bliver et loft over kontantløn. »A company does better the less it pays the CEO«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Tildel aktier med omhu og hold detaljerne hemmelige",
+   "text": "Giv ikke alle lige mange aktier, for forskellige talenter og ansvar gør det urimeligt. Hold fordelingen hemmelig, og send aldrig en mail til hele virksomheden med alles andel. Brug aktier som det bedste redskab til at holde folk på linje med værdi i fremtiden, og læg mærke til, at den, der foretrækker aktier frem for kontanter, viser en forpligtelse til det lange sigt. »Equity is the one form of compensation that can effectively orient people toward creating value in the future.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Vælg en medstifter med fælles forhistorie",
+   "text": "Mød din medstifter længe, før I beslutter at starte, og undersøg, om I har en fælles forhistorie. Thiel studerer selv grundlæggerholdene, når han overvejer en investering, og vurderer både teknisk evne og, hvor godt stifterne kender hinanden og arbejder sammen. Undlad at starte med en person, du lige har mødt til et netværksarrangement, for det er ifølge Thiel bare at satse på et tilfælde. »Founders should share a prehistory before they start a company together«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Sæt reglerne tidligt",
+   "text": "Forhandl ejerskab, medarbejderaftaler og bestyrelsens sammensætning helt fra begyndelsen, for det er det eneste tidspunkt, hvor du kan sætte reglerne. Skriv reglerne sådan, at de holder folk på linje med værdi i fremtiden, og at virksomheden fortsat skaber nye ting frem for at forvalte succes. Det er den stiftelse, der kan forlænges. »only at the very start do you have the opportunity to set the rules that will align people toward the creation of value in the future.«"
+  }
+ ]
+}

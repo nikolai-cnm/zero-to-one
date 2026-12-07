@@ -1,0 +1,101 @@
+{
+ "nr": 7,
+ "t": "Følg pengene: Vi lever under en potenslov, ikke i en normal verden",
+ "orig": "Follow the Money",
+ "essence": "Vi lever under en potenslov, hvor få virksomheder og beslutninger betyder langt mere end resten, og derfor bør man satse koncentreret i stedet for at sprede sig.",
+ "forklaring": [
+  "Penge tiltrækker flere penge, og Thiel indleder med Matthæusevangeliets ord om, at den, der har, skal få mere. Einstein tilskrives udsagn om rentes rente, men Thiel påpeger, at citaterne ikke er belagt, og at misforståelsen netop understreger pointen om eksponentiel vækst. Det mønster, der ligger bag, kaldes <b>potensloven</b> (power law): en lille gruppe overgår alle andre med en stor margin. Vilfredo Pareto fandt i 1906, at 20 procent af befolkningen i Italien ejede 80 procent af jorden, og i både natur og samfund er fordelingerne ofte lige så skæve. Thiels konklusion er, at vi ikke lever i en normal verden, men under en potenslov.",
+  "Venturekapital er det felt, hvor potensloven er tydeligst. En venturefond samler penge fra institutioner og velhavere, investerer i tidlige teknologivirksomheder og tager typisk 20 procent af afkastet, når det lykkes. Fonden tjener kun, når porteføljevirksomhederne bliver mere værd og enten går på børsen eller bliver købt, og den har typisk en levetid på ti år. De fleste virksomheder fejler, så fonden taber først penge. Investorerne antager ofte en normalfordeling, hvor dårlige virksomheder fejler, middelmådige står stille, og gode fordobles. Afkastet følger i stedet en potenslov, så en lille håndfuld virksomheder overgår alle andre, og den bredspredte strategi ender ofte med en portefølje af fiaskoer.",
+  "Thiel bruger sin egen fond, Founders Fund, til at vise mønsteret. Facebook var den bedste investering i fonden fra 2005 og gav mere end alle de andre tilsammen, og Palantir var den næstbedste. Den største hemmelighed i venturebranchen er ifølge Thiel, at den bedste investering i en succesfuld fond er lig med eller overgår resten af fonden tilsammen. Det fører til to mærkelige regler: Man skal kun investere i virksomheder, der kan give hele fondens værdi tilbage, og fordi den første regel er så snæver, kan der ikke være andre regler. Andreessen Horowitz fik 312 gange sit beløb i Instagram, men det var stadig for lidt til en fond på 1,5 milliarder dollar.",
+  "Hvorfor ser professionelle investorer så ikke potensloven? Mønsteret bliver først tydeligt over tid, og i de tidlige år ligner de virksomheder, der kan blive monopoler, hinanden meget. Efter ti år er porteføljen delt i én dominerende investering og alt andet, mens det, investorer oplever dagligt, er relative forskelle mellem succes og mindre succes. Venture-investorer bruger desuden meget tid på de problematiske virksomheder, fordi ingen vil opgive en investering. Potensloven er skjult, fordi den er så dominerende: under én procent af nye amerikanske virksomheder får venturefinansiering, men de skaber 11 procent af jobbene i den private sektor.",
+  "Potensloven angår ikke kun investorer, for alle er investorer. En iværksætter investerer sin tid i en startup, og den, der vælger en karriere, satser på, at arbejdet bliver værdifuldt om årtier. Det gamle råd om ikke at lægge alle æggene i én kurv bygger på en diversificeret portefølje. Thiel mener, at man ikke kan diversificere et liv, fordi man hverken kan drive dusinvis af virksomheder samtidig eller holde dusinvis af lige mulige karrierer i reserve. Skolen lærer det modsatte: de fleste timer varer 45 minutter uanset fag, og universiteter lover »excellence«. Thiel kalder påstanden om, at det ikke betyder noget, hvad man laver, for helt falsk.",
+  "Potensloven gør, at forskellen mellem virksomheder er større end forskellen mellem roller inde i dem. Derfor bør man ikke automatisk starte egen virksomhed, men søge ind i en hurtigt voksende virksomhed, der kan blive enorm. Den, der selv starter, skal huske, at de vigtigste ting er enkeltstående: Ét marked er sandsynligvis bedre end alle andre, én distributionsstrategi dominerer, og bestemte øjeblikke betyder mere end andre. Thiel slutter med, at man ikke kan stole på en verden, der benægter potensloven, og at det sjældent er indlysende, hvad der er vigtigst. Det kræver derfor eftertanke at placere sine handlinger på kurven."
+ ],
+ "items": [
+  {
+   "k": "Historie",
+   "t": "Einstein og rentes rente",
+   "text": "Thiel åbner kapitlet med Matthæusevangeliets ord: »For whoever has will be given more, and they will have an abundance.« Einstein tilskrives populære citater om rentes rente som »the eighth wonder of the world«, men der findes ingen dokumentation for, at han sagde det. Misforståelsen forstærker dog budskabet, fordi Einstein ifølge Thiel fortsætter med at tjene renter fra graven ved at få kredit for ting, han aldrig sagde. Thiel bruger det til at understrege, at man aldrig må undervurdere eksponentiel vækst. Han påpeger også, at nogle få mennesker bliver citeret konstant, mens de fleste udsagn bliver glemt."
+  },
+  {
+   "k": "Historie",
+   "t": "Pareto og ærteplanten",
+   "text": "I 1906 opdagede økonomen Vilfredo Pareto det mønster, der senere fik navnet 80-20-reglen. Han bemærkede, at 20 procent af befolkningen i Italien ejede 80 procent af jorden. Det virkede for ham lige så naturligt som, at 20 procent af ærteplanterne i hans have gav 80 procent af ærterne. Thiel bruger eksemplet til at vise, at et lille antal radikalt overgår alle andre, og at mønsteret findes overalt i den naturlige og sociale verden."
+  },
+  {
+   "k": "Historie",
+   "t": "Andreessen Horowitz og Instagram",
+   "text": "I 2010 investerede Andreessen Horowitz 250.000 dollar i Instagram. To år senere købte Facebook virksomheden for en milliard dollar, og Andreessen fik 78 millioner dollar. Det var et afkast på 312 gange på under to år, og Thiel kalder det en fænomenal gevinst, der passer til firmaets ry. Men i en fond på 1,5 milliarder dollar skulle man, hvis man kun skrev checks på 250.000 dollar, finde 19 Instagrams bare for at gå i nul. Derfor investerer investorer typisk langt mere i en virksomhed, der er værd at finansiere. Andreessen ville have investeret mere i de senere runder, men var forhindret af en tidligere investering."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Founders Funds 2005-fond",
+   "text": "Facebook var den bedste investering i Founders Funds fond fra 2005, og den gav mere end alle de øvrige investeringer tilsammen. Palantir var den næstbedste, og den skulle ifølge Thiel give mere end alle andre investeringer undtagen Facebook tilsammen. Mønsteret findes ifølge Thiel i alle fondene. Venturebranchens største hemmelighed er derfor, at den bedste investering i en succesfuld fond er lig med eller overgår resten af fonden. Gevinsten sidder altså i de få."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Fem til syv virksomheder pr. fond",
+   "text": "Founders Fund fokuserer på fem til syv virksomheder i hver fond, og hver af dem skal kunne blive en milliardvirksomhed ud fra sine unikke fundamentale egenskaber. Thiel forklarer, at man, når man flytter fokus fra virksomhedens substans til, om den passer ind i en diversificeret afdækningsstrategi, begynder at ligne en lodseddelkøber. Og når man tror, at man spiller lotteri, har man allerede forberedt sig psykologisk på at tabe. Derfor er den skarpe investeringsregel en forudsætning for hele strategien."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Jordskælv, byer og monopoler",
+   "text": "De mest destruktive jordskælv er mange gange kraftigere end alle mindre jordskælv tilsammen. De største byer overgår alle mindre byer tilsammen. Monopolvirksomheder fanger mere værdi end millioner af udifferentierede konkurrenter. Thiel kalder potensloven for universets lov, fordi eksponentielle ligninger beskriver stærkt ulige fordelinger, og den er så gennemgribende, at man sjældent lægger mærke til den."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Venturebranchen i tal",
+   "text": "Under én procent af alle nye virksomheder i USA hvert år modtager venturefinansiering, og venturekapital udgør under 0,2 procent af BNP. Venturestøttede virksomheder skaber 11 procent af alle private jobs og omsætning svarende til 21 procent af BNP. De tolv største teknologivirksomheder er alle venturefinansierede, og tilsammen er de værd over to billioner dollar, mere end alle andre teknologivirksomheder tilsammen. Thiel mener, at de få resultater påvirker hele økonomien uforholdsmæssigt. Mange uden for Silicon Valley tænker på venturekapital som noget lille og særpræget, ligesom ABC's Shark Tank, bare uden reklamer."
+  },
+  {
+   "k": "Eksempel",
+   "t": "En tænkt fond med ti virksomheder",
+   "text": "Thiel forestiller sig en investor, der placerer penge i ti virksomheder, som hver har potentiale til at blive et monopol. Det er allerede en usædvanlig disciplineret portefølje. I de første år ligner virksomhederne hinanden, og forskellen mellem eksponentiel og lineær vækst er ikke tydelig. Nogle fejler, mens andre begynder at lykkes, og værdierne begynder at divergere. Efter ti år er porteføljen ikke delt mellem vindere og tabere, men mellem én dominerende investering og alt andet."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Investorernes dagligdag",
+   "text": "Investorer bruger det meste af tiden på nye investeringer og på virksomheder i den tidlige fase, og derfor er de fleste af dem per definition gennemsnitlige. De forskelle, som investorer og iværksættere ser dagligt, er mellem relative grader af succes, ikke mellem eksponentiel dominans og fiasko. Fordi ingen vil opgive en investering, bruger VC'er mere tid på de mest problematiske virksomheder end på de mest succesfulde. Thiel mener, at hvis selv specialister i hurtigt voksende startups overser potensloven, er det ikke overraskende, at alle andre gør det. Potensfordelinger er så store, at de gemmer sig lige for øjnene."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Skolens 45-minutters timer",
+   "text": "Hver time i high school varer 45 minutter, uanset faget, og alle elever går i samme tempo. På college sikrer ambitiøse studerende sig ved at samle en række eksotiske og mindre færdigheder. Universiteter taler om »excellence«, og kataloger på hundrede sider, arrangeret alfabetisk efter fag, skal berolige os med, at »it doesn’t matter what you do, as long as you do it well«. Thiel kalder det helt falsk, fordi det faktisk betyder noget, hvad man laver."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Ejerskab af 0,01 procent af Google",
+   "text": "Thiel skriver, at man kan eje 100 procent af sin egen virksomhed, hvis man selv finansierer den fuldt ud, men at man så ejer 100 procent af ingenting, hvis den fejler. Det at eje 0,01 procent af Google var ifølge ham over 35 millioner dollar, da han skrev bogen. Pointen er, at forskellen mellem virksomheder dværger forskellen mellem roller i dem. Derfor kan ejerskab af en enkelt vinder være mere værd end en lang karriere med mindre udsving."
+  },
+  {
+   "k": "Taktik",
+   "t": "Spørg om din mulighed kan blive stor nok",
+   "text": "Før du bruger tid på en mulighed, så spørg, om den har potentiale til at blive stor nok til at bære din karriere. Thiels første regel for investorer er streng, og den eliminerer de fleste mulige investeringer. Brug den samme strenghed, når du vælger, hvor du lægger dine år. Hvis svaret er nej, er det sandsynligvis ikke det rigtige sted for dig at satse. Thiel skriver: »First, only invest in companies that have the potential to return the value of the entire fund.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Fokusér ubarmhjertigt på det, du er god til",
+   "text": "Lav en liste over tre ting, du er rigtig god til, og tjek hvilke af dem der sandsynligvis har værdi om ti år. Thiel mener, at man skal fokusere ubarmhjertigt på det, man er god til, men først tænke grundigt over, om det bliver værdifuldt i fremtiden. Vælg den mulighed, der har det bedste svar, og lad den vokse. Hold dig fra mange små sidespor, som kun spreder din tid. Thiel skriver: »focus relentlessly on something you’re good at doing«."
+  },
+  {
+   "k": "Taktik",
+   "t": "Tjek om dit arbejde bliver værdifuldt om årtier",
+   "text": "Tag en pause og overvej, om den type arbejde, du laver, sandsynligvis har værdi om flere årtier. Thiel mener, at valget af karriere er en investering i den overbevisning. Hvis du er usikker, så find ud af, hvilke områder der vokser, og hvilke der stagnerer. Det er ikke en øvelse i at vælge den sikre vej, men i at vælge den, der har fremtid. Thiel skriver: »When you choose a career, you act on your belief that the kind of work you do will be valuable decades from now.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Overvej at joine en vinder frem for at starte selv",
+   "text": "Hvis du har lyst til at starte en virksomhed, så overvej først at arbejde i en hurtigt voksende virksomhed, som kan blive enorm. Thiel mener, at mange i dag starter egne virksomheder, selv om det ofte ikke er det bedste valg. Indtag en ydmyg holdning til, hvor stor forskellen mellem virksomheder kan være. Brug din tid på at finde den rigtige virksomhed, før du selv forsøger dig. Thiel skriver, at man kan se, hvor stor gevinsten kan være, ved at »joining the very best company while it’s growing fast«."
+  },
+  {
+   "k": "Taktik",
+   "t": "Diversificer ikke dig selv",
+   "text": "Spred ikke din tid på dusinvis af mulige karrierer eller projekter, som du holder i reserve. Thiel mener, at en enkelt person ikke kan diversificere sit liv på den måde, fordi det kun giver en svag position. Vælg i stedet én retning, og lad den få dine bedste år. Find ud af, hvor du kan have størst effekt, og begræns dig til det. Thiel skriver: »an individual cannot diversify his own life by keeping dozens of equally possible careers in ready reserve.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Find de få øjeblikke, der betyder mest",
+   "text": "Gennemgå din egen kalender og dine beslutninger, og spørg, hvilke få øjeblikke der faktisk påvirker resultatet. Thiel mener, at tid og beslutningstagning følger potensloven, så få øjeblikke betyder langt mere end andre. Gør de vigtige beslutninger med ekstra omhu, og brug mindre energi på det resterende. Hold øje med, hvor din indsats har størst effekt. Thiel skriver: »Time and decision-making themselves follow a power law, and some moments matter far more than others«."
+  }
+ ]
+}

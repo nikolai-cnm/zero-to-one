@@ -1,0 +1,162 @@
+{
+ "nr": 5,
+ "t": "Værdien ligger i fremtidige pengestrømme, så målet er at være den sidste, der bevæger sig",
+ "orig": "Last Mover Advantage",
+ "essence": "En virksomheds værdi er summen af dens fremtidige pengestrømme, og et monopol har kun værdi, hvis det kan holde i fremtiden, så målet er at dominere en lille niche og skalere derfra.",
+ "forklaring": [
+  "Et monopol er kun en god forretning, hvis det kan holde i fremtiden. Thiel sammenligner New York Times Company med Twitter. Begge har et par tusind ansatte og giver millioner af mennesker en måde at få nyheder på. Da Twitter kom på børsen i 2013, var virksomheden værd 24 mia. dollar, mere end tolv gange Times' markedsværdi, selv om Times tjente 133 mio. dollar i 2012, mens Twitter tabte penge. Forklaringen er, at en virksomheds værdi i dag er <b>summen af de penge, den vil tjene i fremtiden</b>, diskonteret til nutidsværdi. Investorerne forventer, at Twitter kan tage monopolprofit det næste årti, mens avisernes monopoldage er forbi.",
+  "Forskellen mellem lavvækstvirksomheder og tech-virksomheder viser sig tydeligst, når man diskonterer pengestrømmene. En gammel virksomhed som en avis kan holde sin værdi, hvis den fastholder de nuværende pengestrømme i fem eller seks år. Virksomheder med nære substitutter ser deres overskud konkurreret væk, og restauranter og natklubber er de yderste eksempler. Tech-virksomheder følger den modsatte bane. De taber ofte penge de første år, fordi det tager tid at bygge noget værdifuldt, og størstedelen af deres værdi ligger 10 til 15 år ude i fremtiden. PayPal var i marts 2001 endnu ikke profitabel, men 75 pct. af nutidsværdien kom fra overskud i 2011 og senere.",
+  "Vækst og holdbarhed er ikke det samme, og Thiel advarer mod at lade sig styre af det, der er let at måle. Ugentlige aktive brugere, månedlig omsætning og kvartalsregnskaber kan se fine ud, mens dybere problemer, der truer virksomhedens holdbarhed, bliver overset. Zynga og Groupon voksede hurtigt, og væksten trak opmærksomheden væk fra de langsigtede udfordringer. Det afgørende spørgsmål er derfor, om virksomheden stadig findes om et årti. Tallene alene kan ikke svare på det, og man må tænke kritisk over virksomhedens kvalitative egenskaber.",
+  "Thiel beskriver fire kendetegn, der typisk findes i et monopol: <b>proprietær teknologi</b>, <b>netværkseffekter</b>, <b>skalaøkonomi</b> og <b>branding</b>. Det er ikke en tjekliste, man kan krydse af i, og der findes ingen genvej til monopol. Analysen kan dog hjælpe med at tænke over, hvordan virksomheden kan blive holdbar. Proprietær teknologi er det mest substantielle af de fire, fordi det gør produktet svært eller umuligt at kopiere. Netværkseffekter gør et produkt mere nyttigt, jo flere der bruger det. Skalaøkonomi betyder, at de faste omkostninger fordeles over stadig flere salg, og et brand er ifølge definitionen virksomhedens eget monopol.",
+  "For at teknologi skaber et reelt monopol, skal det være mindst ti gange bedre end sit nærmeste substitut på en vigtig dimension. Mindre forbedringer opfattes som marginale og er svære at sælge, især i et allerede overfyldt marked. Det kan ske ved at opfinde noget helt nyt eller ved at forbedre en eksisterende løsning markant, som PayPal gjorde for betalinger på eBay. Netværkseffekter kræver, at produktet er værdifuldt for de allerførste brugere, når netværket endnu er småt. Xanadu er et advarende eksempel, fordi teknologien kun kunne virke i stor skala. Derfor begynder netværksvirksomheder ofte med små markeder, som Facebook på Harvard.",
+  "Skalaøkonomi er særlig stærk for softwarevirksomheder, fordi marginalomkostningen ved en ekstra kopi er tæt på nul. En yogastudie kan derimod kun betjene et bestemt antal kunder, og den får aldrig den skala, en softwareingeniør kan opnå. Brandet kan ikke stå alene. Apples brand virker, fordi det bygger på reel substans i form af teknologi, produktion i stor skala og et økosystem af udviklere. Thiel advarer mod at starte med brand frem for substans og tager Yahoo! under Marissa Mayer som eksempel. Han mener, at ingen teknologivirksomhed kan bygges på branding alene.",
+  "Et monopol bygges ved at vælge markedet omhyggeligt og ekspandere bevidst. Start småt og dominér en niche, og skalér derefter gradvist til nabomarkeder, sådan som Amazon og eBay gjorde. Undgå at disruptere, fordi det hurtigt bliver til konkurrence, som koster tid og overskud. Thiel bruger udtrykket <b>last mover</b> om den, der laver den sidste store udvikling i et marked og dermed nyder årtiers monopolprofit. Han henviser til skakmesteren José Raúl Capablanca, der sagde, at man må studere slutspillet før alt andet."
+ ],
+ "items": [
+  {
+   "k": "Historie",
+   "t": "Zynga og Hollywood-problemet",
+   "text": "Zynga fik tidlige succeser med spil som Farmville og påstod at have en »psychometric engine«, der kunne vurdere, hvor tiltalende nye udgivelser var. Men virksomheden stod over for samme problem som ethvert Hollywood-studie: hvordan man pålideligt producerer en konstant strøm af populær underholdning til et omskifteligt publikum. Thiel skriver, at ingen ved svaret. Den hurtige vækst gjorde, at ledere og investorer blev distraheret fra de langsigtede udfordringer. Det er et eksempel på, hvordan kortsigtet vækst kan skjule en svag holdbarhed."
+  },
+  {
+   "k": "Historie",
+   "t": "Groupon og de tilbagevendende kunder",
+   "text": "Groupon voksede hurtigt, da hundredtusindvis af lokale virksomheder prøvede produktet. Men det var sværere end ventet at få de virksomheder til at blive gengangere. Væksten gav et billede af, at forretningen var stærk, mens det egentlige spørgsmål om kundernes fastholdelse lå i skyggen. Thiel bruger Groupon til at vise, hvordan målinger af vækst kan dække over problemer, der først bliver synlige senere. Netop det gør det svært at vurdere, om forretningen er holdbar."
+  },
+  {
+   "k": "Historie",
+   "t": "Xanadu og netværket, der aldrig blev til",
+   "text": "I 1960 satte det lidt donkiotiske firma Xanadu sig for at bygge et tovejs kommunikationsnetværk mellem alle computere, en tidlig og synkron udgave af nettet. Efter mere end tre årtiers mislykkede forsøg lukkede Xanadu, lige da nettet blev almindeligt. Thiel mener, at teknologien sandsynligvis ville have virket i stor skala, men den kunne kun virke i stor skala. Den krævede, at alle computere kom med i netværket samtidig, og det var aldrig sandsynligt, at det skulle ske."
+  },
+  {
+   "k": "Historie",
+   "t": "Facebook starter på Harvard",
+   "text": "Facebook startede med kun Harvard-studerende. Mark Zuckerbergs første produkt var designet til at få alle sine klassekammerater tilmeldt, ikke til at tiltrække alle mennesker på jorden. Thiel bruger eksemplet til at vise, at netværksvirksomheder næsten altid begynder i meget små markeder. Det er grunden til, at succesfulde netværksvirksomheder sjældent startes af MBA-typer, fordi de første markeder er så små, at de næppe engang ser ud som forretningsmuligheder."
+  },
+  {
+   "k": "Historie",
+   "t": "PalmPilot-produktet uden kunder",
+   "text": "PayPals første produkt lod folk sende penge til hinanden via PalmPilots. Det var interessant teknologi, og ingen andre lavede det. Men verdens millioner af PalmPilot-brugere var ikke samlet et sted, de havde lidt til fælles, og de brugte deres enheder kun lejlighedsvis. Thiel siger, at ingen havde brug for produktet, og at PayPal derfor ikke havde nogen kunder. Det var en lektie, som virksomheden tog med sig."
+  },
+  {
+   "k": "Historie",
+   "t": "eBays PowerSellers",
+   "text": "I slutningen af 1999 havde eBay nogle få tusinde højvolumen-sælgere, de såkaldte PowerSellers. Efter tre måneders målrettet indsats betjente PayPal 25 pct. af dem. Thiel mener, at det var meget lettere at nå nogle få tusinde mennesker, der virkelig havde brug for produktet, end at konkurrere om opmærksomheden hos millioner af spredte individer. Her fandt PayPal sin første succes."
+  },
+  {
+   "k": "Historie",
+   "t": "Amazon begynder med bøger",
+   "text": "Jeff Bezos' grundlæggende vision var at dominere al online detailhandel, men han begyndte bevidst med bøger. Der var millioner af bøger at katalogisere, men de havde nogenlunde samme form og var nemme at sende. Nogle af de sjældent solgte bøger, som var mindst lønsomme at have på lager i en almindelig butik, tiltrak også de mest entusiastiske kunder. Amazon blev den dominerende løsning for folk langt fra en boghandel eller for dem, der ledte efter noget usædvanligt. Derefter valgte Amazon at udvide til nærliggende markeder: cd'er, videoer og software."
+  },
+  {
+   "k": "Historie",
+   "t": "Barnes & Noble og »book broker«",
+   "text": "Da Amazon lancerede i 1995, kunne det kalde sig »Earth's largest bookstore«, fordi det ikke behøvede at have bøgerne fysisk på lager. Det bestilte titlen hos leverandøren, når en kunde afgav en ordre. Barnes & Noble, der var meget utilfreds, anlagde en retssag tre dage før Amazons børsnotering. Søgsmålet påstod, at Amazon uretmæssigt kaldte sig en »bookstore«, mens det i virkeligheden var en »book broker«. Thiel bruger sagen til at vise, hvor stor effekt en forbedring på ti gange kan have."
+  },
+  {
+   "k": "Historie",
+   "t": "Beanie Baby-handelen på eBay",
+   "text": "Da eBay lancerede sin auktionsplads i 1995, behøvede den ikke hele verden for at tage den i brug. Produktet fungerede godt for intensivt interesserede grupper, som Beanie Baby-entusiasterne. Efter at eBay havde monopoliseret Beanie Baby-handelen, sprang det ikke direkte til at sælge sportsbiler eller industrielt overskudslager. Det blev ved med at henvende sig til småhobbyister, indtil det blev den mest pålidelige markedsplads for folk, der handlede online, uanset hvad varen var."
+  },
+  {
+   "k": "Historie",
+   "t": "Auktionsmodellens grænse",
+   "text": "Auktionsmodellen fungerer bedst for individuelt særprægede produkter som mønter og frimærker. Den fungerer dårligere for varer, der er ensartede. Folk vil ikke byde på blyanter eller papirlommetørklæder, så det er bekvemt at købe dem hos Amazon. Thiel bruger eksemplet til at vise, at skalering kan have skjulte forhindringer. eBay er stadig et værdifuldt monopol, men det er mindre, end folk havde forventet i 2004."
+  },
+  {
+   "k": "Historie",
+   "t": "Tabletter før iPad",
+   "text": "Før 2010 var tabletcomputere så dårlige, at markedet praktisk talt ikke eksisterede. Microsoft udsendte »Windows XP Tablet PC Edition« i 2002, og Nokia udgav sin »Internet Tablet« i 2005, men begge var besværlige at bruge. Så kom Apple med iPad. Thiel mener, at designforbedringer er svære at måle, men at Apple klart forbedrede alt, der var kommet før, med mindst en størrelsesorden. Tabletter gik dermed fra ubrugelige til nyttige."
+  },
+  {
+   "k": "Historie",
+   "t": "Steve Jobs skærer i produktlinjerne",
+   "text": "Da Steve Jobs vendte tilbage til Apple, gjorde han ikke kun virksomheden til et cool sted at arbejde. Han skar kraftigt i produktlinjerne for at fokusere på de få muligheder for forbedringer på ti gange. Thiel bruger eksemplet til at vise, at branding ikke kan erstatte substans, og at en virksomhed skal koncentrere sig om det, der virkelig betyder noget."
+  },
+  {
+   "k": "Historie",
+   "t": "Marissa Mayer og Yahoo!",
+   "text": "Siden midten af 2012 har Marissa Mayer været administrerende direktør for Yahoo!, og hun har arbejdet på at gøre den tidligere populære internetgigant cool igen. I et enkelt tweet opsummerede Yahoo! planen som en kæde: »people then products then traffic then revenue«. Virksomheden fornyede sit logo, købte populære startups som Tumblr og fik medieopmærksomhed for Mayers egen stjernekraft. Thiel spørger, hvilke produkter Yahoo! rent faktisk vil skabe."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Twitter og New York Times",
+   "text": "Begge virksomheder ansætter et par tusind mennesker og giver millioner af mennesker en måde at få nyheder på. Da Twitter kom på børsen i 2013, var den værd 24 mia. dollar, mere end 12 gange Times' markedsværdi. Times tjente 133 mio. dollar i 2012, mens Twitter tabte penge. Forskellen ligger i forventningerne til fremtidige pengestrømme: Twitter forventes at tage monopolprofit i det næste årti, mens avisernes monopoldage er forbi."
+  },
+  {
+   "k": "Eksempel",
+   "t": "LinkedIns værdiansættelse",
+   "text": "I begyndelsen af 2014 havde LinkedIn en markedsværdi på 24,5 mia. dollar. Virksomheden havde under 1 mia. dollar i omsætning, og den havde 21,6 mio. dollar i nettoindtægt for 2012. Tallene kan se ud, som om investorerne er blevet gale. Thiel mener derimod, at værdiansættelsen giver mening, når man ser på virksomhedens forventede fremtidige pengestrømme."
+  },
+  {
+   "k": "Eksempel",
+   "t": "PayPal fremskrevet i 2001",
+   "text": "I marts 2001 havde PayPal endnu ikke tjent penge, men omsætningen voksede 100 pct. år over år. Da Thiel fremskrev virksomhedens fremtidige pengestrømme, fandt han, at 75 pct. af nutidsværdien kom fra overskud i 2011 og senere, og virksomheden havde da kun været i drift i 27 måneder. Tallet var en undervurdering. I dag vokser PayPal med cirka 15 pct. årligt, diskonteringsrenten er lavere end for et årti siden, og det meste af værdien ser nu ud til at komme fra 2020 og senere."
+  },
+  {
+   "k": "Eksempel",
+   "t": "100.000 bøger mod ti gange flere",
+   "text": "En almindelig boghandel kan have omkring 100.000 bøger på hylderne. Amazon kunne tilbyde mindst ti gange så mange, fordi det ikke behøvede lager, men bestilte titlen hos leverandøren, når der kom en ordre. Thiel bruger forskellen til at illustrere en forbedring på ti gange, og han kalder den et kvantespring, der var så effektivt, at boghandelskæden Barnes & Noble gik til retten."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Yogastudiet mod softwareskala",
+   "text": "En yogastudie kan kun betjene et bestemt antal kunder, og selv om man ansætter flere instruktører og åbner flere lokaler, forbliver marginerne lave. Der kommer aldrig et punkt, hvor en lille kerne af talentfulde mennesker kan levere noget værdifuldt til millioner af kunder, sådan som softwareingeniører kan. Thiel bruger eksemplet til at vise, hvorfor serviceforretninger er svære at gøre til monopoler."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Twitter og skalaen",
+   "text": "Twitter havde allerede mere end 250 mio. brugere, og virksomheden behøvede ikke at tilføje mange specialfunktioner for at tiltrække flere. Thiel ser ingen iboende grund til, at væksten skulle stoppe. Eksemplet illustrerer, at en god startup bør have potentiale til stor skala indbygget i sit første design."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Apples brand og dets fundament",
+   "text": "Apples brand bygger på produkternes udseende og materialer, på Apple Stores' minimalistiske design og kontrol over kundeoplevelsen, på reklamekampagner, premiumprisning og Steve Jobs' personlige karisma. Thiel forklarer, at de synlige elementer kan efterlignes, men at de ikke virker uden substans. Apple har proprietær teknologi i både hardware og software, produktion i så stor skala, at den dominerer prisen på de materialer, den køber, og stærke netværkseffekter fra sit indholdsøkosystem."
+  },
+  {
+   "k": "Taktik",
+   "t": "Beregn den fremtidige pengestrøm",
+   "text": "Opstil en simpel model for virksomhedens forventede overskud i de kommende år, og diskonter tallene til nutidsværdi. Sammenlign den værdi med det, man ville betale i dag, før man vælger strategi. Thiel formulerer princippet således: »Simply stated, the value of a business today is the sum of all the money it will make in the future.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Stil ti-års-spørgsmålet",
+   "text": "Ved hver større beslutning skal man skrive ned, hvordan virksomheden ser ud om ti år, og hvorfor den stadig skal findes. Lad det svar veje tungere end de ugentlige eller kvartalsvise tal. Det kræver, at man tænker kritisk over de kvalitative egenskaber ved forretningen. Thiel formulerer det således: »will this business still be around a decade from now?«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Test om forbedringen er ti gange bedre",
+   "text": "Sammenlign produktet med det nærmeste substitut på den vigtigste dimension. Hvis forbedringen kun er lille, vil kunderne opfatte den som marginal og være svære at overbevise, især i et overfyldt marked. Vælg enten en markant forbedring eller et andet område. Thiel formulerer det således: »Anything less than an order of magnitude better will probably be perceived as a marginal improvement.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Start med et for lille marked",
+   "text": "Vælg en lille, koncentreret gruppe af særlige mennesker, som få eller ingen konkurrenter betjener, og bevis produktet der. Hvis markedet virker for stort, er det sandsynligvis for stort, og det er lettere at dominere et lille marked end et stort. Thiel formulerer det således: »Always err on the side of starting too small.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Gør netværksproduktet værdifuldt for de første",
+   "text": "Når man bygger et netværksprodukt, skal man kunne levere værdi til de første brugere, selv når netværket stadig er småt. Det kan betyde at starte med en lille, afgrænset gruppe, sådan som Facebook begyndte med Harvard-studerende. Thiel formulerer det således: »your product is valuable to its very first users when the network is necessarily small.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Skalér fra niche til nabomarkeder i rækkefølge",
+   "text": "Start med at dominere én niche, og udvid derefter gradvist til nærliggende og lidt bredere markeder, i en rækkefølge der giver mening. Amazon gik fra bøger til cd'er, videoer og software, før det blev en generel butik. Thiel formulerer det således: »Sequencing markets correctly is underrated, and it takes discipline to expand gradually.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Undgå at angribe etablerede konkurrenter",
+   "text": "Når man planlægger udvidelse til nabomarkeder, skal man undgå at angribe de etablerede virksomheder direkte. Lad skabelsen af noget nyt være det centrale i forretningen, frem for at definere sig ud fra modstand mod andre. Thiel formulerer det således: »avoid competition as much as possible.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Byg brandet på substans",
+   "text": "Før man investerer i reklame, butikker eller prisniveau, skal man skrive ned, hvilke teknologier, netværkseffekter eller skalafordele der bærer produktet. Først derefter giver brandet mening som forstærker af monopolet. Thiel formulerer det således: »Beginning with brand rather than substance is dangerous.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Planlæg ud fra slutspillet",
+   "text": "Start planen med det endelige mål, nemlig at lave den sidste store udvikling i markedet, og tilrettelæg de tidlige skridt derefter. Det er den bevægelse, der giver årtiers monopolprofit. Thiel henviser til Capablanca og formulerer det således: »you must study the endgame before everything else.«"
+  }
+ ]
+}

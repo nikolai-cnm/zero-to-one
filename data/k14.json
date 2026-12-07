@@ -1,0 +1,87 @@
+{
+ "nr": 14,
+ "t": "Grundlæggerens paradoks: virksomheder har brug for usædvanlige ledere, og de er samtidig farlige",
+ "orig": "The Founder's Paradox",
+ "essence": "En grundlægger med markante og modsatrettede træk kan bringe virksomheden videre end en udskiftelig manager, men hans særhed kan også blive en risiko, både for virksomheden og for ham selv.",
+ "forklaring": [
+  "Af de seks personer, der startede PayPal, havde fire bygget bomber i gymnasiet, og fem var 23 år eller yngre. Fire var født uden for USA, og tre var flygtet hertil fra kommunistiske lande. Thiel spørger, om grundlæggere egentlig er usædvanlige, eller om vi bare husker og overdriver det mest usædvanlige ved dem. Kapitlet handler om, hvilke personlige træk der betyder noget for en grundlægger. Det er både stærkere og farligere for en virksomhed at blive ledet af et særpræget individ end af en udskiftelig manager.",
+  "De fleste mennesker ligger i midten af en klokkekurve, men grundlæggere ser ud til at følge en <b>omvendt normalfordeling</b>, hvor de ligger yderst i begge ender. Det mest mærkelige er, at grundlæggernes træk er modsætninger, som normalt ikke kan eksistere samtidigt. En startup-direktør kan være pengefattig og millionær på papiret, svinge mellem sur kværulant og tiltrækkende karisma, og næsten alle succesfulde iværksættere er både insidere og outsidere. Thiel nævner medfødte træk, påvirkning fra miljøet, strategisk overdrivelse og at omverdenen overdriver. Cyklussen starter ofte med usædvanlige mennesker, der handler og fremstår endnu mere usædvanligt, fordi omverdenen forstærker det.",
+  "Richard Branson og Sean Parker illustrerer mønsteret. Branson startede sin første virksomhed som 16-årig og grundlagde Virgin Records som 22-årig, og medierne gjorde ham til en hel række konger, fra »The Virgin King« til »The Ice King«. Parker var som gymnasieelev en omhyggelig hacker, og tre år efter en anholdelse var han med til at stifte Napster, der fik 10 millioner brugere i sit første år. Senere blev han Facebooks første præsident, men han måtte træde tilbage i 2005 midt i anklager om narkotikabrug, og det gjorde ham kun mere berømt. Thiel spørger, om de to er almindelige forretningsfolk, der løftes af PR, eller født med et talent for branding, og svarer, at de måske er begge dele.",
+  "Myter har altid haft brug for ekstreme figurer. Oedipus blev forladt som spæd, endte i et fremmed land og blev alligevel en god konge, der kunne løse Sfinksens gåde. Romulus og Remus var født af kongeligt blod, men da de skulle grundlægge Rom, dræbte Romulus sin bror, og Thiel ser ham som lovgiver og lovbryder på én gang. En <b>syndebuk</b> er samtidig svag, fordi han ikke kan standse sin egen ofring, og magtfuld, fordi han kan afværge konflikten ved at tage skylden. Thiel konkluderer, at »every king was a living god, and every god a murdered king«, og at moderne konger måske blot er syndebukke, der har udskudt deres egen henrettelse.",
+  "Berømte mennesker og tekniske grundlæggere lider ofte lignende skæbner. Elvis, Michael Jackson og Britney Spears blev hævet til tronen, og da de faldt, faldt de hårdt. Thiel mener, at vi både tilbeder og foragter teknologigrundlæggere, ligesom vi gør med stjerner. Howard Hughes var født rig og fløj sine egne fly til verdensrekorder, men efter et alvorligt flystyrt i 1946 gik han fra ærefrygt til medlidenhed. Thiel viser også, hvordan 27-klubben har gjort tidlig død til en myte om udødelighed.",
+  "Bill Gates og Steve Jobs viser, hvor meget en grundlægger betyder for en virksomhed. Microsoft havde 90 procent af markedet for operativsystemer i 2000, men retssagen og opdelingsdommen kostede Gates den fulde opmærksomhed, og selv om appelretten omstødte opdelingen, gik Microsoft ind i en periode med stagnation. Jobs blev smidt ud af Apple i 1985, men vendte tilbage 12 år senere og lancerede iPod, iPhone og iPad, og Apple blev i 2012 verdens mest værdifulde virksomhed. Thiel mener, at grundlæggede virksomheder ligner feudale monarkier mere end moderne organisationer. Den vigtigste opgave i erhvervslivet, skabelsen af ny værdi, kan ifølge ham ikke reduceres til en formel og overlades til fagfolk.",
+  "Lektionerne er tosidede. Virksomheder bør være mere tolerante over for grundlæggere, der virker mærkelige eller ekstreme, fordi vi har brug for usædvanlige ledere, der kan føre virksomheder ud over blot inkrementalisme. Grundlæggere bør være klar over, at personlig anseelse og hyldest kan byttes til lige så hurtig fordømmelse, og de bør ikke overvurdere deres egen rolle, for en stor grundlægger får det bedste ud af andre. Thiel kritiserer Ayn Rand for at have idealiseret selvforsynede helte, og han skriver, at hverken en Galt’s Gulch eller en løsrivelse fra samfundet findes. Den største fare er, at grundlæggeren bliver så sikker på sin egen myte, at han mister forstanden. En lige så snigende risiko er at miste al fornemmelse for myte og forveksle desillusion med visdom."
+ ],
+ "items": [
+  {
+   "k": "Historie",
+   "t": "PayPal-holdet i 1999",
+   "text": "Af de seks personer, der startede PayPal, havde fire bygget bomber i gymnasiet, og fem var 23 år eller yngre. Fire var født uden for USA, og tre var flygtet hertil fra kommunistiske lande: Yu Pan fra Kina, Luke Nosek fra Polen og Max Levchin fra det sovjetiske Ukraine. Luke havde tilmeldt sig kryonik, så han kunne blive frosset ved døden i håb om en medicinsk genopstandelse. Max sagde, at han var uden land, og var stolt af det, fordi hans familie kom i diplomatisk limbo, da Sovjetunionen faldt sammen, mens de var på flugt til USA. Russ Simmons var kommet fra en trailerpark til Illinois' fornemste skole for matematik og naturvidenskab. Ken Howery var PayPals eneste Eagle Scout, og han tog kun en tredjedel af den løn, en stor bank havde tilbudt ham, da han sluttede sig til de andre."
+  },
+  {
+   "k": "Historie",
+   "t": "Sean Parker: tastaturet, FBI og Napster",
+   "text": "Sean Parker var en omhyggelig hacker i gymnasiet, men hans far mente, at han brugte for meget tid på computeren for en 16-årig, og tog tastaturet fra ham midt i et hack. Sean kunne ikke logge af, FBI opdagede det, og snart var der føderale agenter, der anholdte ham. Da han var mindreårig, slap han billigt, og episoden gjorde ham kun mere dristig. Tre år senere var han med til at stifte Napster, en fildelingstjeneste, der fik 10 millioner brugere i sit første år. En føderal dommer beordrede den lukket 20 måneder efter opstarten, efter at pladeselskaberne havde sagt sag an. Parker mødte Mark Zuckerberg i 2004, var med til at forhandle Facebooks første finansiering og blev virksomhedens første præsident. Justin Timberlake spillede ham i The Social Network, og Parker opfattes stadig som en af de mest kølige mennesker i Amerika."
+  },
+  {
+   "k": "Historie",
+   "t": "Richard Branson og isterningerne",
+   "text": "Richard Branson startede sin første virksomhed som 16-årig, og som 22-årig grundlagde han Virgin Records. Man går ud fra, at han ikke blev født med præcis den løvemanke, han har i dag, og Thiel ser den som et led i en bevidst dyrket særhed. Medierne gjorde ham til »The Virgin King«, »The Undisputed King of PR« og »The King of the Desert and Space«. Da Virgin Atlantic begyndte at servere drinks med isterninger formet som Bransons ansigt, blev han »The Ice King«. Thiel spørger, om han bare er en almindelig forretningsmand, der løftes af et godt PR-team, eller et født brandingtalent, og svarer, at han måske er begge dele."
+  },
+  {
+   "k": "Historie",
+   "t": "Romulus og Remus",
+   "text": "Romulus og Remus var født af kongeligt blod og blev forladt som forældreløse. Da de fandt ud af deres herkomst, besluttede de at grundlægge en by, men de kunne ikke blive enige om, hvor den skulle ligge. Remus krydsede den grænse, Romulus havde bestemt som kanten af Rom, og Romulus dræbte ham med ordene »So perish every one that shall hereafter leap over my wall«. Thiel beskriver Romulus som lovgiver og lovbryder på én gang, en kriminel udstødt og en konge, der definerede Rom. Mytens Romulus er dermed en selvmodsigende indsider og outsider, og Thiel bruger ham som billede på grundlæggerens dobbelthed."
+  },
+  {
+   "k": "Historie",
+   "t": "Howard Hughes: fra helt til fange i eget hus",
+   "text": "Howard Hughes var født rig, men han var altid mere optaget af ingeniørarbejde end af luksus. Som 11-årig byggede han Houstons første radiosender, og året efter byggede han byens første motorcykel. Som 30-årig havde han lavet ni kommercielt succesfulde film, og i luftfarten konstruerede, producerede og fløj han selv sine fly. Han satte verdensrekorder for topfart, den hurtigste transkontinentale flyvning og den hurtigste flyvning rundt om jorden. Efter sit tredje og værste flystyrt i 1946 blev han tvangsneurotisk og afhængig af smertestillende, og de sidste 30 år af sit liv levede han i selvvalgt isolation. Han fik Kongressens guldmedalje i 1939 og mødte ikke op for at hente den, og flere år senere fandt præsident Truman den i Det Hvide Hus og sendte den til ham."
+  },
+  {
+   "k": "Historie",
+   "t": "Bill Gates og retssagen mod Microsoft",
+   "text": "Microsofts Windows havde i 2000 en markedsandel på 90 procent for operativsystemer. Samme år spurgte Peter Jennings, hvem der var vigtigst i verden, Bill Clinton eller Bill Gates, og svarede selv: »I don’t know. It’s a good question.« Justitsministeriet åbnede en undersøgelse og sagsøgte Microsoft for »anticompetitive conduct«. I juni 2000 beordrede en domstol, at Microsoft skulle opdeles. Gates var trådt tilbage som administrerende direktør seks måneder tidligere, fordi han havde været nødt til at bruge det meste af sin tid på juridiske trusler i stedet for nyt teknologisk arbejde. En appelret omstødte opdelingen, og i 2001 indgik Microsoft et forlig med staten, men grundlæggerens engagement var da allerede tabt. Gates er i dag bedre kendt som filantrop end som teknolog."
+  },
+  {
+   "k": "Historie",
+   "t": "Steve Jobs: udvist, vendt tilbage og lancerede iPhone",
+   "text": "Steve Jobs gik barfodet rundt, nægtede at gå i bad og var selv den insider i sin egen personlighedskult. I 1985 smed Apples bestyrelse ham ud, efter at han var kommet i konflikt med den professionelle topchef, der skulle give virksomheden voksent tilsyn. Da han blev interim CEO i 1997, havde de kreditværdige ledere før ham næsten kørt Apple i konkurs. Michael Dell havde dengang sagt: »What would I do? I’d shut it down and give the money back to the shareholders.« Jobs introducerede i stedet iPod i 2001, iPhone i 2007 og iPad i 2010, før han måtte trække sig i 2011 af helbredsmæssige grunde. Året efter var Apple verdens mest værdifulde virksomhed."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Lady Gaga og den født sådan",
+   "text": "Lady Gaga er en af de mest indflydelsesrige levende personer, og hendes rigtige navn er ikke en hemmelighed, men næsten ingen kender eller bekymrer sig om det. Hun bærer kostumer, der er så bizarre, at de ville få enhver anden til at blive indlagt. Gaga vil have os til at tro, at hun er »born this way«, også titlen på hendes andet album og dets førende spor. Thiel påpeger, at ingen fødes med et zombielook og horn, der vokser ud af hovedet, så Gaga må være en selvfremstillet myte. Men hvem gør sådan noget ved sig selv? Måske var hun alligevel født sådan."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Elvis, Michael Jackson og Britney Spears",
+   "text": "Elvis blev kaldt rockens konge, Michael Jackson popkongen og Britney Spears popprinsesse. Elvis selvdestruerede i 70'erne og døde alene, tung og siddende på sit toilet, og hans efterlignere er i dag fede og tvivlsomme. Michael Jackson gik fra elsket barnestjerne til en uberegnelig, narkotikaafhængig skygge af sig selv. Britney blev skabt fra bunden og hævet til superstjerne som teenager, men hendes historie endte med et barberet hoved, skandaler om over- og underspisning og en retssag om at få frataget hendes børn. Thiel spørger, om hun altid har været lidt skør, om presset tog over, eller om hun gjorde det hele for at få mere opmærksomhed."
+  },
+  {
+   "k": "Eksempel",
+   "t": "27-klubben",
+   "text": "Mange populære musikere er døde i en alder af 27, blandt andre Janis Joplin, Jimi Hendrix, Jim Morrison og Kurt Cobain, og det har givet navnet »27 Club«. Før hun kom med i klubben i 2011, sang Amy Winehouse: »They tried to make me go to rehab, but I said, ‘No, no, no.’« Thiel mener, at afvænning kan virke så uattraktiv, fordi den blokerer vejen til udødelighed. Måske er den eneste måde at være en rockgud for evigt at dø tidligt. Thiel bruger klubben til at vise, at vi tilbeder og foragter teknologigrundlæggere, ligesom vi gør med berømtheder."
+  },
+  {
+   "k": "Taktik",
+   "t": "Overvurder ikke din egen magt som enkeltperson",
+   "text": "Thiels advarsel til stiftere er, at de ikke skal tro, at værdien kommer fra dem alene. Stiftere er vigtige, men ikke fordi deres arbejde er det eneste, der tæller. De er vigtige, fordi de kan få andre til at yde deres bedste. Læs derfor din egen rolle som den, der får holdet til at lykkes, og ikke som den, der skaber resultaterne egenhændigt. »Above all, don’t overestimate your own power as an individual.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Vær mere tolerant over for sære og ekstreme stiftere",
+   "text": "Thiel mener, at virksomheder har brug for usædvanlige mennesker til at føre dem længere end gradvise forbedringer. Stiftere har ofte ekstreme træk i begge ender af skalaen, og det er de samme træk, der gør dem i stand til at træffe beslutninger, ingen komité ville træffe. Konsekvensen er, at man bør tåle mere særhed hos stiftere, end man ville hos en professionel leder. Det, der tæller, er, om stifteren kan få resten af virksomheden til at gøre sit bedste arbejde. »a great founder can bring out the best work from everybody at his company.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Tro ikke på din egen myte",
+   "text": "Berømmelse og skændsel ligger tæt på hinanden. Thiel viser med Howard Hughes, Michael Jackson, Britney Spears og flere andre, hvordan den samme person bliver tilbedt og derefter gjort til syndebuk. For en stifter er faren at tage sin egen legende for pålydende og miste dømmekraften. Den modsatte fare gælder alle andre i virksomheden, som kan blive så kyniske over for myten, at de overser, hvad stifteren faktisk bidrager med. »The single greatest danger for a founder is to become so certain of his own myth that he loses his mind.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Lad stifteren stå for de lange beslutninger",
+   "text": "Apple er Thiels eksempel. Bestyrelsen skubbede Steve Jobs ud i 1985 og erstattede ham med professionel ledelse, og da han kom tilbage i 1997, var selskabet tæt på konkurs. Derefter kom iPod i 2001, iPhone i 2007 og iPad i 2010, og året efter Jobs' afgang i 2011 var Apple verdens mest værdifulde selskab. Thiels pointe er, at en virksomhed, der vil skabe nyt, har brug for en stifter eller en person med samme autoritet til at planlægge årtier frem. »impersonal bureaucracies staffed by trained professionals can last longer than any lifetime, but they usually act with short time horizons.«"
+  }
+ ]
+}

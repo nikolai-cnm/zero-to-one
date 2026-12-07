@@ -1,0 +1,33 @@
+{
+ "nr": 0,
+ "t": "Nye ting skabes én gang, og kopi er ikke læring",
+ "orig": "Preface",
+ "essence": "Fremskridt kommer fra nye ting, der går fra 0 til 1, og den, der blot efterligner de store grundlæggere, lærer ikke noget af dem.",
+ "forklaring": [
+  "Thiel åbner med en påstand om, at hvert øjeblik i erhvervslivet kun sker én gang. Den næste Bill Gates bygger ikke et operativsystem, den næste Larry Page eller Sergey Brin laver ikke en søgemaskine, og den næste Mark Zuckerberg laver ikke et socialt netværk. Det er lettere at kopiere en model end at skabe noget nyt. Når man gør det, vi allerede ved hvordan man gør, bevæger man verden fra <b>1 til n</b>, mens hver ny skabelse er et spring fra <b>0 til 1</b>, og resultatet er noget friskt og fremmedartet.",
+  "Thiel mener, at amerikanske virksomheder vil fejle i fremtiden, uanset hvor store deres overskud er i dag, hvis de ikke påtager sig det svære arbejde med at skabe nye ting. Når man har udnyttet alt, der kan hentes ved at finjustere de gamle forretningsområder, venter ifølge ham noget, der er langt værre end krisen i 2008. Dagens »best practices« fører til blindgyder, mens de bedste veje er nye og utestede. At finde en ny vej i en verden af gigantiske bureaukratier kan virke som et mirakel, men netop evnen til at udføre mirakler, som han kalder <b>teknologi</b>, adskiller mennesket fra andre arter.",
+  "Bogen bygger på erfaringer fra PayPal, Palantir og investeringer i hundredvis af startups, herunder Facebook og SpaceX. Thiel lover ingen opskrift på succes, for hver innovation er ny og unik, og derfor kan ingen autoritet beskrive præcist, hvordan man bliver innovativ. Det vigtigste mønster, han har set, er at succesfulde mennesker finder værdi de uventede steder ved at tænke ud fra <b>first principles</b>, altså grundprincipper, frem for formler. Bogen udsprang af et Stanford-kursus fra 2012, og den er tænkt som en øvelse i tænkning, ikke som en manual."
+ ],
+ "items": [
+  {
+   "k": "Historie",
+   "t": "Stanford-kurset i 2012",
+   "text": "Bogen stammer fra et kursus om startups, som Thiel underviste i på Stanford i 2012. Hans primære mål var at hjælpe de studerende med at se ud over de spor, som de akademiske specialer har lagt, og ind i den bredere fremtid, de selv kan være med til at skabe. En af studenterne, Blake Masters, førte detaljerede noter, og de cirkulerede langt uden for campus. Sammen med Masters har Thiel revideret noterne, så de kunne læses af et bredere publikum. Thiel påpeger, at der ingen grund er til, at fremtiden kun skal ske på Stanford, på college eller i Silicon Valley."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Fire grundlæggere, som ingen skal kopiere",
+   "text": "Thiel nævner Bill Gates, Larry Page, Sergey Brin og Mark Zuckerberg som eksempler på personer, der skabte noget nyt. Gates er forbundet med operativsystemet, Page og Brin med søgemaskinen og Zuckerberg med det sociale netværk. Pointen er, at den næste person i samme position ikke bygger det samme produkt. Den, der kopierer dem, får ikke den indsigt, der lå bag arbejdet, og det er ifølge Thiel en fejl at forveksle de to. Eksemplet viser, at hver skabelse er unik, og at den kun sker én gang."
+  },
+  {
+   "k": "Taktik",
+   "t": "Spørg dig selv, om du kopierer eller lærer",
+   "text": "Når du beundrer en virksomhed, så spørg, hvad den skabte, som ikke fandtes før, i stedet for at efterligne dens produkt. Thiels pointe er, at den næste Bill Gates ikke bygger et styresystem, og den næste Larry Page ikke en søgemaskine. Det, man kan lære af dem, er selve springet fra 0 til 1, og det spring kan ikke gentages i samme form. Forordet siger det kort: »If you are copying these guys, you aren’t learning from them.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Tænk ud fra first principles",
+   "text": "Begynd ikke med en branchemal eller en formel. Thiel skriver, at bogen ikke giver nogen opskrift, fordi hver innovation er ny, og at ingen autoritet derfor kan foreskrive, hvordan man er innovativ. Det mønster, han har set hos succesfulde mennesker, er, at de tænker over forretning fra grunden og finder værdi, hvor andre ikke leder. Tag derfor dit problem og tænk det igennem fra bunden, før du ser på, hvordan andre har løst noget lignende. Han skriver: »the single most powerful pattern I have noticed is that successful people find value in unexpected places«."
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "nr": 6,
+ "t": "Du er ikke en lodseddel: Fremtiden kan planlægges og designes",
+ "orig": "You Are Not a Lottery Ticket",
+ "essence": "Succes er ikke et lotteri, men følger af konkrete planer, og fremtiden kan designes i stedet for at overlades til tilfældigheder.",
+ "forklaring": [
+  "Det mest omstridte spørgsmål i erhvervslivet er, om succes skyldes held eller dygtighed. Malcolm Gladwell beskriver i Outliers succes som et »patchwork of lucky breaks and arbitrary advantages«, og Warren Buffett kalder sig »member of the lucky sperm club«. Thiel peger på, at serielle iværksættere som Steve Jobs, Jack Dorsey og Elon Musk har skabt flere virksomheder til milliarder, og det er svært at forklare, hvis succes mest var et lotteri. Debatten kan dog ikke afgøres med et eksperiment, fordi hver virksomhed kun starter én gang. »Statistics doesn’t work when the sample size is one.«",
+  "Thiel flytter fokus fra fortiden til fremtiden, fordi held i fortiden allerede er afgjort: »luck is in the past tense«. Fremtiden kan man opfatte på to måder. Den kan være <b>definit</b>, altså bestemt og kendelig, så man kan forstå den på forhånd og arbejde for at forme den. Eller den kan være <b>indefinit</b>, styret af tilfældigheder, så man giver op med at forsøge at mestre den. Dertil kommer spørgsmålet, om fremtiden bliver bedre eller dårligere end nutiden, hvor optimisten glæder sig til den og pessimisten frygter den. Kombinationen af de to akser giver fire syn, og Thiel mener, at indefinitte holdninger forklarer det mest dysfunktionelle i verden i dag.",
+  "Den første kvadrant er <b>indefinit pessimisme</b>, hvor fremtiden ser mørk ud, uden at nogen ved, hvad man kan gøre ved det. Thiel peger på Europa efter begyndelsen af 1970'erne, hvor kontinentet faldt ind i en ustyret bureaukratisk drift, og på eurozonen, der i dag er i en langsom krise uden nogen, der har ansvaret. Europæerne reagerer på begivenheder, efterhånden som de sker, og håber, at tingene ikke bliver værre. Da en indefinit pessimist ikke kan vide, om forfaldet kommer hurtigt eller langsomt, kan han kun vente, og det forklarer ifølge Thiel Europas berømte ferie-mani.",
+  "Den anden kvadrant er <b>definit pessimisme</b>, hvor fremtiden anses for kendelig og dyster, så man må forberede sig. Thiel mener, at Kina er det mest definit pessimistiske sted i verden, selvom amerikanere ser landets vækst på ti procent om året siden 2000 som tegn på et selvsikkert land. Væksten er mulig, fordi udgangspunktet er lavt, og strategien er at kopiere det, der allerede virker i Vesten, med flere fabrikker og skyskrabere bygget på kul. En stor befolkning presser råvarepriserne op, så kinesernes levestandard aldrig kan indhente de rigeste lande, og det ved kineserne godt. Hver senior kinesisk leder har selv oplevet hungersnød som barn, så katastrofen er for dem ingen abstraktion.",
+  "Den tredje kvadrant er <b>definit optimisme</b>, hvor fremtiden bliver bedre, hvis man planlægger og arbejder for det. Fra det 17. århundrede til 1950'erne og 60'erne ledte definitte optimister den vestlige verden, og videnskabsfolk, ingeniører, læger og forretningsfolk gjorde verden rigere, sundere og længerelevende. Thiel viser det med en række projekter: Themsetunnelen i 1843, Suez-kanalen i 1869, Panama-kanalen i 1914, Empire State Building og Apollo-programmet, der satte 12 mænd på Månen. Store planer kom også fra enkeltpersoner, og John Reber foreslog i slutningen af 1940'erne at omforme hele Bay Area. I dag bliver så store planer ofte afvist som kværulering eller hybris, og Thiel mener, at den tro på fremtiden er gået tabt.",
+  "Den fjerde kvadrant er <b>indefinit optimisme</b>, hvor fremtiden bliver bedre, men ingen ved hvordan, og derfor laves der ingen konkrete planer. Siden et langt opsving på børsen begyndte i 1982, har finans afløst ingeniørarbejde som måden at nærme sig fremtiden på. Bankfolk tjener penge ved at omarrangere eksisterende selskabers kapitalstruktur, mens konsulenter og private equity-investorer forbedrer gamle virksomheder i stedet for at bygge nye. Politik har fulgt med: politikere tilpasser sig den offentlige mening, som meningsmålinger viser, og staten er blevet en forsikring. Siden 1975 har overførselsudgifterne været større end de discretionære udgifter hvert år, og ifølge Thiel er løsningen i den indefinitte logik blot flere checks.",
+  "Den ubestemte tankegang findes også i filosofien, hvor Rawls og Nozick, de to dominerende tænkere i slutningen af 1900-tallet, fokuserede på procedurer og ikke på et konkret billede af et bedre samfund. Thiel peger også på livet og døden, hvor man i 1800-tallet gjorde døden til en statistisk sandsynlighed, og på biotek, hvor forskerne eksperimenterer med det, der måske virker. Den indefinitte optimisme ser dog ud til at være uholdbar, for hvordan kan fremtiden blive bedre, hvis ingen planlægger den? Darwins svar er evolution, men den kan ikke overføres uden videre til virksomheder, hvor små forbedringer kun fører til et lokalt maksimum. Thiel mener derfor, at intelligent design fungerer bedst i startups.",
+  "Thiels modsvar er design frem for tilfældighed. Steve Jobs var ifølge Thiel først og fremmest designer af sin virksomhed, med flerårige planer for nye produkter og distribution, og han så, at verden kan ændres gennem omhyggelig planlægning og ikke ved at lytte til fokusgrupper. Den samme logik gælder værdiansættelse: en virksomhed med en god konkret plan bliver ofte undervurderet i en verden, der ser fremtiden som tilfældig. Da Yahoo! tilbød at købe Facebook i 2006, sagde Zuckerberg nej, fordi han så, hvor han kunne tage virksomheden hen. Thiel konkluderer, at Vesten har brug for en kulturel omvæltning, og at en startup er det største område, hvor man kan have definit beherskelse over sin egen fremtid. Man er ikke en lodseddel."
+ ],
+ "items": [
+  {
+   "k": "Historie",
+   "t": "Dorsey og tweetet om succes",
+   "text": "I januar 2013 skrev Jack Dorsey, grundlægger af Twitter og Square, til sine to millioner følgere: »Success is never accidental.« De fleste svar var negative. Alexis Madrigal skrev i The Atlantic, at hans første indskydelse var at svare: »‘Success is never accidental,’ said all multimillionaire white men.« Thiel medgiver, at allerede succesfulde mennesker lettere kan kaste sig over nye ting, fordi de har netværk, rigdom og erfaring. Men han mener, at vi er blevet for hurtige til at afvise dem, der siger, at de har nået et mål ved at følge en plan."
+  },
+  {
+   "k": "Historie",
+   "t": "Succesfulde fortæller om held",
+   "text": "Malcolm Gladwell, der skriver om succesfulde mennesker, erklærer i Outliers, at succes skyldes et »patchwork of lucky breaks and arbitrary advantages«. Warren Buffett omtaler sig selv som »member of the lucky sperm club« og som en vinder af »ovarian lottery«. Jeff Bezos tilskriver Amazons succes en »incredible planetary alignment« og siger, at det var »half luck, half good timing, and the rest brains«. Bill Gates hævder, at han »was lucky to be born with certain skills«, selvom Thiel påpeger, at det ikke er klart, om det overhovedet er muligt. Thiel ser udsagnene som en bevidst ydmyghed, der ikke passer med serielle iværksætteres succes."
+  },
+  {
+   "k": "Historie",
+   "t": "Emerson om årsag og virkning",
+   "text": "Ralph Waldo Emerson skrev: »Shallow men believe in luck, believe in circumstances.… Strong men believe in cause and effect.« Thiel bruger citatet til at vise en ældre tradition, hvor man gjorde, hvad man kunne, og ikke koncentrerede sig om det, man ikke kunne styre. Ingen i den tradition benægtede ulykker, men man troede på, at man kunne skabe sit eget held gennem hårdt arbejde. Denne holdning er forudsætningen for Thiels egen argumentation, fordi den betragter fremtiden som noget, man selv kan påvirke."
+  },
+  {
+   "k": "Historie",
+   "t": "Amundsen og Sydpolen",
+   "text": "I 1912, efter at han som den første var nået til Sydpolen, skrev Roald Amundsen: »Victory awaits him who has everything in order—luck, people call it.« Citatet viser, at held for ham var et resultat af orden og forberedelse. Thiel bruger det som eksempel på, at tidligere generationer ikke benægtede ulykker, men mente, at man selv skabte sit held. Det står i skarp kontrast til den måde, vi i dag taler om held som noget, der bare sker."
+  },
+  {
+   "k": "Historie",
+   "t": "Bacon, Boyle og jagten på Ungdommens Kilde",
+   "text": "I det 16. århundrede søgte conquistadorer i Floridas jungler efter Ungdommens Kilde. Francis Bacon skrev, at forlængelse af livet burde være en gren af medicinen og den ædleste af dem, og i 1660'erne placerede Robert Boyle »the Recovery of Youth« øverst på sin ønskeliste for videnskaben. Bacon døde i 1626, mens han forsøgte at forlænge en kyllings liv ved at fryse den i sneen. Thiel bruger historien til at vise, at renæssancens tænkere så døden som noget, der kunne besejres."
+  },
+  {
+   "k": "Historie",
+   "t": "Fleming og penicillin",
+   "text": "I 1928 fandt den skotske forsker Alexander Fleming en mystisk antibakteriel svamp, der var vokset på en petriskål, han havde glemt at dække i sit laboratorium. Han opdagede penicillin ved et uheld. Thiel bruger eksemplet til at vise, at videnskaben siden har forsøgt at udnytte tilfældigheder. Moderne lægemiddeludvikling forsøger at forstærke Flemings held en million gange, fordi farmaceutiske virksomheder tilfældigt søger gennem kombinationer af molekylære forbindelser i håb om et hit."
+  },
+  {
+   "k": "Historie",
+   "t": "John Reber og planen for Bay Area",
+   "text": "I slutningen af 1940'erne foreslog John Reber, en skolelærer, amatørteaterproducent og selvlært ingeniør fra Californien, at omforme hele San Francisco Bay Area. Uden formel myndighed foreslog han to store dæmninger i bugten, store ferskvandssøer til drikkevand og vanding samt 20.000 acres nyt land. Planen blev taget alvorligt: avisredaktioner i Californien bakkede den op, Kongressen holdt høringer, og hærens ingeniørkorps byggede en model på 1,5 acre i et lager i Sausalito. Testene afslørede tekniske mangler, og planen blev aldrig gennemført. Thiel påpeger, at modellen i dag kun er en turistattraktion."
+  },
+  {
+   "k": "Historie",
+   "t": "iPod'en i 2001",
+   "text": "Da den første iPod kom i oktober 2001, kunne brancheanalytikerne kun se »a nice feature for Macintosh users«, som »doesn’t make any difference« for resten af verden. Thiel forklarer, at Jobs planlagde iPod'en som den første i en ny generation af bærbare enheder efter pc'en, men at denne hemmelighed var usynlig for de fleste. Aktiekursen i de følgende år viser, hvad en flerårig plan kan give. Eksemplet bruges til at vise, at planlægning med lang horisont ofte undervurderes."
+  },
+  {
+   "k": "Historie",
+   "t": "Zuckerberg og Yahoo! i 2006",
+   "text": "I juli 2006 tilbød Yahoo! en milliard dollar for Facebook, og Thiel mente selv, at man i det mindste burde overveje tilbuddet. Mark Zuckerberg gik ind til bestyrelsesmødet og sagde: »Okay, guys, this is just a formality, it shouldn’t take more than 10 minutes. We’re obviously not going to sell here.« Thiel mener, at Zuckerberg så, hvor han kunne tage virksomheden hen, og at Yahoo! ikke så det. Historien viser, at en stifter med en konkret plan sjældent sælger billigt."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Serielle iværksættere",
+   "text": "Hundreder af personer har startet flere virksomheder, der hver var værd flere millioner dollar. Nogle få, som Steve Jobs, Jack Dorsey og Elon Musk, har skabt flere virksomheder til milliarder. Thiel bruger mønsteret som modargument til ideen om, at succes primært er held. Hvis succes var et lotteri, ville sådanne serielle iværksættere ikke eksistere, og det er kernen i hans argument."
+  },
+  {
+   "k": "Eksempel",
+   "t": "ECB og det europæiske forfald",
+   "text": "Thiel kalder Den Europæiske Centralbank for en institution, der kun står for improvisation. Han skriver, at det amerikanske finansministerium trykker »In God We Trust« på dollaren, mens ECB lige så godt kunne trykke »Kick the Can Down the Road« på euroen. Eurozonen er i en langsom krise, og ingen har ansvaret for den. Europæerne reagerer på hændelser, efterhånden som de sker, og håber, at det ikke bliver værre. Det er et eksempel på indefinit pessimisme i praksis."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Kina og den definitte pessimisme",
+   "text": "Kina har haft en vækst på ti procent om året siden 2000. Landet har et lavt udgangspunkt, så det er let at vokse ved at kopiere det, der har virket i Vesten. Thiel skriver, at Kina bygger fabrikker og skyskrabere med kul som energi, og at det er definit planlægning. Befolkningens størrelse presser dog råvarepriserne op, så levestandarden aldrig kan indhente de rigeste lande. Thiel skriver: »Every other country is afraid that China is going to take over the world; China is the only country afraid that it won’t.«"
+  },
+  {
+   "k": "Eksempel",
+   "t": "Store projekter fra 1843 til 1972",
+   "text": "Themsetunnelen blev åbnet for den londonske offentlighed i 1843. Suez-kanalen sparede i 1869 eurasisk skibstrafik for at runde Kap det Gode Håb, og Panama-kanalen forkortede i 1914 ruten fra Atlanten til Stillehavet. Empire State Building blev påbegyndt i 1929 og færdig i 1931, og Golden Gate-broen blev påbegyndt i 1933 og fuldført i 1937. Manhattan-projektet blev påbegyndt i 1941 og havde allerede frembragt verdens første atombombe i 1945. Interstate-motorvejssystemet begyndte at blive bygget i 1956, og de første 20.000 miles var åbne i 1965. NASA's Apollo-program begyndte i 1961 og satte 12 mænd på Månen, før det blev afsluttet i 1972."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Finansens kæde efter et salg",
+   "text": "Når succesfulde iværksættere sælger deres virksomhed, følger pengene en kæde. Stifterne giver pengene til en bank, fordi de ikke ved, hvad de skal bruge dem til. Banken spreder pengene på institutionelle investorer, som samler en aktieportefølje. Virksomhederne forsøger at hæve kursen ved at skabe frie pengestrømme, som udbetales eller bruges til at købe aktier tilbage, og så starter cyklussen forfra. Ingen i kæden ved, hvad pengene skal bruges til i den reelle økonomi, fordi penge i en indefinit verden er mere værdifulde end noget, man kan gøre med dem."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Meningsmålinger og statens forsikring",
+   "text": "Nate Silvers valgprognoser er ifølge Thiel bemærkelsesværdigt præcise, men endnu mere bemærkelsesværdigt er, hvor stor en historie de bliver hvert fjerde år. Vi interesserer os mere for statistiske forudsigelser om, hvad landet tænker om et par uger, end for visionære forudsigelser om, hvordan landet ser ud om ti eller tyve år. Staten kunne engang koordinere komplekse løsninger som atomvåben og månelandinger. Efter 40 år med indefinit udvikling er den nu hovedsageligt en forsikring med Medicare, Social Security og andre overførselsprogrammer. Overførselsudgifterne har været større end de discretionære udgifter hvert år siden 1975."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Rawls og Nozick",
+   "text": "John Rawls begynder A Theory of Justice med »veil of ignorance«, og ifølge Thiel er retfærdig politisk tænkning umulig for den, der kender verden, som den konkret findes. Han fantaserede om et »inherently stable« samfund med meget retfærdighed og lidt dynamik. Robert Nozick modsatte sig Rawls' »patterned« begreb om retfærdighed og mente, at enhver frivillig udveksling skal tillades. Ingen af dem havde en konkret forestilling om det gode samfund, fordi begge fokuserede på proces. Thiel mener, at forskellen mellem venstrefløjen og libertarianismen er overdrevet, fordi de deler den samme indefinitte holdning."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Livstabeller og døden som sandsynlighed",
+   "text": "I det 19. århundrede lærte forsikringsfolk og statistikere at gøre døden til en matematisk sandsynlighed. »Life tables« fortæller os chancen for at dø i et givet år, noget tidligere generationer ikke kendte. Thiel skriver, at forsikringskontrakterne blev bedre, mens søgen efter hemmeligheder om længevitet blev opgivet. Systematisk viden om de nuværende levetider har gjort spændet naturligt. Det samfund, vi lever i, er gennemsyret af to ideer: at døden er både uundgåelig og tilfældig."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Eroom's law og biotek",
+   "text": "Eroom's law, som er Moores lov baglæns, viser, at antallet af nye lægemidler per milliard dollar i forskning og udvikling er halveret hvert niende år siden 1950. I de samme år accelererede informationsteknologien hurtigere end nogensinde før. Biotek-startups eksperimenterer med ting, der måske virker, i stedet for at udvikle præcise teorier om kroppens systemer. Biologerne siger, at det er nødvendigt, fordi kroppen er svær at forstå, mens IT-startups virker, fordi vi selv har designet computerne. Thiel mener dog, at biologiens vanskeligheder kan være blevet en undskyldning for en indefinit tilgang til forretning."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Toiletpapir-appen",
+   "text": "Thiel nævner, at man kunne bygge den bedste version af en app, der lader folk bestille toiletpapir fra deres iPhone. Eksemplet viser, at en stor del af iværksætteriet i dag handler om at lave små forbedringer af noget, der allerede findes. Små ændringer kan føre til et lokalt maksimum, men ikke til det globale. Derfor er iteration uden en dristig plan ikke nok til at komme fra 0 til 1. Lean er en metode, ikke et mål."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Darwin-metaforerne i erhvervslivet",
+   "text": "Journalister sammenligner konkurrence i økosystemer med virksomheders overlevelse, og overskrifter som »Digital Darwinism«, »Dot-com Darwinism« og »Survival of the Clickiest« er blevet almindelige. Thiel mener, at Darwins teori ikke uden videre kan forklare, hvordan man bygger et bedre samfund eller en ny virksomhed. Han sammenligner med fysikken: »Just as Newtonian physics can’t explain black holes or the Big Bang«, kan Darwinsk biologi heller ikke forklare alt om forretning. Iværksættere får dog at vide, at intet kan vides på forhånd."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Baby Boomers og Gladwell",
+   "text": "Den amerikanske Baby Boom-generation oplevede, at tingene blev bedre hvert år i de første 18 år af livet, uden at det havde noget med dem at gøre. Da fremskridtet stoppede i 1970'erne, gjorde voksende indkomstulighed det godt for de rigeste Boomers. Malcolm Gladwell er født i 1963, og Thiel mener, at hans forklaringer om individets kontekst afspejler en hel generations tendens til at overvurdere held. Gladwell fremstår som kritiker af den selvskabte forretningsmand, men hans egen forklaring er ifølge Thiel den konventionelle opfattelse af sin generation."
+  },
+  {
+   "k": "Taktik",
+   "t": "Vælg den ene ting, du vil være bedst til",
+   "text": "Stop med at samle på mange færdigheder for at virke alsidig, for det giver middelmådighed under navnet bredde. Find den ene ting, der har substans, og arbejd koncentreret på at blive god til den. Thiel beskriver målet som at være et monopol af én, og det er den holdning, der skiller sig ud. Skriv tre ting, du kan gøre bedre end de fleste, og vælg den, du vil investere i det næste år. Thiel skriver: »to be a monopoly of one«."
+  },
+  {
+   "k": "Taktik",
+   "t": "Erstat listen af muligheder med en plan",
+   "text": "Tjek, om din karriere eller dit projekt er bygget af mange muligheder uden en konkret plan for, hvad der skal ske. Thiel beskriver, at uden planer samler man formelle regler og tilvalg op. Skriv i stedet en plan med ét mål og en tidsramme, og vælg de skridt, der fører frem mod målet. Sammenlign planen med de muligheder, du har samlet, og fjern dem, der ikke bidrager. Thiel skriver: »when people lack concrete plans to carry out, they use formal rules to assemble a portfolio of various options.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Brug iteration som værktøj, ikke som plan",
+   "text": "Når du arbejder med et produkt eller en startup, så lad ikke små forbedringer bestemme retningen. Test hypoteser, men spørg dig selv, om den næste iteration bringer dig tættere på det store mål, eller blot pynter på det, du allerede har. Thiel mener, at lean er nyttigt, men at det ikke er et mål i sig selv. Hvis du kun gør små ændringer, risikerer du at ende i et lokalt maksimum. Thiel skriver: »iteration without a bold plan won’t take you from 0 to 1«."
+  },
+  {
+   "k": "Taktik",
+   "t": "Sælg ikke en virksomhed, du har en plan for",
+   "text": "I juli 2006 tilbød Yahoo! en milliard dollar for Facebook. Thiel sad i bestyrelsen og mente, at tilbuddet i det mindste skulle overvejes, men Mark Zuckerberg gik ind til mødet og sagde, at det var en formalitet på højst ti minutter, for de ville ikke sælge. Zuckerberg kunne se, hvor han ville føre virksomheden hen, og det kunne Yahoo! ikke. Har du en konkret plan for de næste år, så regn med, at køberen vurderer dig lavere, end planen er værd. Thiel skriver: »A business with a good definite plan will always be underrated in a world where people see the future as random.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Læs et salg som et tegn på, at visionen er sluppet op",
+   "text": "Thiel bruger en tommelfingerregel for opkøb: stiftere sælger kun, når de ikke længere har konkrete forestillinger om, hvad virksomheden skal blive til. I det tilfælde har køberen sandsynligvis betalt for meget. Stiftere med en robust plan sælger ikke, og det betyder, at tilbuddet var for lavt. Stil derfor spørgsmålet om planen, før du vurderer prisen, uanset om du sidder på købers eller sælgers side. Thiel skriver: »founders only sell when they have no more concrete visions for the company«."
+  },
+  {
+   "k": "Taktik",
+   "t": "Planlæg over flere år, ikke kun til næste kvartal",
+   "text": "Lav en plan, der strækker sig over flere år. iPod'en viser, at en flerårig plan i begyndelsen kan ligne et lille feature. Tjek derfor ikke kun resultaterne efter få måneder, men spørg dig selv, hvad du bygger til om fem år. Skriv svaret ned og læg det synligt, så du kan vende tilbage til det. Thiel skriver: »Long-term planning is often undervalued by our indefinite short-term world.«"
+  }
+ ]
+}

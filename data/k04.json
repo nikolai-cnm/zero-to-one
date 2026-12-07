@@ -1,0 +1,126 @@
+{
+ "nr": 4,
+ "t": "Konkurrence er en ideologi, og jo mere vi kæmper, desto mindre vinder vi",
+ "orig": "The Ideology of Competition",
+ "essence": "Konkurrence er en ideologi, der får os til at kæmpe om små forskelle, mens et skabende monopol er det, der faktisk skaber nye værdier og varigt overskud.",
+ "forklaring": [
+  "Thiel stiller to tilstande op over for hinanden. <b>Skabende monopol</b> betyder nye produkter, der gavner alle, og et vedvarende overskud for den, der skaber dem. <b>Konkurrence</b> betyder derimod, at ingen tjener noget, at produkterne ikke adskiller sig meningsfuldt, og at det hele handler om at overleve. Spørgsmålet er, hvorfor folk alligevel tror, at konkurrence er sund. Svaret er, at konkurrence ikke kun er et økonomisk begreb, men en <b>ideologi</b>, der gennemsyrer samfundet og fordrejer vores tænkning. Vi prædiker den, tager dens nødvendighed til os og efterlever dens bud, og derfor fanger vi os selv i den, selv om jo mere vi konkurrerer, desto mindre vinder vi.",
+  "Thiel mener, at uddannelsessystemet både driver og afspejler denne besættelse. Karakterer gør det muligt at måle hver elevs konkurrenceevne præcist, og de bedste elever får status og papirer. Alle undervises i de samme fag på næsten samme måde, uanset talent og præferencer, og elever, der ikke lærer bedst ved at sidde stille ved et skrivebord, lærer at føle sig underlegne. Det bliver værre, jo højere op man kommer. På universitetet ender folk med store planer ofte fast i hårde rivaliseringer om konventionelle karrierer som management consulting og investment banking. Samtidig stiger studieafgifterne hurtigere end inflationen, og familierne betaler hundredtusindvis af dollars for at blive gjort til konformister.",
+  "Thiel bruger sin egen historie som eksempel. Hans vej var så stærkt styret, at en ven i hans 8. klasses årbog forudsagde, at han fire år senere ville starte på Stanford som andetårsstuderende. Efter Stanford Law School stræbte han efter de klassiske tegn på succes, og den højeste præmie var en af de få pladser som klerk i Højesteret. Da han ikke fik den, var han knust, men i dag ser han det som et held. Vinderen af den konkurrence ville sandsynligvis have brugt hele sin karriere på andres forretninger i stedet for at skabe noget nyt.",
+  "Thiel sammenligner forretning med krig, og han mener, at konkurrence er den del af forretningen, der ligner krig mest: nødvendig, tilsyneladende tapper og i sidste ende destruktiv. For at forklare, hvorfor folk kæmper, bruger han to modeller. Marx siger, at folk kæmper, fordi de er forskellige. Shakespeare viser i Romeo og Julie to ens huse, der hader hinanden, og som bliver mere og mere ens, jo længere fejden varer, indtil de har mistet af syne, hvorfor de begyndte at kæmpe. Thiel mener, at Shakespeare er den bedre vejleder i erhvervslivet, fordi folk inde i virksomheder bliver besat af deres konkurrenter, og virksomhederne bliver besat af deres rivaler på markedet.",
+  "Rivalisering får os til at overvurdere gamle muligheder og kopiere det, der har virket før. Thiel viser det med mobile kortlæsere og de mange online-dyrebutikker i 1990'erne, hvor konkurrenter jagede hinanden i stedet for at spørge, om markedet overhovedet var værd at være på. Konkurrence kan også få folk til at se muligheder, der ikke findes. Thiel konkluderer, at det er bedre at vinde end at tabe, men at alle taber, når krigen ikke er værd at kæmpe.",
+  "Der findes situationer, hvor man må kæmpe, og Thiel mener så, at man skal vinde og gøre det hurtigt. Her er der ingen mellemvej. Stolthed og ære kan dog gøre det svært at følge rådet, og det er netop her, Hamlet kommer ind i billedet med sin fortælling om at finde strid i et eggeskal. For Hamlet er storhed at kæmpe for ting, der ikke betyder noget. Hvis man kan se konkurrence som en destruktiv kraft frem for et tegn på værdi, er man allerede mere fornuftig end de fleste. Næste kapitel handler om, hvordan man bygger et monopol med klart hoved."
+ ],
+ "items": [
+  {
+   "k": "Historie",
+   "t": "Årbogens forudsigelse",
+   "text": "Thiels vej gennem skolen var så stærkt styret, at en af hans venner i 8. klasses årbog forudsagde, at han fire år senere ville starte på Stanford som andetårsstuderende. Det skete præcis som forudsagt. Efter en konventionelt succesfuld bachelorperiode fortsatte han til Stanford Law School, hvor han konkurrerede endnu hårdere om de klassiske tegn på succes. Thiel bruger historien som indgang til spørgsmålet om, hvorfor vi gør det mod os selv. Han siger selv, at han gerne ville have stillet spørgsmålet, da han var yngre."
+  },
+  {
+   "k": "Historie",
+   "t": "Klerkstillingen i Højesteret",
+   "text": "Ud af titusinder af jurastuderende, der dimitterer hvert år, får kun et par dusin en klerkstilling i Højesteret. Thiel var klerk ved en føderal appeldomstol i et år, og derefter blev han inviteret til samtaler med dommerne Kennedy og Scalia. Mødene gik godt, og han følte, at han var tæt på at vinde den sidste konkurrence. Det lykkedes ikke, og han var dengang knust. Han troede, at en plads i Højesteret ville have sikret ham for livet."
+  },
+  {
+   "k": "Historie",
+   "t": "Samtalen i 2004",
+   "text": "I 2004, efter at Thiel havde bygget og solgt PayPal, mødte han en gammel ven fra jurastudiet, som havde hjulpet ham med de mislykkede klerkansøgninger. De havde ikke talt sammen i næsten et årti. Vennens første spørgsmål var ikke, hvordan det gik, men: »So, Peter, aren't you glad you didn't get that clerkship?« Begge vidste, at en sejr i den ultimative konkurrence ville have forringet Thiels liv. Han ville sandsynligvis have brugt sin karriere på afhøringer og på at skrive andres forretningsaftaler i stedet for at skabe noget nyt. Mulighedsomkostningerne var enorme, og han konkluderer ironisk: »All Rhodes Scholars had a great future in their past.«"
+  },
+  {
+   "k": "Historie",
+   "t": "Montagues og Capulets",
+   "text": "Thiel bruger Shakespeares Romeo og Julie som model for Microsoft og Google, som han kalder Montague og Capulet. De to firmaer kom fra meget forskellige steder: Microsoft byggede styresystemer og kontorprogrammer, mens Google skrev en søgemaskine. Som startups var de tilfredse med at lade hinanden være i fred, men da de voksede, begyndte de at fokusere på hinanden. Resultatet blev en lang række direkte konkurrencer: Windows mod Chrome OS, Bing mod Google Search, Explorer mod Chrome, Office mod Docs og Surface mod Nexus. Krigen kostede begge firmaer deres dominans, fordi Apple kom forbi dem."
+  },
+  {
+   "k": "Historie",
+   "t": "Kortlæserne i forskellige former",
+   "text": "I oktober 2010 lancerede startupvirksomheden Square et lille, hvidt og firkantet produkt, der gjorde det muligt for alle med en iPhone at swipe og modtage kreditkort. Det var den første gode betalingsløsning til mobiltelefoner, og imitatorerne fulgte hurtigt efter. Den canadiske NetSecure lancerede en kortlæser i halvmåneform, og Intuit kom med en cylinder. I marts 2012 lancerede eBays PayPal-enhed sin egen kopi formet som en trekant. Den var et tydeligt stik mod Square, fordi tre sider er enklere end fire. Thiel siger ironisk, at det her Shakespeare-drama ikke slutter, før »the apes run out of shapes«."
+  },
+  {
+   "k": "Historie",
+   "t": "Pet-butikkerne",
+   "text": "I 1990'ernes internethype kæmpede flere onlinebutikker om dyremarkedet: Pets.com, PetStore.com, Petopia.com og mange andre. Hver virksomhed var besat af at slå sine rivaler, fordi der ikke var væsentlige forskelle at fokusere på. De stillede taktiske spørgsmål som, hvem der kunne prissætte tyggelegetøj mest aggressivt, og hvem der kunne lave de bedste Super Bowl-reklamer. Men de mistede blikket for det større spørgsmål om, hvorvidt det var et godt marked at være i. Da Pets.com gik under efter dot-com-krakket, forsvandt 300 mio. dollar i investeringskapital med den."
+  },
+  {
+   "k": "Historie",
+   "t": "Ellison og Siebel",
+   "text": "Larry Ellison, medstifter og administrerende direktør for Oracle, og Tom Siebel, en af Oracles topsælgere og Ellisons protégé, blev til bitre fjender. Siebel grundlagde Siebel Systems i 1993, og Ellison mente, at han var blevet forrådt. Begge var hårdtarbejdende chicagoere, som elskede at sælge og hadede at tabe, så hadet blev dybt. I anden halvdel af 1990'erne forsøgte de at saboterere hinanden. En gang sendte Ellison lastbiler fulde af ispinde til Siebels hovedkvarter for at lokke medarbejdere væk. På indpakningen stod: »Summer is near. Oracle is here. To brighten your day and your career.«"
+  },
+  {
+   "k": "Historie",
+   "t": "Dinosaur-skiltet",
+   "text": "I 1996 satte den lille databasevirksomhed Informix et billboard op nær Oracles hovedkvarter i Redwood Shores med teksten »CAUTION: DINOSAUR CROSSING«. Et andet Informix-skilt på Highway 101 mod nord lød: »YOU'VE JUST PASSED REDWOOD SHORES. SO DID WE.« Oracle svarede med et skilt, der antydede, at Informix' software var langsommere end snegle. Ellison mente, at det altid er godt at have en fjende, så længe den er stor nok til at virke truende og motivere medarbejderne, men ikke så stor, at den rent faktisk truer virksomheden."
+  },
+  {
+   "k": "Historie",
+   "t": "Samuraisværdet",
+   "text": "Informix' administrerende direktør Phil White besluttede at gøre konflikten personlig. Da han fik at vide, at Ellison var glad for japansk samuraikultur, lod han lave et nyt billboard med Oracle-logoet og et knækket samuraisværd. Skiltet var ikke egentlig rettet mod Oracle som virksomhed eller mod forbrugerne, men var et personligt angreb på Ellison. Mens White brugte tid på skilte, kollapsede Informix i et stort regnskabsbedrageri, og White endte selv i fængsel for værdipapirsvindel."
+  },
+  {
+   "k": "Historie",
+   "t": "X.com-krigen",
+   "text": "Thiel startede Confinity sammen med Max Levchin i 1998. Da PayPal-produktet kom i slutningen af 1999, var Elon Musks X.com lige i hælene på dem. Kontorerne lå fire blokke fra hinanden på University Avenue i Palo Alto, og X.com's produkt kopierede PayPal funktion for funktion. Mange i PayPal arbejdede 100-timers uger, og fokus lå ikke længere på produktivitet, men på at besejre X.com. En ingeniør tegnede en bombe til formålet, men da han præsenterede skitsen på et teammøde, blev forslaget tilskrevet ekstrem søvnmangel."
+  },
+  {
+   "k": "Historie",
+   "t": "Fredsmødet på caféen",
+   "text": "I februar 2000 var Thiel og Musk mere bange for den hastigt oppustede techboble end for hinanden. Et finansielt krak ville ruinere dem begge, før de kunne afslutte kampen. I begyndelsen af marts mødtes de på neutral grund, i en café som lå næsten lige langt fra begge kontorer, og de forhandlede en fusion på 50-50. Det var ikke let at afspænde rivaliseringen bagefter, men som Thiel siger, er det et godt problem at have. Som et samlet team kunne de komme igennem dot-com-krakket og bygge en succesfuld forretning."
+  },
+  {
+   "k": "Historie",
+   "t": "Napsters fald",
+   "text": "Navnet Napster antydede allerede problemer, og de teenagede grundlæggere Shawn Fanning og Sean Parker truede i 1999 med at forstyrre den mægtige pladeindustri. Året efter prydede de forsiden af Time magazine. Halvandet år senere endte de i konkursretten. Thiel bruger eksemplet til at vise, at disruption let bliver et nulsumsspil, hvor ingen rigtig vinder."
+  },
+  {
+   "k": "Historie",
+   "t": "PayPal og Visa",
+   "text": "Da PayPal gjorde internetbetalinger populære, tog virksomheden noget forretning fra Visa, fordi man kunne bruge PayPal i stedet for sit Visa-kort online. Men PayPal udvidede samtidig markedet for betalinger generelt, og Visa fik langt mere forretning, end PayPal tog fra dem. Thiel mener, at det samlede resultat var positivt, i modsætning til Napsters nulsumskamp mod den amerikanske pladeindustri. Den lektie er relevant, når man planlægger at udvide til nabomarkeder."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Apple, Microsoft og Google i tal",
+   "text": "I januar 2013 var Apples markedsværdi 500 mia. dollar, mens Google og Microsoft tilsammen var værd 467 mia. dollar. Tre år tidligere var hver af de to virksomheder mere værd end Apple. Thiel bruger tallene til at vise, at krig er en dyr forretning. Montagues og Capulets mistede deres børn, og Microsoft og Google mistede deres dominans, da Apple tog over."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Uddannelsens pris",
+   "text": "Studieafgifterne i USA stiger hurtigere end inflationen og ligger ofte i hundredtusindvis af dollars. Thiel peger på, at familierne betaler denne pris for at blive gjort til konformister. Han sætter prisen i forhold til de karrierer, mange unge derefter forfølger: management consulting og investment banking. Thiel bruger dermed prisen til at vise, hvor dyr den konkurrence er, som studerende indgår i."
+  },
+  {
+   "k": "Taktik",
+   "t": "Sæt ord på konkurrencen som ideologi",
+   "text": "Gennemgå jeres møder, planer og præsentationer, og find de steder, hvor konkurrence og krigsmetaforer bruges som mål i sig selv. Spørg derefter, om den pågældende kamp skaber værdi for kunden, eller om den kun handler om at slå en konkurrent. Når I erkender, at konkurrence kan være en destruktiv kraft, får I plads til at fokusere på det, der skaber værdi. Thiel formulerer det således: »If you can recognize competition as a destructive force instead of a sign of value«."
+  },
+  {
+   "k": "Taktik",
+   "t": "Tjek om markedet er det rigtige sted",
+   "text": "Før I bruger ressourcer på at slå en rival, skriv ned, hvad det større spørgsmål er: er dette marked værd at være i overhovedet. Pets.com-eksemplet viser, at taktiske konkurrencer kan skjule et strategisk fejlvalg, og at selv at vinde kan være en dårlig handel. Stil spørgsmålet, før budgettet er fordelt. Thiel formulerer det således: »whether the online pet supply market was the right space to be in«."
+  },
+  {
+   "k": "Taktik",
+   "t": "Kopiér ikke bare det, der har virket",
+   "text": "Når en konkurrent lancerer et nyt produkt, skal I stille spørgsmålet, hvad der er grundlæggende anderledes, før I laver en lignende version. Kig efter muligheder, som ingen har udnyttet, i stedet for at sammenligne funktion for funktion med det, som andre allerede gør. Kopiering er ofte et tegn på, at man har mistet overblikket over markedet. Thiel formulerer det således: »Rivalry causes us to overemphasize old opportunities and slavishly copy what has worked in the past.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Overvej en fusion, hvis I ikke kan slå rivalen",
+   "text": "Hvis to konkurrenter begge taber på kampen, kan en fusion være bedre end endnu en runde. Thiel og Musk mødtes på neutral grund, forhandlede en 50-50 fusion og fik dermed ro til at komme igennem dot-com-krakket. Lad hellere hensynet til, at ingen af jer bliver ruineret, veje tungere end stoltheden over at have ret. Thiel formulerer det således: »If you can't beat a rival, it may be better to merge.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Vælg fuld kamp eller ingen kamp",
+   "text": "Hvis I beslutter jer for at kæmpe, skal I gøre det hårdt og afslutte det hurtigt. Halvhjertede angreb holder kampen i gang uden at skabe værdi for nogen. Hvis kampen ikke er værd at vinde fuldt ud, bør I trække jer tilbage i stedet for at blive ved. Thiel formulerer det således: »There is no middle ground: either don't throw any punches, or strike hard and end it quickly.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Hold blikket på kunden frem for rivalen",
+   "text": "Notér i jeres ugentlige opfølgning, hvor meget tid der går med at tale om konkurrenter sammenlignet med tid til kunder og til markedet. Hvis rivalerne fylder mest, så flyt fokus tilbage til de forhold, der faktisk skaber værdi. Det kræver disciplin, fordi konkurrenter er lettere at måle end kunders behov. Thiel formulerer det således: »Amid all the human drama, people lose sight of what matters and focus on their rivals instead.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Undgå intern rivalisering om karrierer",
+   "text": "Hvis medarbejdere konkurrerer om hinandens stillinger og anerkendelse, så tal om det åbent, og flyt fokus over på holdets fælles mål og kundens problemer. Lederen bør selv være tydelig om, hvad der tæller, så medarbejderne ikke bruger energien på hinanden. Thiel beskriver problemet således: »Inside a firm, people become obsessed with their competitors for career advancement.«"
+  }
+ ]
+}

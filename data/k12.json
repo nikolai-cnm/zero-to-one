@@ -1,0 +1,133 @@
+{
+ "nr": 12,
+ "t": "Computere er komplementer for mennesker, ikke substitutter",
+ "orig": "Man and Machine",
+ "essence": "Computere konkurrerer ikke med mennesker om job og ressourcer, så den værdi, der skabes, når mennesker og computere arbejder sammen, er den bedste vej for virksomheder og for samfundet.",
+ "forklaring": [
+  "Informationsteknologi er i dag blevet synonymt med teknologi selv, mens mange modne industrier stagnerer. Over 1,5 mia. mennesker har adgang til verdens viden med lommestore enheder, og en smartphone har tusindvis af gange mere regnekraft end de computere, der guidede astronauterne til Månen. Computere kan allerede overgå mennesker i opgaver, vi engang anså for helt menneskelige: IBMs Deep Blue slog skakverdensmester Garry Kasparov i 1997, og IBMs Watson slog Ken Jennings i Jeopardy! i 2011. Selvkørende biler kører allerede på californiske veje, og The Guardian frygter, at de kan skabe den næste bølge af arbejdsløshed. Både futuristerne og luddittene tager udgangspunkt i, at bedre computere nødvendigvis erstatter mennesker, og det er forudsætningen, Thiel vil afvise.",
+  "Futuristerne håber, at computere erstatter mennesker, mens luddittene vil stoppe udviklingen af computere, der kan gøre det. Thiel mener, at begge positioner tager fejl, fordi <b>computere er komplementer for mennesker</b>, ikke <b>substitutter</b>. For 15 år siden var amerikanske arbejdere bekymrede for konkurrence fra billigere mexicanske erstatninger, og det gav mening, fordi mennesker reelt kan erstatte hinanden. I dag henviser man til Ross Perots »giant sucking sound«, men lyden kommer nu fra serverparker i Texas i stedet for fabrikker i Tijuana. Thiel påpeger, at mennesker konkurrerer om både job og ressourcer, mens computere ikke konkurrerer om nogen af dem.",
+  "Da Perot advarede om udenlandsk konkurrence, forkyndte både George H. W. Bush og Bill Clinton frihandelens evangelium. Teorien er, at økonomien maksimerer velstanden, når folk specialiserer sig efter deres relative styrker og handler med hinanden. I praksis er det ikke tydeligt, hvor godt det har virket for mange arbejdere, fordi gevinsterne er størst, når forskellene i komparative fordele er store, og der findes en enorm global forsyning af mennesker, der vil udføre gentagne opgaver for meget lidt i løn. Folk konkurrerer også om de samme ressourcer: amerikanske forbrugere betaler mere for benzin, som millioner af kinesiske bilister nu efterspørger, og uanset om man spiser haifinner i Shanghai eller fisketacos i San Diego, har man brug for mad og tag over hovedet.",
+  "Forskellen mellem mennesker og computere er større end forskellen mellem to mennesker. Mennesker har <b>intentionalitet</b>: vi laver planer og træffer beslutninger i komplicerede situationer, mens computere er gode til databehandling, men har svært ved simple dømmekraftsbeslutninger. Derfor er gevinsten ved at arbejde med computere langt større end gevinsten ved handel med andre mennesker. Computere ønsker heller ikke luksusfødevarer eller strandvillaer, og de kræver kun en lille mængde elektricitet, så vi får effektivitetsgevinsten fra en hyperspecialiseret samarbejdspartner uden at konkurrere om ressourcer. Thiel konkluderer, at teknologi er den ene måde at undslippe konkurrence i en globaliseret verden, og at computere derfor bliver komplementer, ikke substitutter.",
+  "Komplementariteten er også grundlag for en god forretning. Thiel fortæller, at PayPal i midten af 2000 tabte over 10 mio. dollar om måneden til kreditkortsvindel, og at ingen kvalitetskontrol kunne gennemgå transaktioner, der kom hundredvis eller tusindvis af gange i minuttet. Max Levchin og hans team skrev først software til automatisk at finde og annullere falske transaktioner, men svindlerne tilpassede sig efter en time eller to. Løsningen blev en hybrid, kaldet <b>Igor</b>, hvor computeren markerer de mest mistænkelige transaktioner i en veldesignet brugerflade, og menneskelige operatører træffer den endelige afgørelse. PayPal fik sit første kvartalsoverskud i første kvartal 2002, og samme princip lå bag Palantir, der blev stiftet i 2004 for at hjælpe med at finde terrornetværk og finansiel svindel.",
+  "Computere kan udføre nogle opgaver, men de kan ikke kombinere dem effektivt. Advokater skal kunne formulere en løsning på flere måder, alt efter om de taler til klienten, modparten eller dommeren. Læger skal forbinde klinisk viden med evnen til at forklare den til patienter uden faglig baggrund, og gode lærere skal tilpasse undervisningen til den enkelte elevs interesser og læringsstil. Thiel mener, at det samme gælder LinkedIn: da LinkedIn blev stiftet i 2003, forsøgte virksomheden ikke at erstatte rekrutterere, men at ændre, hvordan de gjorde deres arbejde. I dag bruger mere end 97 % af rekrutterere LinkedIn til at finde kandidater.",
+  "Ideen om, at computere skal erstatte mennesker, er indbygget i uddannelsen i computer science. Softwareingeniører arbejder typisk på projekter, der erstatter menneskelige indsatser, og akademikere gør karriere ved at specialisere sig i smalle opgaver. <b>Machine learning</b> fremkalder billedet af erstatning, men Netflix og Amazon anbefaler produkter ud fra historik, og Google Translate oversætter til 80 sprog, ikke fordi programmet forstår sproget, men fordi det har fundet mønstre i store mængder tekst. Thiel kalder <b>big data</b> for ofte dumme data: computere kan finde mønstre, som mennesker ikke ser, men de ved ikke, hvordan de skal sammenligne mønstre fra forskellige kilder, og handlingsanvisende indsigt kommer kun fra en menneskelig analytiker. De værdifulde virksomheder i fremtiden vil spørge, hvordan computere kan hjælpe mennesker med at løse svære problemer.",
+  "Fremtidens computere rejser også spørgsmål. Siri og Watson ses ofte som tegn på, at computere en dag vil spørge, hvorfor de skal være underordnede. Den logiske ende på substitutionstænkningen kaldes <b>strong AI</b>: computere, der overgår mennesker på alle væsentlige områder. Thiel ser det som en kosmisk lodtrækning, hvor vi enten får utopi eller bliver udslettet. Men strong AI er sandsynligvis et spørgsmål for det 22. århundrede, og usikre frygter for den fjerne fremtid bør ikke forhindre konkrete planer i dag. Der er plads mellem luddittene og futuristerne til fornuftige mennesker, der kan bygge en langt bedre verden i de kommende årtier."
+ ],
+ "items": [
+  {
+   "k": "Historie",
+   "t": "Deep Blue slår Kasparov",
+   "text": "I 1997 slog IBMs Deep Blue verdensmesteren i skak, Garry Kasparov. Thiel nævner begivenheden som et eksempel på, at computere kan overgå mennesker i aktiviteter, der engang blev anset for at være typisk menneskelige. Han bruger den til at vise, at computere og mennesker ikke bare er stærkere eller svagere end hinanden, men fundamentalt forskellige. Computeren beregner, mens mennesket har planer og intentioner."
+  },
+  {
+   "k": "Historie",
+   "t": "Watson vinder over Ken Jennings",
+   "text": "Jeopardy!’s bedst nogensinde deltager, Ken Jennings, måtte i 2011 se sig slået af IBMs Watson. Thiel bruger eksemplet som et tegn på, at computere kan præstere stærkt i opgaver, der handler om store mængder viden og data. Hans pointe er, at det ikke gør computerne til mennesker, og at de samme systemer har svært ved simple dømmekraftsopgaver. Eksemplet står i kontrast til Googles kattevideo-projekt, hvor en supercomputer har svært ved noget, en fireårig klarer uden besvær."
+  },
+  {
+   "k": "Historie",
+   "t": "Kreditkortsvindel og de hurtige svindlere",
+   "text": "I midten af 2000 tabte PayPal over 10 mio. dollar om måneden til kreditkortsvindel. Virksomheden behandlede hundredvis eller tusindvis af transaktioner i minuttet, og ingen menneskelig kvalitetskontrol kunne gennemgå dem alle. Max Levchin samlede et elitehold af matematikere, der studerede de svigagtige overførsler i detaljer, og holdet skrev derefter software til at identificere og annullere falske transaktioner i realtid. Det virkede kun i en time eller to, før tyvene fandt ud af det og ændrede taktik. Thiel og holdet stod derfor over for en adaptiv fjende, som softwaren ikke kunne tilpasse sig."
+  },
+  {
+   "k": "Historie",
+   "t": "Igor og første kvartalsoverskud",
+   "text": "Svindlerne narrede de automatiske algoritmer, men ikke menneskelige analytikere så let. Max og hans ingeniører skrev derfor om softwaren til en hybrid, hvor computeren markerer de mest mistænkelige transaktioner, og operatører træffer den endelige vurdering. Systemet fik navnet Igor efter den russiske svindler, der havde prale af, at PayPal aldrig ville kunne stoppe ham. PayPal fik sit første kvartalsoverskud i første kvartal 2002, mod et kvartalstab på 29,3 mio. dollar et år tidligere. FBI spurgte, om de måtte bruge Igor, og Max kunne prale, grandiost men sandt, af at være »the Sherlock Holmes of the Internet Underground«."
+  },
+  {
+   "k": "Historie",
+   "t": "Fra PayPal til Palantir",
+   "text": "Efter salget af PayPal i 2002 blev Thiel ved med at tænke over, hvilke andre værdifulde virksomheder der kunne bygges på princippet om, at mennesker og computere sammen kan opnå langt bedre resultater end hver for sig. Året efter pitchede han sin gamle Stanford-klassekammerat Alex Karp og softwareingeniøren Stephen Cohen idéen: at bruge hybridtilgangen fra PayPals sikkerhedssystem til at finde terrornetværk og finansiel svindel. Man vidste allerede, at FBI var interesseret. Palantir blev stiftet i 2004 som en softwarevirksomhed, der hjælper folk med at udtrække indsigt fra spredte informationskilder."
+  },
+  {
+   "k": "Historie",
+   "t": "Frihandel før Perot",
+   "text": "Da Ross Perot advarede om udenlandsk konkurrence, forkyndte både George H. W. Bush og Bill Clinton frihandelen. Thiel beskriver deres budskab som evangeliet om, at hver person har en relativ styrke i et bestemt job, og at økonomien derfor vinder, når folk specialiserer sig og handler med hinanden. Thiel konstaterer, at det ikke er entydigt, hvor godt frihandlen har virket for mange arbejdere. Historien er med til at forklare, hvorfor folk i dag frygter teknologi som en gentagelse af globaliseringen."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Kattene i YouTube-videoerne",
+   "text": "I 2012 scannede en af Googles supercomputere 10 mio. thumbnails fra YouTube-videoer og lærte at identificere en kat med 75 % nøjagtighed. Det lyder imponerende, indtil man husker, at en gennemsnitlig fireårig gør det fejlfrit. Thiel mener, at det viser, at mennesker og computere ikke bare er mere eller mindre stærke end hinanden, men kategorisk forskellige. En billig laptop slår de klogeste matematikere i nogle opgaver, men selv en superkomputer med 16.000 CPU’er kan ikke slå et barn i andre."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Selvkørende biler og frygten for arbejdsløshed",
+   "text": "Googles selvkørende biler kører allerede på californiske veje. Dale Earnhardt Jr. behøver ikke frygte dem, men The Guardian er bekymret på vegne af millioner af chauffører og taxachauffører i verden, fordi selvkørende biler »could drive the next wave of unemployment«. Thiel bruger eksemplet til at vise den udbredte forestilling om, at computere automatisk erstatter folk. Det er den samme antagelse, han vil udfordre."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Det Palantirs software bruges til",
+   "text": "Analytikere, der bruger Palantirs software, har kunnet forudsige, hvor oprørere placerer improviserede sprængladninger i Afghanistan, og de har kunnet retsforfølge højprofilerede sager om insiderhandel. De har også hjulpet med at lukke verdens største børnepornoring, støttet Centers for Disease Control and Prevention i bekæmpelsen af fødevarebårne sygdomsudbrud og sparet både banker og staten hundredvis af mio. dollar om året gennem avanceret svindelovervågning. Thiel understreger, at softwaren gjorde det muligt, men at de menneskelige analytikere, anklagere, forskere og finansfolk var uundværlige."
+  },
+  {
+   "k": "Eksempel",
+   "t": "CIA og NSA",
+   "text": "De to største amerikanske efterretningstjenester tager modsatte tilgange. CIA ledes af spioner, der prioriterer mennesker, og analytikerne må vade gennem så meget støj, at det er meget svært at finde de alvorligste trusler. NSA ledes af generaler, der prioriterer computere. NSA-computerne kan behandle enorme datamængder, men maskinerne alene kan ikke afgøre, om nogen planlægger et terrorangreb. Palantir sigter mod at overvinde begge skævheder: softwaren analyserer data og markerer mistænkelig aktivitet, som en uddannet analytiker derefter vurderer."
+  },
+  {
+   "k": "Eksempel",
+   "t": "LinkedIn og de 97 % af rekrutterere",
+   "text": "Da LinkedIn blev stiftet i 2003, spurgte virksomheden ikke rekrutterere om konkrete smertepunkter, og den forsøgte heller ikke at skrive software, der helt erstattede dem. Rekruttering er både detektivarbejde og salg: man skal granske ansøgeres historik, vurdere motiver og kompatibilitet og overbevise de mest lovende om at komme med. I dag bruger mere end 97 % af rekrutterere LinkedIn og dets søge- og filtreringsfunktioner til at finde kandidater. Netværket skaber også værdi for de hundredvis af millioner professionelle, der bruger det til at pleje deres personlige brand. Havde LinkedIn forsøgt at erstatte rekrutterere, havde det ikke haft en forretning i dag."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Anbefalinger og oversættelser",
+   "text": "Netflix og Amazon bruger algoritmer til at anbefale produkter ud fra din seer- og købshistorik, og anbefalingerne bliver bedre, jo mere data de får. Google Translate leverer grove, men brugbare oversættelser til de 80 sprog, det understøtter. Det sker ikke, fordi programmet forstår sproget, men fordi det har fundet mønstre gennem statistisk analyse af en enorm tekstmængde. Thiel bruger eksemplerne til at vise, hvordan maskinlæring ofte opfattes som erstatning."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Software og det næste skridt for mennesker",
+   "text": "Marc Andreessen har med en tone af uundgåelighed erklæret, at »Software is eating the world«. VC Andy Kessler lyder næsten begejstret, når han forklarer, at den bedste måde at skabe produktivitet på er »to get rid of people«. Forbes stillede sine læsere spørgsmålet: Will a machine replace you? Thiel bruger citaterne til at vise, at både optimisterne og de bekymrede deler antagelsen om, at bedre computere nødvendigvis erstatter mennesker."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Globaliseringens fælles ønsker",
+   "text": "Amerikanske forbrugere har glæde af billigt legetøj og tekstiler fra Kina, men de betaler højere priser for benzin, som millioner af kinesiske bilister nu efterspørger. Når millioner af kinesiske bønder endelig har en sikker forsyning af basale kalorier, vil de have flere af dem fra svinekød i stedet for kun korn. Oligarker i både Sankt Petersborg og Pyongyang har den samme smag for Cristal. Thiel bruger konvergensen i ønsker til at vise, at mennesker konkurrerer om de samme ressourcer."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Strong AI som kosmisk lodtrækning",
+   "text": "Strong AI er den logiske endestation for substitutionstænkningen. Thiel bemærker, at luddittene er rædselsslagne, og at futuristerne er lidt urolige, fordi det ikke er klart, om strong AI ville redde menneskeheden eller ødelægge den. Han beskriver den som en kosmisk lodtrækning: vinder vi, får vi utopi, og taber vi, substituerer Skynet os ud af eksistensen. Han vurderer, at det sandsynligvis er et spørgsmål for det 22. århundrede."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Advokater, læger og lærere",
+   "text": "Advokater skal kunne formulere løsninger på flere måder, læger skal kombinere klinisk forståelse med evnen til at forklare den til ikke-eksperter, og gode lærere skal tilpasse undervisningen til den enkelte elevs interesser og læringsstil. Thiel mener, at computere måske kan udføre nogle af disse opgaver, men de kan ikke kombinere dem effektivt. Bedre teknologi i jura, medicin og undervisning vil derfor ikke erstatte fagfolkene, men gøre dem i stand til at gøre endnu mere."
+  },
+  {
+   "k": "Taktik",
+   "t": "Byg hybriden: computeren markerer, mennesket afgør",
+   "text": "Design dit system, så computeren gør det, den er god til, nemlig at finde mønstre i store datamængder, og lad et menneske træffe den endelige vurdering. Igor-modellen er et konkret eksempel: computeren flagger de mest mistænkelige transaktioner, og operatørerne bestemmer, om de er legitime. Når du bygger noget tilsvarende, skal du kunne svare på, hvem der træffer den endelige beslutning. Thiel formulerer modellen sådan: »the computer would flag the most suspicious transactions on a well-designed user interface«."
+  },
+  {
+   "k": "Taktik",
+   "t": "Stil det rigtige spørgsmål",
+   "text": "Når du beskriver din virksomheds formål, så spørg ikke, hvilke problemer computere kan løse alene. Spørg i stedet, hvordan computere kan hjælpe mennesker med at løse svære problemer. Det flytter fokus fra erstatning til samarbejde, og det er her, de værdifulde virksomheder ifølge Thiel vil opstå. Thiel skriver: »how can computers help humans solve hard problems?«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Gør fagfolkenes arbejde bedre i stedet for at fjerne det",
+   "text": "Kortlæg, hvilke delopgaver fagfolk som rekrutterere, læger eller advokater udfører i dag, og byg værktøjer, der gør dem bedre til at løse opgaverne. LinkedIn startede ikke med at spørge rekrutterere om konkrete smertepunkter for at erstatte dem, men med at ændre måden, de arbejdede på. Stil hver ny funktion op mod spørgsmålet, om den gør fagpersonen dygtigere, eller om den tager arbejdet fra vedkommende. Thiel skriver: »Instead, LinkedIn set out to transform how recruiters did their jobs.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Vurdér big data med en menneskelig analytiker i loopet",
+   "text": "Før du køber mere data, så spørg, hvem der kan tolke dem. Thiel mener, at big data ofte er dumme data, fordi computere finder mønstre, men ikke ved, hvordan de skal sammenligne mønstre fra forskellige kilder. Sørg derfor for, at der er en menneskelig analytiker, der kan omsætte mønstrene til beslutninger. Thiel skriver: »Actionable insights can only come from a human analyst«."
+  },
+  {
+   "k": "Taktik",
+   "t": "Vælg komplementer frem for substitutter",
+   "text": "Når du vurderer en ny idé, så spørg, om den gør mennesker bedre til at udføre en opgave, eller om den vil tage deres job. Thiel mener, at komplementer er vejen til at undgå konkurrence om job og ressourcer i en globaliseret verden. Det er en strategisk beslutning, som påvirker, hvilke markeder og kunder du vælger. Thiel skriver: »As computers become more and more powerful, they won’t be substitutes for humans: they’ll be complements.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Behandl computeren som værktøj, ikke som rival",
+   "text": "Når du arbejder med computere, så hold den menneskelige dømmekraft i centrum, og opfat teknologien som et værktøj og ikke som en konkurrent. Thiel sammenligner computere med værktøjer og lamper og siger, at vi ikke handler med dem. Det betyder, at du skal investere i det, der gør mennesker dygtigere, frem for i det, der skal erstatte dem. Thiel skriver: »computers are tools, not rivals.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Byg i dag, i stedet for at vente på strong AI",
+   "text": "Undgå at blokere konkrete planer med spekulationer om den fjerne fremtid. Thiel mener, at strong AI er et spørgsmål for det 22. århundrede, og at vage frygter ikke bør stoppe handling i dag. Hold din plan konkret og knyttet til det, du kan levere nu. Thiel skriver: »Indefinite fears about the far future shouldn’t stop us from making definite plans today.«"
+  }
+ ]
+}

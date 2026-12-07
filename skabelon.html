@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zero to One — kapitel for kapitel</title>
+<style>
+  :root{
+    --bg:#f5f1e8; --paper:#fffdf8; --ink:#1c1a17; --muted:#6b6457;
+    --line:#e2dccd; --accent:#b4451f; --accent2:#1f5d6b; --gold:#9a7a2e;
+    --hist:#1f5d6b; --exmp:#9a7a2e; --takt:#b4451f;
+    --shadow:0 1px 2px rgba(0,0,0,.05),0 8px 24px rgba(0,0,0,.06);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif; line-height:1.6; -webkit-font-smoothing:antialiased;}
+  .wrap{max-width:940px; margin:0 auto; padding:38px 22px 120px}
+  header.hero{margin-bottom:24px}
+  .kicker{font-family:ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif; text-transform:uppercase;
+    letter-spacing:.18em; font-size:11px; color:var(--accent); font-weight:700; margin:0 0 10px}
+  h1{font-size:clamp(28px,5vw,46px); line-height:1.07; margin:0 0 14px; letter-spacing:-.01em}
+  .lede{font-size:18px; color:#3a352c; max-width:64ch; margin:0 0 10px}
+  .lede.small{font-size:15.5px; color:#4a443a}
+  .toolbar{position:sticky; top:0; z-index:20; background:rgba(245,241,232,.93);
+    backdrop-filter:saturate(180%) blur(8px); border-bottom:1px solid var(--line);
+    display:flex; align-items:center; gap:10px; flex-wrap:wrap; padding:11px 0; margin:18px 0 6px}
+  .btn{font-family:ui-sans-serif,-apple-system,sans-serif; font-size:13px; border:1px solid var(--line);
+    background:var(--paper); color:var(--ink); border-radius:999px; padding:7px 15px; cursor:pointer; font-weight:600; transition:.15s}
+  .btn:hover{border-color:var(--accent); color:var(--accent)}
+  .btn.solid{background:var(--accent); color:#fff; border-color:var(--accent)}
+  .hint{font-family:ui-sans-serif,sans-serif; font-size:12px; color:var(--muted); margin-left:auto}
+
+  ol.principles{list-style:none; margin:0; padding:0}
+  li.principle{background:var(--paper); border:1px solid var(--line); border-radius:14px; box-shadow:var(--shadow);
+    margin:15px 0; overflow:hidden; scroll-margin-top:64px}
+  .phead{display:flex; gap:15px; align-items:flex-start; padding:19px 22px; cursor:pointer}
+  .phead:hover{background:#fffef9}
+  .pnum{flex:none; width:40px; height:40px; border-radius:11px; background:var(--accent); color:#fff;
+    font-family:ui-sans-serif,sans-serif; font-weight:800; font-size:18px; display:flex; align-items:center; justify-content:center; margin-top:2px}
+  li.principle.ramme .pnum{background:var(--accent2)}
+  .ptitles{flex:1; min-width:0}
+  .porig{font-family:ui-sans-serif,-apple-system,sans-serif; font-size:11px; letter-spacing:.1em; text-transform:uppercase;
+    color:var(--muted); font-weight:700; margin-bottom:3px}
+  .ptitle{font-size:21px; font-weight:700; line-height:1.18; letter-spacing:-.01em}
+  .pessence{font-size:15px; color:var(--muted); margin-top:5px; font-style:italic}
+  .pcount{font-family:ui-sans-serif,-apple-system,sans-serif; font-size:11.5px; color:#8d8571; margin-top:7px}
+  .caret{flex:none; width:27px; height:27px; border-radius:50%; border:1px solid var(--line);
+    display:flex; align-items:center; justify-content:center; margin-top:7px; transition:.2s; color:var(--muted)}
+  .caret svg{width:13px; height:13px}
+  li.principle.open > .phead .caret{transform:rotate(90deg); border-color:var(--accent); color:var(--accent)}
+  .pbody{display:none; padding:0 22px 20px 22px}
+  li.principle.open > .pbody{display:block}
+
+  .section-label{font-family:ui-sans-serif,-apple-system,sans-serif; text-transform:uppercase; letter-spacing:.12em;
+    font-size:11px; font-weight:700; color:var(--accent); margin:22px 0 8px}
+  .section-label:first-child{margin-top:10px}
+  .section-label.hist{color:var(--hist)}
+  .section-label.takt{color:var(--takt)}
+  .forklaring{font-size:16.5px; color:#2f2a22; margin:0 0 6px; padding:16px 18px; background:#faf6ec;
+    border:1px solid var(--line); border-radius:10px}
+  .forklaring p{margin:0 0 12px; max-width:72ch}
+  .forklaring p:last-child{margin-bottom:0}
+  .forklaring b{font-weight:700}
+
+  ul.items{list-style:none; margin:4px 0 0; padding:0}
+  li.item{border-top:1px solid var(--line)}
+  li.item:first-child{border-top:none}
+  .irow{display:flex; gap:10px; align-items:flex-start; padding:11px 4px; cursor:pointer}
+  .irow:hover{background:#faf7ef}
+  .icaret{flex:none; width:18px; height:18px; color:#b3a888; display:flex; align-items:center; justify-content:center; margin-top:4px; transition:.18s}
+  .icaret svg{width:11px; height:11px}
+  li.item.open > .irow .icaret{transform:rotate(90deg); color:var(--accent)}
+  .itext{flex:1; min-width:0; line-height:1.5}
+  .ktag{font-family:ui-sans-serif,-apple-system,sans-serif; font-size:10.5px; font-weight:700; letter-spacing:.05em;
+    text-transform:uppercase; padding:2px 8px; border-radius:999px; white-space:nowrap; vertical-align:1px; margin-right:7px}
+  .ktag.hist{background:#dcebef; color:var(--hist)}
+  .ktag.exmp{background:#eee4cd; color:var(--exmp)}
+  .ktag.takt{background:#f4e3da; color:var(--takt)}
+  .ilabel{font-size:16px; font-weight:600}
+  .ibody{display:none; padding:0 0 13px 28px}
+  li.item.open > .ibody{display:block}
+  .ibody p{margin:4px 0 0; font-size:15.5px; color:#33302a; line-height:1.62; max-width:74ch}
+
+  footer{margin-top:40px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted);
+    font-family:ui-sans-serif,sans-serif; font-size:12.5px}
+  footer p{max-width:74ch}
+
+  @media (max-width:560px){
+    .phead{padding:16px 15px; gap:12px}
+    .pbody{padding:0 15px 18px}
+    .ptitle{font-size:19px}
+    .hint{display:none}
+  }
+  @media print{
+    .toolbar{display:none}
+    body{background:#fff}
+    li.principle{box-shadow:none; border-color:#ccc}
+    .pbody,.ibody{display:block !important}
+    .caret,.icaret{display:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <p class="kicker">Peter Thiel · Zero to One · kapitel for kapitel</p>
+    <h1>Zero to One: sådan bygger du noget, der ikke fandtes i forvejen</h1>
+    <p class="lede">Bogen gennemgået ét kapitel ad gangen. Klik et kapitel for at folde det ud. Først kommer <b>budskabet</b> i grove træk, derefter de <b>historier og eksempler</b> Thiel bygger det på, og til sidst de <b>taktikker</b> du kan bruge.</p>
+    <p class="lede small">Alt indhold er hentet fra bogen. Hver taktik slutter med et kort citat fra originalteksten som belæg.</p>
+  </header>
+
+  <div class="toolbar">
+    <button class="btn solid" id="expandAll">Fold alt ud</button>
+    <button class="btn" id="collapseAll">Fold alt sammen</button>
+    <button class="btn" onclick="window.print()">Print / gem som PDF</button>
+    <span class="hint">Klik et kapitel · fold Historie / Eksempel / Taktik ud</span>
+  </div>
+
+  <ol class="principles" id="root"></ol>
+
+  <footer>
+    <p>Kilde: Peter Thiel og Blake Masters, <i>Zero to One: Notes on Startups, or How to Build the Future</i> (2014). Kapitlerne står i bogens rækkefølge. Hvert kapitel folder ud i budskabet, derefter <b>Historie</b> (en faktisk hændelse fra bogen) og <b>Eksempel</b> (en konkret case, virksomhed eller et tal), og til sidst <b>Taktik</b> (en konkret handling med et kort engelsk citat som belæg).</p>
+    <p>Browseren husker, hvad du har foldet ud.</p>
+  </footer>
+</div>
+
+<script>
+const CARET = '<svg viewBox="0 0 16 16" fill="none"><path d="M5 3l6 5-6 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const DATA = /*DATA*/[];
+
+const KIND={Historie:'hist',Eksempel:'exmp',Taktik:'takt'};
+const root=document.getElementById('root');
+const sidste=Math.max(...DATA.map(p=>p.nr));
+
+function renderItems(items, prefix){
+  const ul=document.createElement('ul'); ul.className='items';
+  items.forEach(({it,ii})=>{
+    const li=document.createElement('li'); li.className='item'; li.dataset.id=prefix+'_i'+ii;
+    const row=document.createElement('div'); row.className='irow';
+    row.innerHTML='<div class="icaret">'+CARET+'</div>'+
+      '<div class="itext"><span class="ktag '+(KIND[it.k]||'')+'">'+it.k+'</span><span class="ilabel">'+it.t+'</span></div>';
+    row.addEventListener('click',()=>{ li.classList.toggle('open'); saveOpen(); });
+    li.appendChild(row);
+    const body=document.createElement('div'); body.className='ibody';
+    body.innerHTML='<p>'+it.text+'</p>';
+    li.appendChild(body);
+    ul.appendChild(li);
+  });
+  return ul;
+}
+function label(text, cls){
+  const d=document.createElement('div'); d.className='section-label'+(cls?' '+cls:''); d.textContent=text; return d;
+}
+
+DATA.forEach((p)=>{
+  const ramme = p.nr===0 || (p.nr===sidste && /conclusion|stagnation/i.test(p.orig||''));
+  const li=document.createElement('li'); li.className='principle'+(ramme?' ramme':''); li.dataset.id='k'+p.nr; li.id='kapitel-'+p.nr;
+  const nummer = p.nr===0 ? 'F' : (ramme ? 'K' : p.nr);
+  const forrest = p.nr===0 ? 'Forord' : (ramme ? 'Konklusion' : 'Kapitel '+p.nr);
+  const all=(p.items||[]).map((it,ii)=>({it,ii}));
+  const fort=all.filter(x=>x.it.k!=='Taktik'), takt=all.filter(x=>x.it.k==='Taktik');
+  const nH=all.filter(x=>x.it.k==='Historie').length, nE=all.filter(x=>x.it.k==='Eksempel').length;
+  const tael=[[nH,'historie','historier'],[nE,'eksempel','eksempler'],[takt.length,'taktik','taktikker']]
+    .filter(x=>x[0]).map(x=>x[0]+' '+(x[0]===1?x[1]:x[2])).join(' · ');
+
+  const head=document.createElement('div'); head.className='phead';
+  head.innerHTML='<div class="pnum">'+nummer+'</div><div class="ptitles">'+
+    '<div class="porig">'+forrest+' · '+p.orig+'</div>'+
+    '<div class="ptitle">'+p.t+'</div><div class="pessence">'+p.essence+'</div>'+
+    '<div class="pcount">'+tael+'</div>'+
+    '</div><div class="caret">'+CARET+'</div>';
+  head.addEventListener('click',()=>{ li.classList.toggle('open'); saveOpen(); });
+  li.appendChild(head);
+
+  const body=document.createElement('div'); body.className='pbody';
+  body.appendChild(label('Budskabet'));
+  const f=document.createElement('div'); f.className='forklaring';
+  f.innerHTML=[].concat(p.forklaring).map(a=>'<p>'+a+'</p>').join('');
+  body.appendChild(f);
+  if(fort.length){ body.appendChild(label('Historier og eksempler','hist')); body.appendChild(renderItems(fort,'k'+p.nr)); }
+  if(takt.length){ body.appendChild(label('Taktikker','takt')); body.appendChild(renderItems(takt,'k'+p.nr)); }
+  li.appendChild(body);
+  root.appendChild(li);
+});
+
+const K_OPN='zto_open_v1';
+function saveOpen(){
+  const ids=[...document.querySelectorAll('li.principle.open,li.item.open')].map(c=>c.dataset.id);
+  try{ localStorage.setItem(K_OPN, JSON.stringify(ids)); }catch(e){}
+}
+function loadOpen(){
+  try{ JSON.parse(localStorage.getItem(K_OPN)||'[]').forEach(id=>{
+    const el=document.querySelector('li[data-id="'+id+'"]'); if(el) el.classList.add('open');
+  }); }catch(e){}
+}
+document.getElementById('expandAll').addEventListener('click',()=>{
+  document.querySelectorAll('li.principle,li.item').forEach(l=>l.classList.add('open')); saveOpen();
+});
+document.getElementById('collapseAll').addEventListener('click',()=>{
+  document.querySelectorAll('.open').forEach(l=>l.classList.remove('open')); saveOpen();
+});
+loadOpen();
+</script>
+</body>
+</html>

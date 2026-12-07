@@ -1,0 +1,97 @@
+{
+ "nr": 3,
+ "t": "Monopol er vilkåret for succes, og konkurrence er en fælde",
+ "orig": "All Happy Companies Are Different",
+ "essence": "Succesfulde virksomheder er monopoler, fordi de løser et unikt problem, mens virksomheder i konkurrence sjældent beholder værdi, og både monopolister og konkurrenter fortæller selvbetjenende historier om deres marked.",
+ "forklaring": [
+  "Forretningsudgaven af det kontrære spørgsmål lyder: Hvilken værdifuld virksomhed bygger ingen? Det er sværere end det ser ud, fordi en virksomhed kan skabe stor værdi uden selv at blive særlig værdifuld. Thiel skelner mellem at skabe værdi og at fange en del af den værdi, og det er kun det sidste, der giver overskud. Flyselskaberne er et eksempel: i 2012 kostede en gennemsnitlig enkeltbillet 178 dollar, og selskaberne tjente kun 37 cent pr. passagerrejse. Google skabte mindre værdi, men fangede langt mere, og dets overskud var over 100 gange flyselskabernes margin det år.",
+  "Økonomer bruger to forenklede modeller: fuld konkurrence og monopol. I fuld konkurrence er alle virksomheder udifferentierede og sælger det samme produkt til en pris, som markedet bestemmer. Når der er penge at tjene, kommer nye virksomheder ind, priserne falder, og profitten forsvinder, så ingen tjener økonomisk overskud i det lange løb. Monopol er det modsatte: en virksomhed ejer sit marked og kan sætte sin egen pris. Thiel bruger ordet om en virksomhed, der er så god til det, den gør, at ingen andre kan tilbyde en nær erstatning. Ulovlige aktører og statsgunstlinge er ikke det, han har i tankerne.",
+  "Amerikanere forherliger ifølge Thiel konkurrence og tror, at den har reddet dem fra socialistiske brødkøer. Men kapitalisme og konkurrence er faktisk modsætninger. Kapitalisme bygger på akkumulation af kapital, og under fuld konkurrence bliver al profit konkurreret væk. Lektien for iværksættere er, at den, der vil skabe og fastholde varig værdi, skal undgå at bygge en udifferentieret råvareforretning. Google er ifølge Thiel et eksempel på en virksomhed, der gik fra 0 til 1, og som ikke har konkurreret i søgning siden begyndelsen af 2000'erne.",
+  "Både monopolister og konkurrenter har incitament til at fortælle deres marked på en selvbetjenende måde. Monopolister skjuler deres position ved at overdrive den konkurrence, der ikke findes, og de undgår at blive kaldt monopol. Google havde i maj 2014 cirka 68% af søgemarkedet, og hvis man definerer det som reklame, ser det lille ud. Konkurrenter fortæller den modsatte historie og siger, at de er i en liga for sig selv. Thiel mener, at det er den største fejl en startup kan begå, at beskrive markedet så snævert, at den dominerer det pr. definition.",
+  "Problemet med en konkurrencepræget virksomhed er ikke kun manglende overskud. En restaurant i Mountain View, der konkurrerer hårdt, må betale medarbejderne tæt på mindstelønnen og presse effektivitet ud af alt. Også i toppen er presset hårdt. Den franske kok Bernard Loiseau, der havde tre Michelin-stjerner, sagde, at han ville begå selvmord, hvis han mistede en stjerne. Michelin bevarede hans stjerne, men Loiseau tog sit liv i 2003, da en konkurrerende guide nedgraderede restauranten. Konkurrencen skubber folk mod hensynsløshed eller død, mens en monopolvirksomhed har råd til at tage hensyn til sine medarbejdere og omverdenen.",
+  "I en statisk verden er monopolisten blot en renteopkræver, som i brætspillet Monopoly, hvor ejendomme skifter hænder, men brættet aldrig ændrer sig. I en dynamisk verden kan skabende monopoler tilføje nye kategorier af overflod. Apples overskud fra iPhone var en belønning for at skabe større overflod og ikke kunstig knaphed. Monopoler driver fremskridt, fordi udsigten til års monopolprofit giver incitament til at innovere, og fordi overskuddet gør det muligt at planlægge langt frem og finansiere store forskningsprojekter.",
+  "Økonomernes idealbillede er fuld konkurrence, fordi den er let at modellere, og ikke fordi den er den bedste form for forretning. Thiel sammenligner med fysikkens ligevægt, hvor al energi fordeles jævnt, og alt står stille, altså varmedøden. I forretning betyder ligevægt stilstand, og stilstand betyder død. Enhver ny skabelse sker langt fra ligevægt, så monopol er ikke en patologi, men betingelsen for enhver succesfuld virksomhed. Tolstoj skrev om familier, men Thiel vender det om: »All happy companies are different«, og alle fejlede virksomheder ligner hinanden, fordi de ikke undslap konkurrencen."
+ ],
+ "items": [
+  {
+   "k": "Historie",
+   "t": "Bernard Loiseau og Michelin-stjernen",
+   "text": "Den franske kok Bernard Loiseau havde tre Michelin-stjerner, og han sagde, at han ville begå selvmord, hvis han mistede en af dem. Michelin bevarede hans vurdering. Men i 2003 tog Loiseau sit liv, da en konkurrerende fransk guide nedgraderede hans restaurant. Thiel bruger tilfældet til at vise, hvordan konkurrencen kan skubbe folk mod hensynsløs adfærd og i ekstreme tilfælde mod død. Ifølge bogen er det et tegn på, at konkurrencen i toppen af branchen er ligeså hård som i bunden."
+  },
+  {
+   "k": "Historie",
+   "t": "IBM, Microsoft, AT&T og mobilcomputing",
+   "text": "IBM havde et hardwaremonopol i 1960'erne og 1970'erne, som blev overtaget af Microsofts softwaremonopol. AT&T havde monopol på telefonitjenester det meste af 1900-tallet, men i dag kan enhver få en billig mobilabonnement hos mange udbydere. Mobilcomputing med Apples iOS i spidsen har markant reduceret Microsofts årtier lange dominans af operativsystemer. Thiel bruger eksemplerne til at vise, at fremskridtets historie er en historie om bedre monopolvirksomheder, der afløser de etablerede."
+  },
+  {
+   "k": "Historie",
+   "t": "Frokost på Castro Street i 2001",
+   "text": "I 2001 fik Thiels kolleger fra PayPal frokost på Castro Street i Mountain View. De kunne vælge mellem indiske, sushi- og burgerrestauranter, og når de havde valgt kategori, kunne de vælge mellem nordindisk eller sydindisk, og billigere eller dyrere. PayPal var på det tidspunkt den eneste e-mailbaserede betalingsvirksomhed i verden. Virksomheden havde færre ansatte end restauranterne på Castro Street, men dens forretning var langt mere værd end alle restauranterne tilsammen."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Flyselskaber mod Google i 2012",
+   "text": "Amerikanske flyselskaber betjener millioner af passagerer og skaber hundredvis af milliarder dollar i værdi om året. I 2012 var den gennemsnitlige flybillet 178 dollar pr. vej, men selskaberne tjente kun 37 cent pr. passagerrejse. Google indbragte 50 milliarder dollar i 2012 mod flyselskabernes 160 milliarder dollar, men beholdt 21% af omsætningen som overskud. Det var over 100 gange flyselskabernes profitmargin det år. Google er værd tre gange så meget som alle amerikanske flyselskaber tilsammen."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Google og tallene for søgemarkedet",
+   "text": "Hvis Google fremstilles som en søgemaskine, havde det i maj 2014 cirka 68% af markedet. Microsoft og Yahoo! havde cirka 19% og 10%. Ordet »google« er i dag en officiel verbum i Oxford English Dictionary, mens Bing ikke kan forvente det samme. Hvis man i stedet siger, at Google er et reklameselskab, bliver billedet anderledes. Det amerikanske søgemaskinereklamemarked er 17 milliarder dollar om året, og Google ville kun eje 3,4% af det globale reklamemarked, selv hvis det monopoliserede den amerikanske søgereklame."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Google som teknologivirksomhed",
+   "text": "Hvis man fremstiller Google som et teknologiselskab med robotbiler, Android-telefoner og wearables, bliver det også en lille spiller. Men 95% af Googles omsætning kom fra søgereklamer, og dets andre produkter gav kun 2,35 milliarder dollar i 2012. Det globale marked for forbrugerteknologi er 964 milliarder dollar, og Google ejer under 0,24% af det. Thiel mener, at det at se sig selv som en teknologivirksomhed hjælper Google med at undgå uønsket opmærksomhed."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Schmidts høring i 2011",
+   "text": "Google-formand Eric Schmidt sagde i en kongreshøring i 2011: »We face an extremely competitive landscape in which consumers have a multitude of options to access information.« Thiel oversætter udtalelsen til almindeligt sprog: Google er en lille fisk i en stor dam, og det kan blive opslugt når som helst. Han mener, at virksomheden ikke vil være det monopol, som regeringen leder efter. Eksemplet viser, hvordan monopolister bruger en union af store markeder som argument."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Restauranten med britisk mad i Palo Alto",
+   "text": "Thiel beskriver en iværksætter, der vil åbne en restaurant med britisk mad i Palo Alto og tror, at han ejer hele markedet. Det er kun sandt, hvis det relevante marked er britisk mad, og ikke restaurantmarkedet i området eller de restauranter i nabobyerne. Statistisk fejler de fleste nye restauranter inden for et til to år. Thiel mener, at iværksætteren bør overveje, om der overhovedet er folk i Palo Alto, der foretrækker britisk mad frem for alt andet, før han tror på, at det er unikt."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Filmmanuskriptet med Jay-Z",
+   "text": "Thiel beskriver et manuskript, hvor Jay-Z spiller en rapstjerne, der slutter sig til en elitegruppe af hackere for at fange haien, som dræbte hans ven. Det er en kombination af Hackers og Jaws, og den har aldrig været lavet før. Thiel mener, at det kan være godt, men at det samme princip gælder her som i restaurantens tilfælde. Den, der fremhæver sin forskel ved at kombinere små markeder, overdriver sin position, og det samme kan ske for en film."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Monopol-brættet og den statiske verden",
+   "text": "I Monopoly skifter ejendomme hænder, men brættet ændrer sig aldrig, og relativiteten mellem ejendommene er fastlagt for al tid. Man kan derfor kun vinde ved at købe ejendommene op, ikke ved at opfinde en bedre måde at udvikle jord på. Thiel bruger brætspillet som billede på en statisk verden, hvor monopolisten er en renteopkræver. Han sammenligner med den dynamiske verden, hvor kreative monopoler kan give kunderne nye valgmuligheder."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Apple og iPhone som overflod",
+   "text": "Apples monopolprofit fra design, produktion og markedsføring af iPhone var belønningen for at skabe større overflod. Kunderne var glade for endelig at kunne vælge at betale en høj pris for en smartphone, der faktisk virker. Thiel argumenterer for, at det er vigtigt at skelne mellem monopol, der skaber overflod, og monopol, der skaber kunstig knaphed. Han mener dog også, at det kan diskuteres, om en person skal have lovbeskyttet monopol for at have tænkt på noget først."
+  },
+  {
+   "k": "Taktik",
+   "t": "Beregn både værdi og fangst",
+   "text": "Lav et regnskab over, hvor meget værdi din virksomhed skaber for kunderne, og hvor meget af den værdi der bliver til dit eget overskud. Det kan være, at du skaber stor værdi, men fanger en lille del af den. Thiel mener, at det ikke er nok at skabe værdi, fordi du også skal fange en del af den. Spørg dig selv, om du er i en branche, hvor store omsætninger betyder små profitter. Forklaringen er enkel: »Creating value is not enough«."
+  },
+  {
+   "k": "Taktik",
+   "t": "Tjek om du beskriver dit marked som et snit",
+   "text": "Skriv den måde, du beskriver dit marked på, og tjek om den er en snitmængde af mange smalle kategorier. Hvis du kalder dig den eneste i en lille niche, så spørg, om den niche virkelig er den, din kunde ville vælge. Thiel mener, at konkurrenter ofte overdriver deres forskel ved at definere markedet snævert. Brug det som en tjekliste, før du lover investorer eller kunder noget om markedsdominans. Bogen formulerer det tydeligt: »Non-monopolists exaggerate their distinction by defining their market as the intersection of various smaller markets«."
+  },
+  {
+   "k": "Taktik",
+   "t": "Mål din andel på det marked, kunden faktisk vælger imellem",
+   "text": "Monopolister gør det modsatte af konkurrenter: de beskriver deres marked som foreningen af flere store markeder, så de selv ser små ud. Google kalder sig en teknologivirksomhed i stedet for en søgemaskine, og så fylder selskabet under 0,24 procent af et marked på 964 milliarder dollar. Når du vurderer din egen eller en andens position, så se bort fra den fortælling og find det marked, hvor pengene faktisk bliver tjent. For Google var det søgeannoncer, hvor andelen var omkring 68 procent. Eric Schmidts vidneudsagn kan koges ned til: »Google is a small fish in a big pond.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Undgå at bygge en råvareforretning",
+   "text": "Vurder dit produkt mod alternativerne i markedet, og spørg, om en kunde kan skifte til en konkurrent uden at mærke forskel. Hvis svaret er ja, så ligger din forretning i en udifferentieret kategori. Thiel mener, at varig værdi kræver, at du gør noget, andre ikke kan. Find den egenskab, der gør din virksomhed umulig at erstatte, og byg den ind i produktet. Hans konklusion er klar: »if you want to create and capture lasting value, don’t build an undifferentiated commodity business.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Find et unikt problem, din virksomhed kan løse",
+   "text": "Skriv det problem, din virksomhed løser, og tjek om andre allerede løser det på samme måde. Hvis mange konkurrenter gør det samme, så prøv at definere et problem, der kun du kan løse på grund af din viden, dine kunder eller din teknologi. Thiel mener, at virksomheder bliver monopoler ved at løse et unikt problem, og at det er den vej, succesfulde virksomheder har taget. Hans tanke sammenfatter han sådan: »each one earns a monopoly by solving a unique problem.«"
+  }
+ ]
+}

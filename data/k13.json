@@ -1,0 +1,108 @@
+{
+ "nr": 13,
+ "t": "Cleantech-boblen: de syv spørgsmål, de grønne virksomheder ikke kunne besvare",
+ "orig": "Seeing Green",
+ "essence": "Cleantech-virksomhederne gik ned, fordi de forsømte mindst ét af syv grundlæggende spørgsmål, mens Tesla besvarede alle syv og derfor overlevede.",
+ "forklaring": [
+  "Ved årtusindskiftet var der bred enighed om, at den næste store ting var rent teknologi, eller cleantech. Smog i Beijing, arsenikforurenet vand i Bangladesh og orkanerne Ivan og Katrina blev brugt som tegn på, at verden krævede en løsning. Investorerne hældte over 50 milliarder dollar i tusindvis af cleantech-virksomheder, men resultatet blev en boble frem for en renere planet. Over 40 solcellefabrikanter gik konkurs alene i 2012, og Solyndra er blevet det mest kendte grønne spøgelse. Thiel mener, at sandheden er mere kompleks end statens fiasko, fordi de fleste selskaber forsømte en eller flere af <b>de syv spørgsmål</b>, som enhver virksomhed må kunne besvare. Med fem eller seks gode svar kan man stadig klare sig, men cleantech-selskaberne havde ofte ingen gode svar, og så var de afhængige af et mirakel.",
+  "<b>Engineering-spørgsmålet</b> (teknologispørgsmålet) lyder: kan du skabe et gennembrud i stedet for en gradvis forbedring? En virksomhed bør have en proprietær teknologi, der er en størrelsesorden bedre end nærmeste substitut, men cleantech nåede sjældent 2x, endsige 10x. Solyndra udviklede cylindriske solceller, og til en første tilnærmelse er cylindriske celler kun 1/π så effektive som flade, fordi de modtager mindre direkte sollys. Selskabet forsøgte at rette op med spejle, men det er svært at hente et så radikalt dårligere udgangspunkt ind. Tesla klarede spørgsmålet ved at integrere mange komponenter i ét produkt, og Model S blev rangeret højere af Consumer Reports end nogen anden bil, der nogensinde er anmeldt.",
+  "<b>Timing-spørgsmålet</b> handler om, om netop nu er det rigtige tidspunkt for din virksomhed. Cleantech-entreprenørerne overbeviste sig selv om, at deres tid var kommet, og SpectraWatt-chefen sammenlignede solbranchen med mikroprocessorbranchen i slutningen af 1970'erne. Computerkraften er vokset eksponentielt siden den første mikroprocessor i 1970, mens solcellens virkningsgrad er steget langsomt og lineært siden Bell Labs' første celle fra 1954, der havde cirka 6 procent. Ingen af de nuværende typer har i marken overskredet 25 procent. Et langsomt marked kan være en god indgang, men kun hvis man har en konkret plan for at overtage det, og den plan havde de fejlslagne selskaber ikke. Tesla så, at støtten var en engangsmulighed, og sikrede sig et lån på 465 millioner dollar fra det amerikanske energiministerium i januar 2010.",
+  "<b>Monopol-spørgsmålet</b> stiller, om du starter med en stor andel af et lille marked. Cleantech-folk åbnede deres præsentationer med billionmarkeder, som om det var en fordel, men store markeder er snarere præget af hård konkurrence end af let tilgængelighed. Dave Pearce fra MiaSolé erkendte over for en kongreskomite, at han havde flere stærke konkurrenter, men forudsagde samtidig, at virksomheden inden for et år ville blive verdens største producent af tyndfilmssolceller. Hvis man måler sin andel på flere markedsniveauer, krymper den hurtigt: 100 megawatt er 10,53 procent af det amerikanske solmarked, under 1 procent af det globale og 0,02 procent af den samlede vedvarende energi. Tesla startede med højtydende elektriske sportsbiler, et lille marked det kunne dominere, og byggede derfra videre til Model S. Thiels konklusion er, at udfordringen for virksomhederne i <b>Energy 2.0</b> er at tænke småt.",
+  "<b>People-spørgsmålet</b> spørger, om du har det rigtige team. Man kunne forvente, at energiproblemer blev løst af nørder, men de cleantech-selskaber, der gik konkurs, var ledet af teknisk fjerne salgsfolk, der var gode til at skaffe kapital og statsstøtte og dårligere til at bygge produkter, kunder ville købe. Founders Fund så jakkesættene som det tydeligste advarselstegn og indførte en regel om at afvise alle selskaber, hvis stiftere var klædt i jakkesæt til pitch-møder. Thiel indrømmer, at teknologien også burde have været vurderet i detaljer, men reglen førte hurtigere frem til sandheden. Tesla-chefen Elon Musk er både ingeniør og sælger, og han har bygget et team, der er meget dygtigt til begge dele.",
+  "<b>Distribution-spørgsmålet</b> stiller, om du kan levere produktet og ikke kun skabe det. Cleantech-selskaberne var gode til at henvende sig til regeringer og investorer, men glemte ofte kunderne. Better Place brugte fra 2007 til 2012 over 800 millioner dollar på udskiftelige batteripakker og ladestationer og nåede kun at sælge cirka 1.000 biler, før selskabet gik konkurs. Købere skulle først godkendes, bevise at de boede tæt nok på en station, love faste ruter og tegne et brændstofabonnement, og det gjorde bilen svær at købe. Tesla løste spørgsmålet ved selv at eje salgs- og serviceleddet i egne butikker, hvilket koster mere i starten, men giver kontrol over kundeoplevelsen og sparer penge på længere sigt.",
+  "<b>Durability-spørgsmålet</b> stiller, om din markedsposition kan forsvares 10 og 20 år ude i fremtiden. Thiel mener, at enhver iværksætter bør planlægge at blive den sidste, der bevæger sig i sit marked. Cleantech-selskaberne overså kinesisk konkurrence i solpaneler, selv om spørgsmålet, hvad der kan stoppe Kina i at udslette ens forretning, kunne have været stillet på forhånd. Samme branche blev overrasket af skiferrevolutionen, og i 2013 udgjorde skifergas 34 procent af USA's naturgas, mens gaspriserne var faldet mere end 70 procent siden 2008. Tesla havde et forspring, og grundlæggeren var stadig i spidsen, og Thiel fremhæver, at tillid i bilbranchen er svær at vinde.",
+  "<b>Secret-spørgsmålet</b> stiller, om du har identificeret en unik mulighed, som andre ikke ser. Cleantech-selskaberne byggede deres fortællinger på brede konventioner, og i 2006 talte både præsident Bush og investorer om solenergiens enorme potentiale. Mange solfirmaer, blandt andre Q-Cells, Evergreen Solar og SpectraWatt, gik fra lovende begyndelser til konkursretten meget hurtigt. Tesla fandt en hemmelighed i, at grøn energi var mode, og at rige mennesker ville virke grønne, men en boksformet Prius gjorde kun ejerne kølige ved association. Tesla byggede biler, der gjorde køberne kølige i sig selv, og Thiel konkluderer, at virksomheden dermed bestod alle syv spørgsmål og er en af de få cleantech-virksomheder fra forrige årti, der trives i dag."
+ ],
+ "items": [
+  {
+   "k": "Historie",
+   "t": "Cleantech-boomet tager fart",
+   "text": "Ved årtusindskiftet var smoggen i Beijing blevet så slem, at man knap kunne se fra bygning til bygning. New York Times kaldte forgiftningen fra arsenikholdige brønde i Bangladesh »the biggest mass poisoning in history«. I USA blev orkanerne Ivan og Katrina fremstillet som forvarsler om den kommende globale opvarmning. Al Gore opfordrede til at angribe problemerne med »the urgency and resolve that has previously been seen only when nations mobilized for war«. Iværksættere startede tusindvis af cleantech-virksomheder, og investorerne hældte over 50 milliarder dollar i dem. Det var startskuddet til forsøget på at rense verden."
+  },
+  {
+   "k": "Historie",
+   "t": "SpectraWatt og analogien til mikroprocessoren",
+   "text": "I 2008 annoncerede SpectraWatt sit nye solselskab, og CEO Andrew Wilson sagde, at »[t]he solar industry is akin to where the microprocessor industry was in the late 1970s«. Thiel mener, at den anden halvdel af udsagnet, at der er meget, der skal forbedres, var rigtig, men at sammenligningen med mikroprocessorerne var helt skæv. Siden den første mikroprocessor blev bygget i 1970, er computerudviklingen ikke bare gået hurtigt, men eksponentielt. Solbranchen havde en helt anden kurve, og det var den forskel, Wilson overså."
+  },
+  {
+   "k": "Historie",
+   "t": "Doerr og Pearce om det store marked",
+   "text": "I 2006 erklærede investoren John Doerr, at »green is the new red, white and blue«. Thiel påpeger, at han godt kunne være stoppet ved »red«, fordi han selv sagde, at internetmarkeder måles i milliarder, mens energimarkederne måles i billioner. Samme år fortalte Dave Pearce, CEO for solfabrikanten MiaSolé, en kongreskomite, at virksomheden kun var en af flere »very strong« startups inden for én bestemt type tyndfilmssolceller. Få minutter senere forudsagde han, at MiaSolé inden for et år ville blive »the largest producer of thin-film solar cells in the world«. Det skete aldrig, og MiaSolé blev i 2013 købt for flere hundrede millioner dollar mindre, end investorerne havde lagt i selskabet."
+  },
+  {
+   "k": "Historie",
+   "t": "Better Place og billboardet i Tel Aviv",
+   "text": "Det israelske selskab Better Place brugte fra 2007 til 2012 over 800 millioner dollar på udskiftelige batteripakker og ladestationer til elbiler. Selskabet ville »create a green alternative that would lessen our dependence on highly polluting transportation technologies«, men det solgte cirka 1.000 biler, inden det gik konkurs. Det var ikke klart, hvad kunden egentlig købte, for selskabet købte sedaner fra Renault og ombyggede dem. En frustreret kunde spurgte, hvorfor der ikke var en billboard i Tel Aviv, der viste en Toyota Prius til 160.000 shekel og denne bil til 160.000 plus brændstof i fire år. Bestyrelsen solgte aktiverne i 2013 for blot 12 millioner dollar og konstaterede, at de tekniske udfordringer var klaret, men at de øvrige forhindringer ikke kunne overvindes."
+  },
+  {
+   "k": "Historie",
+   "t": "Founders Fund og jakkesætsreglen",
+   "text": "Thiel fortæller, at Founders Fund så problemet komme, og at det tydeligste tegn var tøjet. Cleantech-direktørerne gik rundt i jakkesæt og slips, mens teknologer typisk går i T-shirt og jeans. Fonden indførte derfor en generel regel om, at selskaber, hvis stiftere var klædt i jakkesæt til pitch-møder, blev afvist. Thiel indrømmer, at fonden måske også kunne have undgået de dårlige investeringer ved at vurdere teknologien i detaljer, men jakkesætsreglen førte hurtigere til sandheden. Han skriver, at en CEO, der ser ud som en sælger, sandsynligvis er dårlig til både salg og teknologi. Hans sætning om det er: »The best sales is hidden.«"
+  },
+  {
+   "k": "Historie",
+   "t": "Kina, skiferrevolutionen og klagerne",
+   "text": "I februar 2012 gik Energy Conversion Devices konkurs og anlagde en sag for 950 millioner dollar mod tre kinesiske solfabrikanter. Abound Solar, der havde støtte fra det amerikanske energiministerium, skrev i forbindelse med sin konkurs om »aggressive pricing actions from Chinese solar panel companies«. Evergreen Solar havde få måneder før sin konkurs i 2011 lukket en amerikansk fabrik og henvist til kinesiske konkurrenters støtte. Thiel mener, at kinesisk konkurrence godt kunne have været forudset, og at spørgsmålet burde have været, hvad der stopper Kina i at udslette ens forretning. Samtidig overså branchen skiferrevolutionen. I 2000 kom 1,7 procent af USA's naturgas fra fracket skifer, og i 2013 var andelen 34 procent."
+  },
+  {
+   "k": "Historie",
+   "t": "Solhypen i 2006",
+   "text": "I 2006 var det blevet konventionelt at være bullish på solenergi. Præsident George W. Bush talte om »solar roofs that will enable the American family to be able to generate their own electricity«. Investoren Bill Gross erklærede, at »potential for solar is enormous«, og Suvi Sharma, dengang CEO for solfabrikanten Solaria, sagde, at der var en »gold rush feeling«, men også »real gold here«. Mange selskaber, blandt andre Q-Cells, Evergreen Solar, SpectraWatt og Bill Gross' eget Energy Innovations, rykkede fra lovende starter til konkursretten meget hurtigt. Hver af dem beskrev sin lyse fremtid med brede konventioner, som alle var enige om."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Solyndra og de cylindriske solceller",
+   "text": "Solyndra udviklede nye, cylindriske solceller, og til en første tilnærmelse er cylindriske celler kun 1/π så effektive som flade. Årsagen er, at de ikke modtager lige så meget direkte sollys. Selskabet prøvede at kompensere med spejle, der skulle reflektere mere sol ind mod bunden af panelerne. Thiel påpeger, at det er svært at komme over et så radikalt dårligere udgangspunkt. Solyndra er blevet det mest kendte navn blandt de grønne spøgelser, og det viser, at en teknologi kan være ny uden at være bedre. Thiels krav er, at teknologien er en størrelsesorden bedre end nærmeste alternativ, mens cleantech sjældent nåede 2x."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Solcellens langsomme kurve mod 25 procent",
+   "text": "Bell Labs byggede den første silicium-solcelle i 1954, og den havde en virkningsgrad på cirka 6 procent. Udviklingen i de følgende årtier var langsom og lineær. Der var få tekniske fremskridt i midten af 2000'erne, der antydede et forestående gennembrud. Hverken de krystallinske siliciumceller eller de moderne tyndfilmsceller har i marken overskredet 25 procent. Det er en skarp kontrast til mikroprocessoren, hvor computerkraften er vokset eksponentielt siden 1970. Et langsomt marked kan være en god indgang, men kun med en konkret plan for at overtage det, og den plan havde de fejlslagne selskaber ikke."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Markedsregnestykket for en solvirksomhed",
+   "text": "Et solselskab har installeret hundreder af systemer med en samlet kapacitet på 100 megawatt. Da den samlede amerikanske solkapacitet er 950 megawatt, ejer selskabet 10,53 procent af markedet, og det føles godt. Med en global produktionskapacitet på 18 gigawatt falder andelen til under 1 procent. Måler man mod al vedvarende energi, der er på 420 gigawatt om året globalt, er andelen 0,02 procent. Mod en samlet global elproduktionskapacitet på 15.000 gigawatt er de 100 megawatt blot en dråbe i havet. Cleantech-iværksætterne skrumpede deres marked for at virke differentierede og krævede alligevel en værdi, der var baseret på enorme markeder."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Tesla: teknologi, timing og monopol",
+   "text": "Teslas teknologi er så god, at andre bilproducenter bruger den: Daimler bruger Teslas batteripakker, Mercedes-Benz bruger en Tesla-drivlinje, og Toyota bruger en Tesla-motor. General Motors har nedsat en taskforce for at følge Teslas næste skridt. Model S blev rangeret højere af Consumer Reports end nogen anden bil, og både Motor Trend og Automobile kårede den til årets bil i 2013. I januar 2010 sikrede Tesla et lån på 465 millioner dollar fra det amerikanske energiministerium, cirka halvandet år før Solyndra gik ned. Tesla begyndte med Roadster fra 2008, hvor der blev solgt cirka 3.000 biler til 109.000 dollar stykket. Derfra byggede virksomheden op til en elbilssedan, og der blev solgt over 20.000 i 2013."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Tesla: team, distribution, durability og secret",
+   "text": "Tesla-chefen Elon Musk er både ingeniør og sælger, og han beskriver sit team sådan: »If you’re at Tesla, you’re choosing to be at the equivalent of Special Forces.« Tesla ejer hele salgs- og servicekæden i egne butikker, mens Ford og Hyundai er afhængige af andre til at sælge deres biler. Tesla er den eneste bilproducent, hvor grundlæggeren stadig er i spidsen. Tesla vidste, at mode drev interessen for cleantech, og byggede biler, der gjorde køberen cool, i stedet for en boksformet Prius. Leonardo DiCaprio skiftede sin Prius ud med en Tesla Roadster."
+  },
+  {
+   "k": "Taktik",
+   "t": "Kræv ti gange bedre, ikke tyve procent",
+   "text": "Spørg, om din teknologi er et gennembrud eller en gradvis forbedring. Thiel sætter grænsen ved en størrelsesorden, fordi mindre forbedringer ofte ender som ingen forbedring for kunden. Hvis en ny vindturbine er 20 procent mere effektiv i laboratoriet, forsvinder gevinsten, når udgifter og risici ved et nyt produkt i den virkelige verden er trukket fra. Cleantech-selskaberne lovede sjældent to gange bedre, og slet ikke ti. Mål derfor forbedringen der, hvor kunden ser den. »Only when your product is 10x better can you offer the customer transparent superiority.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Regn din andel ud på det marked, du rent faktisk sælger i",
+   "text": "Cleantech-direktørerne talte om et energimarked til billioner af dollar og glemte, at et stort marked er et marked med hård konkurrence. Samtidig beskrev de sig selv som enestående inden for en snæver teknologi, selv om kunden ikke købte tyndfilm eller krystallinsk silicium, men strøm. Thiels regneeksempel er et solcelleselskab med 100 megawatt installeret. Det er 10,53 procent af det amerikanske marked på 950 megawatt, under 1 procent af det globale solcellemarked på 18 gigawatt og 0,02 procent af al vedvarende energi på 420 gigawatt. Spørg derfor, hvem kunden reelt vælger imellem, og regn din andel ud derfra. »But you can’t dominate a submarket if it’s fictional.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Besvar de syv spørgsmål, før du går i gang",
+   "text": "Gå de syv spørgsmål igennem for din egen plan: teknik, timing, monopol, mennesker, distribution, holdbarhed og hemmelighed. Thiel mener ikke, at man behøver ramme alle syv, for fem eller seks gode svar kan være nok. Cleantech-boblen opstod, fordi selskaberne startede uden gode svar på et eneste af dem, og så var de afhængige af et mirakel. Tesla er det ene selskab i branchen, der havde svar på alle syv. »If you nail all seven, you’ll master fortune and succeed.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Formulér din hemmelighed, før du pitcher",
+   "text": "Alle cleantech-selskaber begrundede sig selv med konventionelle sandheder om, at verden har brug for renere energi. Det, alle er enige om, er ikke en hemmelighed, og det giver ingen fordel. Find den konkrete grund til, at netop din virksomhed kan lykkes, og som andre ikke ser. Tesla så, at velhavende mennesker ville fremstå grønne, og byggede en bil, der fik føreren til at se cool ud, hvor alternativet var en kasseformet Prius eller en klodset Honda Insight. »Great companies have secrets: specific reasons for success that other people don’t see.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Planlæg salg og levering lige så grundigt som produktet",
+   "text": "Cleantech-selskaberne bejlede til staten og investorerne og glemte ofte kunderne. Det israelske Better Place rejste og brugte fra 2007 til 2012 over 800 millioner dollar på udskiftelige batterier og ladestationer til elbiler og solgte 1.000 biler, før selskabet gik konkurs. Det var uklart, om man købte en elektrisk Renault eller en Better Place, og kunden skulle først godkendes af selskabet og derefter igennem en række andre forhindringer. Tesla valgte at eje hele kæden selv med egne butikker i stedet for forhandlere. Det koster mere i starten, men giver kontrol over kundens oplevelse og styrker brandet. »selling and delivering a product is at least as important as the product itself.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Spørg, hvad der forhindrer Kina i at udslette din forretning",
+   "text": "Enhver iværksætter bør planlægge at være den sidste, der bevæger sig i sit marked, og det begynder med spørgsmålet om, hvordan verden ser ud om 10 og 20 år, og hvor virksomheden passer ind. Få cleantech-selskaber havde et svar. Da de gik konkurs, gav de kinesiske producenter skylden, selv om konkurrencen fra Kina kunne forudses. Evergreen Solar forklarede få måneder før sin konkurs i 2011 lukningen af en amerikansk fabrik med den statsstøtte, de kinesiske producenter fik. Fracking gjorde samtidig gas billig, og det havde branchen heller ikke regnet med. »Every entrepreneur should plan to be the last mover in her particular market.«"
+  }
+ ]
+}

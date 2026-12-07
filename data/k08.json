@@ -1,0 +1,121 @@
+{
+ "nr": 8,
+ "t": "Hemmeligheder findes stadig, men kun for dem der leder efter dem",
+ "orig": "Secrets",
+ "essence": "Der er stadig store hemmeligheder tilbage i natur og samfund, men de åbner sig kun for dem, der aktivt leder efter dem og tør stå alene med en overbevisning, som ingen andre deler endnu.",
+ "forklaring": [
+  "Næsten alle velkendte ideer var engang ukendte. Forholdet mellem sidelængderne i en trekant var en hemmelighed i årtusinder, og Pythagoras måtte tænke længe og hårdt, før han fandt det. Den, der dengang ville lære det, havde bedst af at slutte sig til hans mærkelige vegetariske kult. I dag er viden blevet en <b>konvention</b>, en enkel sandhed vi lærer børn i grundskolen. Konventionel viden er vigtig, men den giver ingen fordel, fordi den ikke længere er hemmelig.",
+  "Thiels kontrære spørgsmål lyder: hvilken vigtig sandhed er det, meget få mennesker er enige med dig i? Hvis alle konventionelle ideer allerede er oplyste, og alt allerede er gjort, giver spørgsmålet ingen mening, for en <b>kontrær</b> tankegang giver kun mening, hvis verden stadig har hemmeligheder tilbage. Thiel skelner desuden mellem hemmeligheder og <b>mysterier</b>, altså ting der måske aldrig kan gennemskues, som strengteori, der ikke kan testes eksperimentelt. Forskellen har betydning, fordi man kan opnå det svære, men ikke det umulige. Den forretningsmæssige version af spørgsmålet er, hvilken værdifuld virksomhed ingen bygger, og et rigtigt svar er altid en hemmelighed: noget vigtigt og ukendt, der er svært, men muligt.",
+  "Hvorfor leder folk så ikke efter hemmeligheder? Ted Kaczynski, Unabomberen, var en matematiker, der var blevet professor, og han delte menneskelige mål i det nemme, det svære og det umulige. Han mente, at moderne mennesker er deprimerede, fordi alle verdens svære problemer allerede er løst, og at det eneste, der er tilbage, er det lette eller det umulige. Thiel ser den samme holdning hos hipstere, religiøse fundamentalister og frie markedsfolk, der alle mener, at sandheden er kendt eller ikke må stilles spørgsmål ved. Han peger på fire sociale tendenser: <b>inkrementalisme</b>, <b>risikoaversion</b>, <b>selvtilfredshed</b> blandt de privilegerede og opfattelsen af verden som <b>flad</b>. Tilsammen har de udryddet troen på hemmeligheder, og Thiel mener, at vi har mistet undringen over det, der endnu venter at blive opdaget.",
+  "Hvis man ikke tror på hemmeligheder, må man også tro på, at de store spørgsmål er besvaret. Thiel peger på retfærdighed, hvor en uretfærdig praksis kun består, så længe de fleste ikke opfatter den som uretfærdig. I økonomien fører troen på <b>effektive markeder</b> til at overse <b>finansielle bobler</b>, og jo flere der tror på effektivitet, desto større bliver boblerne. Hewlett-Packard viser, hvad der sker, når en virksomhed holder op med at opfinde. Den gik fra at skabe nye produkter til at bruge sin energi på intern uro, og i 2012 var den værd næsten det samme som i 1990, justeret for inflation.",
+  "Der findes to slags hemmeligheder: hemmeligheder om <b>naturen</b>, som kræver studier af den fysiske verden, og hemmeligheder om <b>mennesker</b>, altså ting folk ikke ved om sig selv, eller skjuler for andre. Thiel mener, at man bør spørge begge veje: hvad naturen ikke fortæller os, og hvad folk ikke fortæller os. Det bedste sted at lede er der, hvor ingen andre kigger, fx ernæring, der betyder meget for alle, men ikke er en fast og institutionaliseret disciplin. Man finder dog ikke hemmeligheder uden at lede, og Andrew Wiles arbejdede i ni år på Fermats sætning, efter at andre matematikere i 358 år havde forsøgt uden held.",
+  "Når man har fundet en hemmelighed, står man over for et valg: fortælle den eller beholde den. Thiel mener, at man skal fortælle den til dem, man har brug for, og ikke mere. Virksomheden er den gyldne middelvej mellem at fortælle ingen og at fortælle alle, for hver stor virksomhed er bygget omkring en hemmelighed, der er skjult udadtil. Når man deler sin hemmelighed med den rette person, bliver vedkommende en medsammensvoren i projektet om at ændre verden."
+ ],
+ "items": [
+  {
+   "k": "Historie",
+   "t": "Pythagoras og den skjulte viden",
+   "text": "Forholdet mellem sidelængderne i en trekant var i årtusinder en hemmelighed, og Pythagoras måtte tænke længe og hårdt, før han fandt det. Den, der ville lære det, havde det bedst med at slutte sig til hans mærkelige vegetariske kult. Thiel bruger historien til at vise, at det, der i dag er en selvfølgelig del af matematikundervisningen, engang kun var kendt af en snæver kreds. I dag er det en konvention, som vi lærer børn i grundskolen. Det er vigtigt at kunne, men det giver ingen fordel, fordi det ikke længere er ukendt."
+  },
+  {
+   "k": "Historie",
+   "t": "Unabomberen og manifestet",
+   "text": "Ted Kaczynski blev optaget på Harvard som 16-årig, tog en ph.d. i matematik og blev professor ved UC Berkeley. Han er kendt, fordi han i 17 år førte en terrorkampagne med rørbomber mod professorer, teknologer og forretningsfolk. I slutningen af 1995 vidste myndighederne ikke, hvem han var, men et manifest på 35.000 ord, som han havde sendt anonymt til pressen, gav et spor. FBI bad flere aviser trykke det, og Kaczynskis bror genkendte skrivestilen og anmeldte ham. Kaczynski mente, at mennesker for at være lykkelige »needs to have goals whose attainment requires effort«, og han delte mål i tre grupper: dem der kan nås med minimal indsats, dem der kræver seriøs indsats, og dem der aldrig kan nås."
+  },
+  {
+   "k": "Historie",
+   "t": "Hewlett-Packard holder op med at opfinde",
+   "text": "I 1990 var HP værd 9 milliarder dollar. Derefter fulgte et tiår med opfindelser: DeskJet 500C i 1991, verdens første overkommelige farveprinter, OmniBook i 1993, en af de første superportable laptops, og OfficeJet i 1994, verdens første alt-i-én printer, fax og kopimaskine. Produktudvidelsen betalte sig, og i midten af 2000 var HP værd 135 milliarder dollar. Fra slutningen af 1999 satsede HP på en brandingkampagne om at »invent«, men holdt samtidig op med at opfinde. I 2001 lancerede virksomheden HP Services, som Thiel beskriver som »a glorified consulting and support shop«, og i 2002 fusionerede den med Compaq, tilsyneladende fordi den ikke vidste, hvad den ellers skulle gøre. I 2005 var markedsværdien faldet til 70 milliarder dollar, og i slutningen af 2012 var den nede på 23 milliarder dollar."
+  },
+  {
+   "k": "Historie",
+   "t": "Bestyrelsen der blev en kampplads",
+   "text": "HP's bestyrelse delte sig i to fraktioner, og kun den ene interesserede sig for ny teknologi. Den blev ledet af Tom Perkins, en ingeniør der kom til HP i 1963 for at lede forskningsafdelingen, på personlig opfordring fra Bill Hewlett og Dave Packard. Perkins, der var 73 år i 2005, ville have bestyrelsen til at finde de mest lovende teknologier og få HP til at bygge dem. Han tabte til en rivaliserende fraktion under bankmanden Patricia Dunn, der mente, at bestyrelsen skulle nøjes med at være natvægter og kontrollere, om regnskabet og reglerne var i orden. Da nogen i bestyrelsen lækkede oplysninger til pressen, lod Dunn ulovlige aflytninger foretage for at finde kilden. Tilbageslaget blev værre end selve splittelsen, og bestyrelsen blev til skamme."
+  },
+  {
+   "k": "Historie",
+   "t": "Andrew Wiles og Fermats sætning",
+   "text": "Pierre de Fermat skrev i 1637, at ingen heltal a, b og c kan opfylde ligningen an + bn = cn for et heltal n større end 2. Han hævdede at have et bevis, men døde uden at nedskrive det, og problemet forblev længe uløst. Wiles begyndte at arbejde på det i 1986 og holdt det hemmeligt indtil 1993, hvor han vidste, at han var tæt på en løsning. Efter ni års hårdt arbejde beviste han formodningen i 1995, efter at 358 års mislykkede forsøg fra andre matematikere var gået forud. Thiel understreger, at Wiles havde brug for geni, men også en tro på, at hemmeligheder kan findes."
+  },
+  {
+   "k": "Historie",
+   "t": "Fysikeren på jobsamtalen",
+   "text": "Thiel fortæller om et ingeniørjob hos PayPal, hvor en kandidat med doktorgrad i fysik allerede halvvejs gennem Thiels første spørgsmål råbte: »Stop! I already know what you’re going to ask!«. Men kandidaten tog fejl, og Thiel mener, at det var den nemmeste nej-beslutning, han nogensinde har truffet. Historien viser ifølge Thiel, at den, der kender de mest grundlæggende sandheder om naturen, let tror, at han kender alle sandheder. Det gælder også sandheder om mennesker og om, hvordan en virksomhed fungerer."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Hipstere, fundamentalister og frie markedsfolk",
+   "text": "Thiel ser den samme tankegang i hipsterkulturens faux vintage-fotografi, de spidse overskæg og vinylpladespillerne, som alle henviser til en tid, hvor folk stadig var optimistiske om fremtiden. Hvis alt værd at gøre allerede er gjort, kan man lige så godt undgå at præstere og blive barista. Religiøs fundamentalisme har en skarp grænse: nogle sandheder skal børn remse op, og resten er guds mysterier, som ikke kan forklares. Miljøbevægelsen har sin lette sandhed om at beskytte miljøet, og frie markedsfolk mener, at markedet ved mere end nogen. Selv et barn kan slå aktiekurser op, men om priserne giver mening, må ikke stilles spørgsmål ved."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Ingen blanke pletter på kortet",
+   "text": "I det 18. århundrede var der stadig nye steder at tage hen, og efter at have hørt eventyr fra fremmede lande kunne man selv blive opdagelsesrejsende. Det holdt ved op gennem det 19. og det tidlige 20. århundrede. Derefter viste National Geographic med fotografier vestlige mennesker, hvordan selv de mest eksotiske og ueksplorerede steder ser ud. I dag findes opdagelsesrejsende mest i historiebøgerne og børnebøgerne. Thiel nævner, at der måske er et par dusin ukontaktede stammer i Amazonas, og at en sidste jordisk grænse findes i havets dybder, men det ukendte virker mindre tilgængeligt end nogensinde."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Abolitionisterne og slaveriet",
+   "text": "Thiel bruger slaveriet til at vise, at en uretfærdighed kan være en hemmelighed. I et demokratisk samfund består en uretfærdig praksis kun, så længe de fleste ikke opfatter den som uretfærdig. Tidligt i 1800-tallet vidste kun en lille gruppe abolitionister, at slaveriet var ondt. Den opfattelse er siden blevet konventionel, men dengang var den en hemmelighed. At påstå, at der ikke er hemmeligheder tilbage i dag, ville betyde, at vi lever i et samfund uden skjulte uretfærdigheder."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Boblerne i internettet og boligmarkedet",
+   "text": "I 1999 ville ingen erkende, at internettet var irrationelt overvurderet. Det samme gjaldt boligmarkedet i 2005. Fed-formand Alan Greenspan måtte indrømme nogle »signs of froth in local markets«, men sagde, at »a bubble in home prices for the nation as a whole does not appear likely«. Markedet afspejlede angiveligt al viden og kunne ikke stilles spørgsmål ved. Derefter faldt boligpriserne i hele landet, og finanskrisen i 2008 udslettede billioner. Thiel konkluderer, at fremtidens hemmeligheder ikke forsvinder, fordi økonomerne vælger at ignorere dem."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Monopolister og konkurrence",
+   "text": "Konkurrence og kapitalisme er modsætninger. Et kvantitativt studie af virksomheders profit viser, at konkurrencen fjerner den. Men man kan også spørge, hvad folk, der driver virksomheder, ikke må sige. Monopolister nedtoner deres monopolstatus for at undgå kontrol, mens konkurrerende virksomheder overdriver deres unikhed. Forskellene mellem virksomhederne ser små ud på overfladen, men de er i virkeligheden enorme."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Airbnb, Lyft og Uber",
+   "text": "Før Airbnb havde rejsende kun dyre hotelværelser at vælge imellem, og boligejere kunne ikke nemt og pålideligt udleje deres ledige rum. Airbnb så uudnyttet udbud og efterspørgsel, hvor andre ikke så noget. Lyft og Uber byggede en forretning til en milliard dollar ved at forbinde folk, der vil et sted hen, med folk, der er villige til at køre dem derhen. Der fandtes allerede licenserede taxaer og private limousiner, men muligheden lå skjult i øjesyn. Thiel mener også, at Facebook ofte undervurderes netop på grund af sin enkelhed, og at det i sig selv er et argument for, at der endnu findes hemmeligheder."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Ernæring og kostpyramiden",
+   "text": "Ernæring er et område, der betyder noget for alle, men som ikke er standardiseret. Man kan ikke tage en uddannelse i ernæring på Harvard, og de fleste topforskere går ind i andre felter. De fleste store undersøgelser blev lavet for 30 til 40 år siden, og de fleste er alvorligt fejlbehæftede. Kostpyramiden, der anbefalede lavt fedt og store mængder korn, var sandsynligvis mere et resultat af lobbyvirksomhed fra storindustrien end af videnskab, og den har bidraget til fedmeepidemien. Vi ved mere om fjerne stjerners fysik end om menneskers ernæring, og det vil ikke være let at forbedre området, men det er ikke oplagt umuligt."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Kommunistpartiet og Hare Krishna",
+   "text": "For fyrre år siden var folk mere åbne over for tanken om, at ikke al viden var kendt. Store grupper troede, at de kunne slutte sig til en oplyst avantgarde, der ville vise dem vejen, som Kommunistpartiet og Hare Krishna-bevægelsen. I dag tager meget få uortodokse ideer alvorligt, og det opfattes som fremskridt. Thiel mener, at der er færre skøre kulter nu, men at gevinsten har kostet dyrt, fordi vi har mistet vores undren over hemmeligheder, der endnu skal opdages."
+  },
+  {
+   "k": "Taktik",
+   "t": "Formulér din kontrære sandhed",
+   "text": "Skriv den vigtigste sandhed ned, du tror på, og som få andre deler med dig. Sortér den derefter i konvention eller hemmelighed: er det noget, skolen lærer, eller noget der først kan blive kendt gennem arbejde. Thiels kontrære spørgsmål er et redskab til at stille dig selv den prøve, og det virker kun, hvis du er ærlig om svaret. Brug spørgsmålet som udgangspunkt, før du bygger noget på en idé. »what important truth do very few people agree with you on?«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Skil det svære fra det umulige",
+   "text": "Før du opgiver et mål, skal du afgøre, om det er svært eller umuligt. Thiel skelner mellem mysterier, der måske aldrig kan løses, og hemmeligheder, der kan findes med hårdt arbejde. Er problemet svært, er det en opgave, du kan planlægge og gennemføre, sådan som Wiles gjorde over ni år. Er det umuligt, skal du ikke bruge din tid på det. »You can achieve difficult things, but you can’t achieve the impossible.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Spørg både naturen og folk",
+   "text": "Stil to spørgsmål, når du leder efter en idé eller en forretningsmulighed: hvad naturen ikke fortæller dig, og hvad folk ikke fortæller dig. Det første kræver undersøgelse af den fysiske verden, og det andet kræver, at du taler med folk om det, de skjuler, eller ikke ved om sig selv. Thiel mener, at de to veje ofte fører til den samme sandhed, fx om monopoler, der nedtoner deres status. »What secrets is nature not telling you? What secrets are people not telling you?«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Spørg om det, der er tabu",
+   "text": "Find ud af, hvad der er forbudt at tale om i et felt eller en branche. Thiel viser, at monopolister undgår at tale om deres monopol, og det peger på, hvor der kan være en hemmelighed. Spørg de mennesker, du arbejder med eller interviewer, hvad de ikke må sige, og notér, hvor de undviger. »What are people not allowed to talk about? What is forbidden or taboo?«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Kig efter felter, der ikke er standardiserede",
+   "text": "Undersøg områder, der betyder noget for mange mennesker, men som ikke har fået en fast struktur med uddannelser, standarder og etablerede aktører. Thiel peger på ernæring, hvor de fleste topforskere går andre veje, og hvor de store undersøgelser er gamle og svage. Start med at læse de store undersøgelser og vurdér, hvor de holder, og hvor de ikke gør. »are there any fields that matter but haven’t been standardized and institutionalized?«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Del hemmeligheden med de rette",
+   "text": "Når du har fundet en hemmelighed, skal du beslutte, hvem du fortæller den til. Del den med dem, der har brug for den for at handle, og ikke med alle andre. Thiel anbefaler at bygge en virksomhed omkring hemmeligheden og lukke en lille kreds af medkonspiratorer ind. »So who do you tell? Whoever you need to, and no more.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Giv ikke op, fordi noget virker umuligt",
+   "text": "Vælg en svær opgave, der virker mulig, og begynd at arbejde på den, også selvom andre siger, at den er umulig. Wiles startede, fordi han troede på, at Fermats sætning kunne bevises, og det var hans tro på hemmeligheder, der gjorde arbejdet muligt. Thiel skriver det direkte, og det er grunden til at starte. »If you think something hard is impossible, you’ll never even start trying to achieve it.«"
+  }
+ ]
+}

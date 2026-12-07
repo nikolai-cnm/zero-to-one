@@ -1,0 +1,65 @@
+{
+ "nr": 1,
+ "t": "Fremtiden afgøres af ny teknologi, ikke af globalisering",
+ "orig": "The Challenge of the Future",
+ "essence": "Ny teknologi, der går fra 0 til 1, er vigtigere for fremtiden end globalisering, som blot kopierer det, der allerede virker, og fremskridt kræver små grupper med ny tænkning.",
+ "forklaring": [
+  "Thiel stiller et kontrært spørgsmål i jobsamtaler: »What important truth do very few people agree with you on?« Det er svært at svare på, fordi det, man lærer i skolen, pr. definition er enighed, og fordi svaret kræver mod til at sige noget upopulært. Thiel afviser de tre typiske svar om et brudt uddannelsessystem, om Amerikas særstatus og om, at der ikke findes en Gud, fordi de allerede er udbredte eller tager side i en kendt debat. Et godt svar har formen »Most people believe in x, but the truth is the opposite of x«.",
+  "Fremtiden er ifølge Thiel blot mængden af øjeblikke, der endnu ikke er sket, men den er værd at tænke over, fordi verden da vil se anderledes ud. Vi kan kun vide to ting: den bliver anderledes, og den må være rodfæstet i dagens verden. Thiel skelner mellem to former for fremskridt. <b>Horisontalt fremskridt</b>, altså 1 til n, betyder at kopiere ting, der virker, og det er let at forestille sig. <b>Vertikalt fremskridt</b>, altså 0 til 1, betyder at gøre noget, ingen har gjort før, og det er sværere at forestille sig. Globalisering er det horisontale ord, teknologi det vertikale, og teknologi er enhver ny og bedre måde at gøre ting på.",
+  "De to former kan forekomme hver for sig eller sammen, og Thiel mener, at de fleste tror, at globalisering vil bestemme verdens fremtid, mens det i virkeligheden er teknologi, der betyder mest. Hvis Kina fordobler sin energiproduktion uden ny teknologi, fordobles luftforureningen også. Hvis hver af Indiens hundredvis af millioner husholdninger levede, som amerikanerne gør, med dagens værktøjer, ville resultatet være miljømæssigt katastrofalt. Uden ny teknologi er globalisering derfor ikke bæredygtig i en verden med knappe ressourcer.",
+  "Nye teknologier har ikke været en automatisk del af historien. Forfædrene levede i statiske nulsumsamfund, hvor succes betød at tage ting fra andre, og efter ca. 10.000 års uregelmæssig fremgang kom der fra dampmaskinen i 1760'erne en næsten uafbrudt teknologisk udvikling til omkring 1970. Forældrenes generation forventede, at den udvikling skulle fortsætte, men fremgangen udeblev uden for computere og kommunikation. Den nuværende opgave er derfor både at forestille sig og skabe de nye teknologier, der kan gøre det 21. århundrede mere fredeligt og velstående end det 20.",
+  "Ny teknologi kommer ofte fra nye virksomheder, startups. Thiel peger på grundlæggerne af USA, Royal Society i videnskaben og en lille gruppe i Fairchild Semiconductor som eksempler på små grupper, der er bundet sammen af en mission. Store organisationer udvikler nye ting langsomt, og det er endnu sværere at gøre alene, fordi en enkelt genial person kan skabe et værk, men aldrig en hel branche. En startup er derfor det største antal mennesker, man kan overbevise om en plan, og dens vigtigste styrke er nytænkning. Bogen er en øvelse i at stille og besvare de rigtige spørgsmål, ikke en manual."
+ ],
+ "items": [
+  {
+   "k": "Historie",
+   "t": "Fra stagnation til dampmaskinen",
+   "text": "Thiel beskriver, at menneskers forfædre levede i statiske, nulsumsamfund, hvor succes betød at tage ting fra andre. Nye kilder til rigdom opstod kun sjældent, og i ca. 10.000 år gik udviklingen fitfuldt fra primitivt landbrug til middelalderens vindmøller og 1500-tallets astrolaber. Så begyndte dampmaskinen i 1760'erne en uophørlig teknologisk udvikling, der fortsatte til omkring 1970. Den udvikling gav os et rigere samfund, end nogen tidligere generation kunne have forestillet sig. Thiel bruger forløbet til at vise, at fremskridt ikke er automatisk, men kommer i perioder, hvor folk skaber nyt."
+  },
+  {
+   "k": "Historie",
+   "t": "Forældrenes forventninger i 1960'erne",
+   "text": "I slutningen af 1960'erne forventede forældre og bedsteforældre, at fremskridtet ville fortsætte. De så frem til en firedages arbejdsuge, energi der var så billig, at den ikke var værd at måle, og ferier på månen. Det skete ikke. Smartphones distraherer os fra, at vores omgivelser er mærkeligt gamle, fordi kun computere og kommunikation har forbedret sig markant siden midten af århundredet. Thiel mener ikke, at forældrene tog fejl i at forestille sig en bedre fremtid. De tog fejl i at tro, at den kom af sig selv."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Skrivemaskinen og tekstbehandleren",
+   "text": "Thiel forklarer forskellen på de to former for fremskridt med et enkelt eksempel. Hvis man har én skrivemaskine og bygger 100 af dem, har man skabt horisontalt fremskridt. Hvis man har en skrivemaskine og bygger en tekstbehandler, har man skabt vertikalt fremskridt. Den første slags er let at forestille sig, fordi vi allerede kender den. Den anden kræver, at man laver noget, ingen har gjort før. Eksemplet bruges i resten af kapitlet som målestok for, om en udvikling er kopi eller nyskabelse."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Kina, energi og Indiens husholdninger",
+   "text": "Kina er det paradigmatiske eksempel på globalisering, og landets 20-årsplan går ud på at blive, som USA er i dag. Kina har kopieret alt, der har virket i den udviklede verden: 1800-tallets jernbaner, 1900-tallets aircondition og hele byer. Det kan springe enkelte trin over, for eksempel ved at gå direkte til trådløs kommunikation uden fastnet, men kopien er den samme. Uden teknologisk forandring vil en fordobling af Kinas energiproduktion også fordoble luftforureningen. Spredning af gamle måder at skabe velstand giver ødelæggelse, ikke rigdom."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Tre perioder med globalisering og teknologi",
+   "text": "Fra 1815 til 1914 var der både hurtig teknologisk udvikling og hurtig globalisering. Mellem Første Verdenskrig og Kissingers rejse til Kina i 1971 var der hurtig teknologisk udvikling, men ikke meget globalisering. Siden 1971 har vi set hurtig globalisering, men begrænset teknologisk udvikling, og den har primært været koncentreret om IT. Tidslinjen viser, at de to former for fremskridt kan forekomme uafhængigt af hinanden. Thiel nævner, at man derfor kan have både, enten eller ingen af dem på samme tid."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Founding Fathers, Royal Society og Fairchild",
+   "text": "Thiel peger på små grupper bundet sammen af en fælles mission, som har ændret verden til det bedre. Det drejer sig om grundlæggerne af USA i politik, Royal Society i videnskaben og den gruppe på otte, Thiel kalder »traitorous eight«, hos Fairchild Semiconductor i erhvervslivet. Forklaringen er først og fremmest negativ: store organisationer er langsomme, og risikoaversion er udbredt. En enkelt genial person kan skabe et klassisk værk, men aldrig en hel branche. Startups må derfor arbejde med andre for at få ting gjort, men holde sig små nok til, at det kan lade sig gøre."
+  },
+  {
+   "k": "Taktik",
+   "t": "Stil det kontrære spørgsmål selv",
+   "text": "Formulér en vigtig sandhed, som meget få er enige med dig i, og skriv den ned. Thiel hører oftest tre typer svar, nemlig at uddannelsessystemet er brudt, at Amerika er enestående, eller at der ikke findes en Gud, og de fungerer ikke, fordi mange allerede er enige i dem. Brug formen »Most people believe in x, but the truth is the opposite of x«, og fyld x ud med noget konkret fra din egen branche. Find derefter de beviser, der kan understøtte påstanden, før du bygger en beslutning på den. Thiel skriver selv, at det er svært at svare, fordi det kræver mod."
+  },
+  {
+   "k": "Taktik",
+   "t": "Skeln 1 til n fra 0 til 1 i din plan",
+   "text": "Lav en liste over de opgaver, din virksomhed eller dit projekt består af, og markér hver linje med enten 1 til n eller 0 til 1. Hvis næsten alt står i kolonnen 1 til n, bør du overveje, om der er en del af arbejdet, der kræver noget, ingen har gjort før. Thiel mener, at begge former for fremskridt har værdi, men at det er 0 til 1, der for alvor flytter verden. Notér også hvilke linjer der tilhører 0 til 1, så du ved, hvor din innovation faktisk ligger. Forordet beskriver det enkelt: »Doing what we already know how to do takes the world from 1 to n«."
+  },
+  {
+   "k": "Taktik",
+   "t": "Hold teamet lille nok til at arbejde",
+   "text": "Start med et team af mennesker, du kan overbevise om en plan, og hold det lille nok til, at I faktisk kan samarbejde. Thiel forklarer, at en startup skal arbejde med andre for at få ting gjort, men også skal være lille nok til, at det kan lade sig gøre. Stil dig selv spørgsmålet om, hvor mange der skal til for at løse opgaven. Hvis du ikke kan se, hvad hver enkelt skal lave, så skær ned frem for at udvide. Det er den mest direkte konsekvens af Thiels syn på startups: »you also need to stay small enough so that you actually can«."
+  },
+  {
+   "k": "Taktik",
+   "t": "Hold gruppen så lille, at alle er overbevist om planen",
+   "text": "Thiel definerer en startup som den største gruppe mennesker, man kan overbevise om en plan for at bygge en anden fremtid. Det sætter en grænse begge veje: alene kommer man ikke langt, og i en stor organisation bevæger nye idéer sig langsomt, fordi bureaukrati og egeninteresser gør folk forsigtige. Brug definitionen som mål for størrelsen på holdet. Tag kun dem med, der tror på planen, og brug den lille størrelse til det, den er god til, nemlig at give plads til at tænke. Thiels definition lyder: »Positively defined, a startup is the largest group of people you can convince of a plan to build a different future.«"
+  }
+ ]
+}

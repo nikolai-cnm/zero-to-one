@@ -1,0 +1,133 @@
+{
+ "nr": 11,
+ "t": "Distribution er en del af produktet: gode produkter sælger ikke sig selv",
+ "orig": "If You Build It, Will They Come?",
+ "essence": "Distribution er lige så vigtig som produktet, og salg er skjult i alle erhverv, så en virksomhed skal finde én kanal, der virker, og indtænke den i produktet fra start.",
+ "forklaring": [
+  "Salg er overalt, men de fleste undervurderer, hvor vigtigt det er, og Silicon Valley gør det mere end de fleste. Thiel bruger <b>The Hitchhiker’s Guide to the Galaxy</b> som billede: menneskeheden flygter fra en katastrofe med tre skibe, og salgsfolkene og konsulenterne får B-skibet, der afgår først og lander på Jorden. <b>Distribution</b> er Thiels samlede begreb for alt, der skal til for at sælge et produkt, og han mener, at undervurderingen har samme rod som i fortællingen: at salgsfolk står i vejen, og at gode produkter bør sælge sig selv. Tanken fra filmen Field of Dreams, at kunderne kommer, hvis man bare bygger noget, er særlig udbredt blandt ingeniører, der hellere bygger end sælger. Den amerikanske reklamebranche omsætter for 150 mia. dollar årligt og beskæftiger over 600.000 mennesker, mens salgsbranchen med 450 mia. dollar og 3,2 mio. ansatte er endnu større.",
+  "Nørder er skeptiske over for reklame og salg, fordi det virker overfladisk og irrationelt. Thiel mener, at det er en fejl, fordi reklame virker, også på nørder: den skal ikke få dig til at købe med det samme, men lægge <b>subtile indtryk</b>, der driver salget senere. Den, der ikke kan erkende effekten hos sig selv, er dobbelt snydt. Nørder er vant til gennemsigtighed, hvor en løsning enten virker eller ikke virker, mens salg er en orkestreret kampagne, der ændrer overfladen uden at ændre den underliggende virkelighed. Derfor tror ingeniører, at salgsfolk, der griner i telefonen eller holder to timers frokost, ikke laver noget reelt arbejde, selvom det kræver hårdt arbejde at få salg til at se let ud.",
+  "Alle sælgere er skuespillere, og deres prioritet er overtalelse, ikke oprigtighed. Vi reagerer kun negativt på de klodsede sælgere, men der findes en lang skala fra nybegyndere over eksperter til mestre og helt op til salgs-grandmestre, hvis kunst er skjult lige for øjnene. Tom Sawyer fik sine venner til at male hegnet for sig, men det rigtige grandmestertræk var at få dem til at betale ham for retten. Derfor har næsten alle, der arbejder med distribution, en jobtitel uden ordet salg: annoncesælgere kaldes account executives, kundesælgere arbejder i business development, virksomhedssælgere er investment bankers, og mennesker, der sælger sig selv, kaldes politikere. Salgsevne skiller superstjerner fra dem, der halter bagefter, i alle erhverv.",
+  "Thiel fastlægger to grænser for effektiv distribution. Den samlede nettoprofit, man i gennemsnit tjener på en kunde over hele relationen, <b>Customer Lifetime Value</b> (CLV), skal være større end det beløb, man i gennemsnit bruger på at hverve en ny kunde, <b>Customer Acquisition Cost</b> (CAC). Jo højere prisen på produktet er, desto mere skal man bruge på hvert salg, og desto mere giver det mening at bruge det. Distributionsmetoderne kan placeres på et kontinuum, der går fra <b>complex sales</b> over <b>personal sales</b> og reklame til <b>viral marketing</b>. Dårligt salg, ikke et dårligt produkt, er den hyppigste årsag til fiasko, og stærk distribution kan skabe et monopol, også uden produktdifferentiering, mens det omvendte ikke gælder.",
+  "<b>Complex sales</b> handler om salg på syv cifre eller mere, hvor hver detalje kræver personlig opmærksomhed, og hvor man måske kun sælger en gang hvert eller hvert andet år. SpaceX viser, at det kan lykkes: Elon Musk fik NASA til at underskrive kontrakter for milliarder, selvom den traditionelle amerikanske rumindustri har over 500.000 ansatte. Palantir har ingen separat salgsafdeling, fordi CEO’en Alex Karp bruger 25 dage om måneden på at besøge kunder. En virksomhed med denne model lykkes, hvis den vokser 50-100 % om året over et årti. <b>Personal sales</b> passer til de fleste salg med gennemsnit på 10.000 til 100.000 dollar, hvor CEO’en ikke selv skal sælge alt, men hvor udfordringen er at etablere en proces, så et salgsteam af moderat størrelse kan nå et bredt publikum. Box voksede på den måde til en forretning til flere milliarder dollar.",
+  "Mellem personal sales, hvor sælgere er nødvendige, og traditionel reklame, hvor ingen sælgere er nødvendige, ligger en <b>død zone</b>. Et softwareprodukt til ejere af convenience stores til omkring 1.000 dollar har ingen god kanal, fordi reklamer enten er for brede eller for ineffektive, og man har ikke råd til at sende en person hen til hver potentiel kunde. Det forklarer, hvorfor små og mellemstore virksomheder ofte mangler værktøjer, som større firmaer tager for givet. <b>Marketing og reklame</b> virker til relativt billige produkter med massetiltrækning, der ikke har nogen virale muligheder. Procter & Gamble sælger vaskepulver gennem tv, aviser og produktdesign, mens virksomhedens sælgere arbejder med dagligvarekæderne. Startups kan også bruge reklame, men kun når CAC og CLV gør alle andre kanaler ueconomiske, som da Warby Parker solgte brilleparrene til omkring 100 dollar via tv.",
+  "<b>Viral marketing</b> gælder, når produktets kernefunktion får brugerne til selv at invitere venner, sådan som PayPal og Facebook voksede. Hvis hver ny bruger fører til mere end én ny bruger, opstår en kædereaktion med eksponentiel vækst, og den ideelle loop skal være så hurtig og friktionsfri som muligt. PayPal betalte folk for at tilmelde sig og mere for at henvise venner, hvilket kostede 20 dollar pr. kunde og gav 7 % daglig vækst. Thiel peger desuden på <b>potensloven</b> for distribution: én kanal er typisk langt stærkere end de andre, og den, der først dominerer det vigtigste segment med viral potentiale, bliver til sidst den, der ikke kan indhentes i hele markedet. Den, der får én kanal til at virke, har en god forretning.",
+  "Virksomheden skal også sælge sig selv til medarbejdere, investorer og medier. Der findes en HR-version af løgnen om, at gode produkter sælger sig selv, og en finansieringsversion, hvor investorer står i kø for at investere. Begejstring findes, men den opstår sjældent uden planlagt rekruttering og pitching under overfladen. Pressen betyder noget, fordi en potentiel medarbejder googler virksomheden, før han siger ja, og fordi medieomtale kan tiltrække investorer. Til sidst sælger alle noget: en medarbejder, en stifter eller en investor, og også den, der kun har sig selv og sin computer. Hvis du ikke ser nogen sælgere, er du sælgeren."
+ ],
+ "items": [
+  {
+   "k": "Historie",
+   "t": "B-skibet landede på Jorden",
+   "text": "I The Hitchhiker’s Guide to the Galaxy evakueres menneskeheden fra sin oprindelige planet med tre skibe. Tænkerne og lederne får A-skibet, salgsfolkene og konsulenterne B-skibet, og arbejderne og håndværkerne C-skibet. B-skibet afgår først, og passagererne jubler forgæves, fordi A- og C-skibets folk altid havde regnet B-folkene for unyttige og havde sammensvoret sig om at slippe af med dem. Salgsfolkene var faldet i en fælde, og det var B-skibet, der landede på Jorden. Thiel bruger historien til at vise, at distribution undervurderes af samme fordom som i fortællingen: at mellemled står i vejen, og at det gode produkt skal sælge sig selv."
+  },
+  {
+   "k": "Historie",
+   "t": "Tom Sawyer og hegnet",
+   "text": "Tom Sawyer overtaler sine kammerater til at hvidte hegnet for ham, hvilket Thiel betegner som et mesterligt træk. Det virkelige grandmestertræk var at overbevise vennerne om at betale ham for retten til at udføre hans pligter, og de var ikke klar over, hvad der skete. Thiel bemærker, at Twain skrev det i 1876, og at der ikke er meget, der har ændret sig siden. Historien illustrerer, at salg fungerer bedst, når det er skjult. Grandmesteren arbejder bedst, når ingen bemærker det."
+  },
+  {
+   "k": "Historie",
+   "t": "Scotty fra Star Trek og PalmPilot-lanceringen",
+   "text": "Da PayPal lancerede sin første software til PalmPilot, hyrede virksomheden James Doohan, der spillede Scotty i Star Trek, som officiel talsmand. Ved en begivenhed inviterede man journalister for at høre ham sige: »I’ve been beaming people up my whole career, but this is the first time I’ve ever been able to beam money!« Det fejlede, fordi de få journalister, der faktisk kom, ikke var imponerede. Nørderne havde regnet med, at chefingeniøren Scotty ville have mere autoritet end kaptajn Kirk. Thiel konkluderer, at startups ikke bør konkurrere med store virksomheders reklamebudgetter."
+  },
+  {
+   "k": "Historie",
+   "t": "Priceline og William Shatner",
+   "text": "PayPal havde forventet, at Scotty ville virke mere troværdig end Kirk, fordi nørder regner ingeniøren for mere autoritativ end den showbrødrende kaptajn. Senere satte Priceline.com William Shatner, skuespilleren bag Kirk, i en berømt serie af tv-spots, og det virkede for dem. Men Priceline var da allerede en stor aktør, og ingen startup kan matche de store virksomheders reklamebudgetter. Thiel konkluderer, at Captain Kirk er i en klasse for sig."
+  },
+  {
+   "k": "Historie",
+   "t": "24 medarbejdere, en betalt henvisning og 7 % vækst om dagen",
+   "text": "PayPals første brugerbase bestod af 24 personer, der alle arbejdede i PayPal. Annoncering med bannere viste sig at være for dyrt. I stedet betalte virksomheden folk for at tilmelde sig og betalte dem mere for at henvise venner. Det kostede 20 dollar pr. kunde, men gav 7 % daglig vækst, så brugerbasen næsten fordobledes hver tiende dag. Efter fire eller fem måneder havde PayPal hundredtusinder af brugere og en levedygtig forretning med små gebyrer på pengeoverførsler, der langt oversteg kundeerhvervelsesomkostningen."
+  },
+  {
+   "k": "Historie",
+   "t": "eBay PowerSellers blev PayPals første store segment",
+   "text": "PayPal ville ikke tiltrække brugere tilfældigt, men de mest værdifulde. Emigranter, der sendte penge hjem med Western Union, var den mest oplagte gruppe, men transaktionerne var for sjældne. Virksomheden fandt i stedet et segment med højere pengehastighed i eBay PowerSellers, de professionelle sælgere på eBays auktionsmarked. Der var omkring 20.000 af dem, de havde flere auktioner, der sluttede hver dag, og de købte næsten lige så meget, som de solgte. eBays egen betalingsløsning var dårlig, så de blev ekstremt entusiastiske tidlige brugere. Da PayPal dominerede segmentet og blev betalingsplatformen for eBay, kunne ingen indhente dem, hverken på eBay eller andre steder."
+  },
+  {
+   "k": "Historie",
+   "t": "Box og Stanford",
+   "text": "I 2008 havde Box en god måde for virksomheder at gemme data sikkert og tilgængeligt i skyen, men folk vidste ikke, at de havde brug for det, fordi cloud computing endnu ikke var slået igennem. Blake blev ansat som Boxs tredje sælger samme sommer og begyndte med små grupper af brugere, der havde de mest akutte fildelingsproblemer. I 2009 solgte han en lille Box-konto til Stanford Sleep Clinic, hvor forskerne havde brug for en nem og sikker måde at gemme forsøgsdata. I dag tilbyder universitetet en Stanford-brandet Box-konto til alle studerende og undervisere, og Stanford Hospital kører på Box. Havde Box forsøgt at sælge en løsning til universitetets præsident, havde det ikke solgt noget."
+  },
+  {
+   "k": "Eksempel",
+   "t": "SpaceX og NASA",
+   "text": "Inden for få år efter at have lanceret sin raketvirksomhed fik Elon Musk NASA til at underskrive kontrakter for milliarder dollar om at erstatte den udtjente rumfærge med et nyt fartøj fra SpaceX. Politik er lige så vigtig som teknologi i store aftaler, så det var ikke let. SpaceX beskæftiger over 3.000 mennesker, mest i Californien, mens den traditionelle amerikanske rumfartsindustri har over 500.000 ansatte spredt over alle 50 stater. Medlemmer af Kongressen vil ikke give afkald på føderale midler til deres hjemdistrikter. Fordi complex sales kun kræver få aftaler om året, kan en salgs-grandmester som Musk bruge tiden på de vigtigste personer og overvinde den politiske inerti."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Palantir og CEO’en, der sælger",
+   "text": "Palantir, som Thiel stiftede sammen med sin jurastudiekammerat Alex Karp, har ingen medarbejder, der kun har til opgave at sælge produktet. I stedet bruger Karp, der er CEO, 25 dage om måneden på at rejse rundt og møde kunder og potentielle kunder. Salgsstørrelserne ligger mellem 1 mio. og 100 mio. dollar, og på dette prisniveau vil købere tale med CEO’en og ikke med salgschefen. Thiel konkluderer, at complex sales fungerer bedst, når der slet ikke er nogen salgsmedarbejdere."
+  },
+  {
+   "k": "Eksempel",
+   "t": "ZocDoc og lægerne",
+   "text": "ZocDoc er en Founders Fund-porteføljevirksomhed, der hjælper folk med at finde og booke lægetider online. Virksomheden tager et par hundrede dollar om måneden af læger for at være med i netværket. Den gennemsnitlige aftale er på nogle få tusinde dollar, så ZocDoc har brug for mange sælgere, så mange at virksomheden har et internt rekrutteringsteam, der kun hyrer flere. Salget til lægerne giver ikke kun omsætning. Når flere læger kommer med i netværket, bliver produktet mere værdifuldt for forbrugerne, og flere forbrugere gør det mere attraktivt for lægerne. Over 5 mio. mennesker bruger tjenesten hver måned."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Convenience store-softwaren i den døde zone",
+   "text": "Et softwareprodukt, der hjælper ejere af convenience stores med at følge lagerbeholdningen og styre bestillinger, og som koster omkring 1.000 dollar, er et eksempel på den døde zone. Der findes ingen tv-kanal, som kun convenience store-ejere ser, og en annonce i Convenience Store News vil sandsynligvis ikke få en ejer til at betale 1.000 dollar om året. Produktet har brug for personligt salg, men ved denne pris er der ikke ressourcer til at sende en person til hver potentiel kunde. Thiel mener derfor, at mange små virksomheder mangler værktøjer, som større firmaer tager for givet. Distributionen er flaskehalsen, ikke at ejerne er tilbageståede."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Procter & Gamble og vaskepulveret",
+   "text": "Procter & Gamble har ikke råd til at sende sælgere fra dør til dør med vaskepulver. Virksomheden ansætter dog sælgere til at tale med dagligvarekæder og store detailkæder, fordi ét salg til dem kan betyde 100.000 flasker på en gallon. Til slutbrugeren må virksomheden producere tv-reklamer, trykke kuponer i aviser og designe produktæsker, der fanger opmærksomhed. Det viser, at marketing og reklame fungerer for billige produkter med massetiltrækning, der ikke har nogen virale muligheder."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Warby Parker og den største megafon",
+   "text": "Warby Parker designer og sælger moderne receptbriller online i stedet for at lade salget gå gennem detailforhandlere. Et brillepar starter omkring 100 dollar, og hvis den gennemsnitlige kunde køber et par stykker i sit liv, er CLV på et par hundrede dollar. Det er for lidt til personlig opmærksomhed ved hver transaktion, men 100 dollars fysiske produkter går heller ikke viralt. Ved at køre annoncer og lave kreative tv-reklamer får Warby sine billigere produkter frem for millioner af kunder med briller. Virksomheden skriver på sin hjemmeside, at »TV is a great big megaphone«, og når man kun har råd til dusinvis af dollar pr. ny kunde, skal man bruge den største megafon, man kan finde."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Kattevideoen og den korte cyklus",
+   "text": "Morsomme YouTube-videoer og internetmemes når millioner af visninger meget hurtigt, fordi cyklustiden er ekstremt kort. Folk ser kattens video, får en varm fornemmelse indeni og videresender den til venner på få sekunder. Thiel bruger eksemplet til at vise, at en viral loop skal være så hurtig og friktionsfri som muligt, fordi hvert nyt led skal føre til flere nye led."
+  },
+  {
+   "k": "Eksempel",
+   "t": "Wall Street, jurister og professorer",
+   "text": "På Wall Street starter en ny medarbejder som analytiker med teknisk ekspertise, men målet er at blive dealmaker. En advokat prøver på sine faglige meritter, men lovfirmaer ledes af de rainmakers, der bringer de store klienter ind. Selv universitetsprofessorer, der henviser til deres akademiske præstationer, er misundelige på de selvpromoverende, der definerer deres felt. Thiel bruger eksemplerne til at vise, at salgsevne adskiller superstjerner fra dem, der halter bagefter, også i de fag, hvor man helst vil fremstå som ren faglighed."
+  },
+  {
+   "k": "Taktik",
+   "t": "Beregn CLV og CAC, før du vælger kanal",
+   "text": "Før du vælger en salgsmetode, beregner du, hvor meget en gennemsnitlig kunde giver dig over hele relationen, og hvad det koster at hverve hende. Sammenlign de to tal, og vælg en kanal, der passer til din pris. Jo højere pris, desto mere kan og bør du bruge på hvert salg. Thiel formulerer kravet sådan: »must exceed the amount you spend on average to acquire a new customer«."
+  },
+  {
+   "k": "Taktik",
+   "t": "Få én kanal til at virke, før du prøver flere",
+   "text": "Vælg den distributionskanal, du tror mest på, og arbejd med den, til den virker, før du tilføjer flere. Thiel advarer mod at sprede indsatsen: få salgsmedarbejdere, en magasinannonce og en viral funktion, lagt oven i hinanden, uden at en enkelt kanal fungerer, giver ingen forretning. Thiel skriver: »If you can get just one distribution channel to work, you have a great business.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Start med referencekunder, før du går efter store aftaler",
+   "text": "Før du forsøger større aftaler, skal du have en gruppe referencekunder, der bruger produktet succesfuldt, og bygge derfra. En ny kunde vil sjældent underskrive en aftale, der er helt ude af skala i forhold til det, du tidligere har solgt. Vækst i complex sales skal derfor være langsom og metodisk, og 50-100 % årlig vækst over et årti er en sund målsætning. Thiel skriver: »Once you have a pool of reference customers who are successfully using your product«."
+  },
+  {
+   "k": "Taktik",
+   "t": "Vælg det segment, hvor pengene bevæger sig hurtigst",
+   "text": "Find det segment i markedet, hvor pengene flyder hurtigst, og hvor kunderne har størst motivation til at prøve noget nyt. Som PayPal med eBays PowerSellers kan du prioritere de mest værdifulde brugere, før du jager den brede masse. Thiel formulerer princippet sådan: »Whoever is first to dominate the most important segment of a market with viral potential«."
+  },
+  {
+   "k": "Taktik",
+   "t": "Undgå at konkurrere med store virksomheder om reklame",
+   "text": "Lad være med at konkurrere med større virksomheder om de mest mindeværdige tv-reklamer eller de mest gennemførte PR-stunts. Reklame giver mening, når produktet er billigt, henvender sig til mange og ikke kan sprede sig viralt. Warby Parker sælger briller til omkring 100 dollar, og det er for lidt til personligt salg, så selskabet bruger tv-reklamer. Thiel prøvede selv det modsatte hos PayPal, hvor James Doohan, der spillede Scotty i Star Trek, blev hyret som officiel talsmand, og det gav ikke noget. Thiel skriver: »startups should resist the temptation to compete with bigger companies«."
+  },
+  {
+   "k": "Taktik",
+   "t": "Byg en viral loop med kort cyklustid",
+   "text": "Byg produktet, så brugerne selv inviterer andre, og gør det hele så hurtigt og enkelt som muligt. Mål hvert led i kæden: hvor lang tid går der fra, at en bruger tilmelder sig, til vedkommende har inviteret en ny. Du kan teste, om en betaling for tilmeldinger og en større betaling for henvisninger giver en lignende vækst til en pris, du kan bære, som PayPal gjorde. Thiel skriver: »The ideal viral loop should be as quick and frictionless as possible.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Planlæg salg af virksomheden til medarbejdere, investorer og medier",
+   "text": "Sæt en plan for rekruttering, investorpitch og pressearbejde, og behandl den ikke som noget, der sker af sig selv. Læg mærke til, at en potentiel medarbejder googler virksomheden, før han siger ja, og at pressen kan påvirke investorer. Gennemgå jævnligt, hvad man finder, når man søger på virksomheden. Thiel skriver: »you should never assume that people will admire your company without a public relations strategy.«"
+  },
+  {
+   "k": "Taktik",
+   "t": "Find sælgeren i dig selv",
+   "text": "Kig rundt i dit team, og hvis du ikke kan finde en salgsmedarbejder, er det dig. Gennemgå dit eget arbejde med spørgsmålet, hvordan du overtaler kunder, medarbejdere og investorer. Thiel mener, at alle har et produkt at sælge, uanset om man er medarbejder, stifter eller investor. Thiel skriver: »If you don’t see any salespeople, you’re the salesperson.«"
+  }
+ ]
+}
